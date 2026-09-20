@@ -2,7 +2,7 @@
   "result": "PASS",
   "IC_pins_covered": 32,
   "channels": 8,
-  "constituent_parts": 16,
+  "constituent_parts": 17,
   "checks": [
     "Carrier-to-module mapping",
     "Direction straps",

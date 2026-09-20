@@ -22,5 +22,21 @@
     "retrieved": "2026-09-18",
     "sha256": "e23e54bd0e11a6bcbbc073713bf4f0675bd22d83a239996fe38e2befa543bd16",
     "classification": "manufacturer_primary; local archive only"
+  },
+  {
+    "path": "SOURCES/components/Radio_Isolation/radio-loadswitch.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2553-1.pdf",
+    "title": "SLVS841F August 2016; selected DRV latch-off variant",
+    "retrieved": "2026-09-20",
+    "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071",
+    "classification": "manufacturer_primary; local archive only"
+  },
+  {
+    "path": "SOURCES/components/Radio_Isolation/radio-bleed.pdf",
+    "url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07470RL",
+    "title": "Exact Yageo resistor specification generated 2026-09-20",
+    "retrieved": "2026-09-20",
+    "sha256": "fc551b87b66dd3f2fddab16e64a9394242556164a80a3d343572e03e0e088991",
+    "classification": "manufacturer_primary; local archive only"
   }
 ]

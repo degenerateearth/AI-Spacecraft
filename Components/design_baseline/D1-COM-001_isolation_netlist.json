@@ -1,6 +1,6 @@
 {
   "id": "D1-COM-ISO-001",
-  "revision": "A",
+  "revision": "B",
   "state": "PROPOSED_CUSTOM_SUBCIRCUIT_NOT_FABRICATION_RELEASED",
   "channels": [
     {
@@ -266,6 +266,16 @@
         "2": "GND_SYS"
       },
       "value": "4.7 kohm 1%"
+    },
+    "R11": {
+      "manufacturer": "Yageo",
+      "mpn": "RC0603FR-07470RL",
+      "pins": {
+        "1": "+3V3_RF",
+        "2": "GND_SYS"
+      },
+      "value": "470 ohm 1%",
+      "function": "Continuous discharge load; leakage/time/thermal closure pending"
     }
   },
   "connector_additions": {

@@ -213,3 +213,10 @@ Yageo resistors. Issued 32-pin IC connectivity and eight-channel direction
 map; assigned carrier J2.17 enable and J2.49/50 host-side supply. Datasheets
 archived and hashed. Leakage/discharge, level/timing compatibility, mass and
 schematic/layout remain release work; no hardware test or evidence-gate closure.
+
+DD-010 — 2026-09-20. Added exact 470 ohm passive radio-rail discharge
+resistor R11 to the proposed carrier circuit. Archived exact Yageo and TI
+evidence; propagated resistor-only EPS load. Reproducible tolerance/TCR
+screen reports load and allowable injection threshold, with discharge time
+explicitly unknown. Datasheet test loads and reverse leakage were not treated
+as spacecraft discharge or forward leakage guarantees. Circuit remains open.

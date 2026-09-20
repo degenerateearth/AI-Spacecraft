@@ -1,0 +1,9 @@
+I’ll continue with the spacecraft electronics, starting with the radio’s switched power and isolation circuit. I’ll check the current files and manufacturer limits before adding or changing parts.
+
+The selected power switch’s datasheet gives its output fall time with a 100 Ω test load; that does not establish how fast our radio rail will discharge. I’m adding a documented passive discharge path and checking its power cost. I’ll keep discharge time unclaimed until the rail capacitance and leakage are bounded.
+
+The discharge resistor adds a calculated 23.2 mW load at nominal 3.3 V. I’ve added that load to the EPS record. Its resistance also defines a residual-current limit for reaching the isolation threshold, but the actual leakage and discharge time remain unverified.
+
+Continued the onboard radio power design: added an exact discharge resistor, archived manufacturer evidence, and updated the circuit and EPS load calculation.
+
+Connectivity checks pass. Rail leakage, discharge timing, and thermal acceptance remain open. Changes and verbatim logs are committed to GitHub.

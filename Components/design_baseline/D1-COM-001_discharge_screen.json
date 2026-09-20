@@ -1,0 +1,19 @@
+{
+  "classification": "CALCULATED_COMPONENT_SCREENING_NOT_SIMULATION_OR_TEST",
+  "resistance_min_ohm": 460.647,
+  "resistance_max_ohm": 479.447,
+  "maximum_on_current_A": 0.007815094855713812,
+  "maximum_on_dissipation_W": 0.028134341480569723,
+  "nominal_3V3_dissipation_W": 0.023170212765957446,
+  "injection_current_ceiling_A_for_below_threshold": 0.00020857362753338743,
+  "ceiling_is_strict_inequality": true,
+  "time_to_isolation_s": null,
+  "closure": "OPEN: total off-state injection over rail decay, total capacitance, in-circuit resistor temperature and derating remain unresolved.",
+  "excluded_effects": [
+    "Long-term resistor drift not yet budgeted",
+    "Radiation drift",
+    "Faulted-short upstream switch",
+    "Board contamination/leakage",
+    "Unspecified component leakage in intermediate-voltage states"
+  ]
+}

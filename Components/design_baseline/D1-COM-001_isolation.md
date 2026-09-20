@@ -1,6 +1,6 @@
 # D1-COM-ISO-001 — radio digital power-domain isolation
 
-Revision A · 2026-09-18 · PROPOSED CUSTOM SUBCIRCUIT
+Revision B · 2026-09-20 · PROPOSED CUSTOM SUBCIRCUIT
 
 ## Purpose and status
 
@@ -18,6 +18,8 @@ released, electrically proven or admitted as a completely verified Phase 1 item.
 | C1–C4 | 4 | KEMET C0603C104K5RACTU | 100 nF nominal, 10%, 50 V X7R, one capacitor at each IC supply pin; exact manufacturer specification archived |
 | R1,R2 | 2 | Yageo RC0603FR-074K7L | 4.7 kohm 1%; one OE pull-up per IC; connected in parallel on common control |
 | R3–R10 | 8 | Same Yageo part | Module-side defaults: NSS high to RF rail; remaining seven signal nets low to ground |
+
+| R11 | 1 | Yageo RC0603FR-07470RL | 470 ohm 1% continuous RF-rail discharge load; see discharge review |
 
 TI lists the orderable active. Distributor snapshot on 2026-09-18 displayed
 4,078 units and USD 1.39 single-unit cut-tape price: two ICs cost USD 2.78 before
@@ -104,3 +106,10 @@ currents with host inputs high/low, either supply absent, transitions and resets
 capture OE/SPI/NRST waveforms; test all channel directions and recovery. Numeric
 system acceptance limits remain pending electrical closure. No physical test
 or flight suitability is claimed by this circuit definition.
+
+## Revision B discharge path
+
+R11 adds a permanent defined path from RF supply to ground. See
+`D1-COM-001_discharge.md` and reproducible screening inputs/results. This
+removes reliance on radio load as the only discharge path. It does not close
+the leakage envelope or guarantee a power-cycle reset.

@@ -1,6 +1,6 @@
 project: DEGENERATE-1
 schema_version: 0.1
-updated: 2026-09-18
+updated: 2026-09-20
 mission: Capture a recognizable photograph of Earth from orbit, downlink it, reconstruct it, and ultimately print it.
 current_success_level: 0
 current_success_label: Concept; partial evidence toward Engineering Model
@@ -213,7 +213,7 @@ cad_record:
 active_work:
   website: paused_by_owner_2026_09_18
   engineering: physical_spacecraft_radio_carrier_and_component_evidence_closure
-  latest_review: Components/design_baseline/D1-COM-001_interface_review.md
+  latest_review: Components/design_baseline/D1-COM-001_discharge.md
   radio_current_bounds: withdrawn_pending_primary_evidence
 
 work_scope_2026_09_18:
