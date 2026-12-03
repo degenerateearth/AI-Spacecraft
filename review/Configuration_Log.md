@@ -269,3 +269,15 @@ EC-004 · 2026-12-03 · Reader-facing documentation reconciliation. Backfilled
 EC-001 through EC-003 into this main configuration log and defined what belongs
 in each future checkpoint. Documentation only; no requirements, parts, budget,
 verification results or maturity status changed.
+
+EC-005 · 2026-12-03 · Offline transfer integrity, charger reset evidence and
+crimp screening. Added [transfer reference and tests](../software/offline/README.md)
+to exercise synthetic capture through selective resend, CRC rejection and
+whole-file digest verification. Thirteen host tests passed (six new) using
+Python 3.12.16; this advances PAY-004/GRD-004/CDH-002 without closing them.
+Pinned TI SLUSDY5 bytes in the [source manifest](../SOURCES/components/LOCAL_ARCHIVE_MANIFEST.csv)
+and documented the [restart ambiguity and current screen](../Components/design_baseline/D1-EPS-001.md)
+affecting R10/EPS-004, still open. Updated the [harness evidence](../Components/design_baseline/D1-HAR-001.md)
+with the JST catalog and nominal margins; no exact TE tolerance or crimp
+release. No RF framing, part, budget, mission requirement or G1 state changed.
+No purchases, hardware operation, paid add-on or independent review occurred.

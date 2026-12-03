@@ -33,3 +33,23 @@ includes real-camera captures, bounded flight buffering
 and persistent capture sessions, an application-layer loss/retransmission and
 integrity profile, and a ground print workflow. Do not infer the selected radio's
 payload size, framing, operation or regulation from the UART record format.
+
+## Offline file transfer reference
+
+[image_transfer.py](image_transfer.py) accepts the binary output of the
+capture decoder. One local transfer takes an expected manifest (image ID,
+size, chunk size, SHA-256); the receiver tracks missing indices, accepts
+out-of-order data and identical repeats, and rejects bad lengths, mismatched
+metadata/CRC and conflicting repeats. Whole-file digest verification is
+mandatory before release. The receiver must be restarted after a final digest
+mismatch. CRC-32 covers a canonical big-endian image ID, index and total plus
+the payload, but these are in-memory records, not a released wire format.
+The manifest and its digest must come from a trusted source. CRC and SHA-256
+alone provide no sender authentication or replay protection.
+
+The reference caps a transfer at 100,000 bytes and 4,096 segments. Test chunk
+sizes are fixtures, not a radio MTU or data-budget input. The combined
+test suite exercises capture through loss, out-of-order delivery, duplicates
+and targeted resend, using only deterministic synthetic input. It does not
+define radio framing, persistence, scheduling, retries per pass, avionics
+RAM use, command security or ground printing.

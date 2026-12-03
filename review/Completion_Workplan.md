@@ -125,3 +125,24 @@ This checkpoint used Pax with a cloud shell, GitHub access, public manufacturer
 documents, Python and a locally available Pillow codec. No purchase or paid
 add-on was used; this does not verify that identical tools, quotas or run time
 are included with the constitution's original $20/month Plus baseline.
+
+### 2026-12-03 scheduled checkpoint: image integrity and EPS reset behavior
+
+- [Offline image transfer](../software/offline/README.md): the capture–transfer
+  test recovers a 27,719-byte synthetic fixture after injected loss and
+  reordered/duplicate delivery. Whole-file SHA-256 still catches changed data
+  with a valid recomputed segment CRC. All 13 offline tests passed (six new)
+  under Python 3.12.16 with the optional VGA codec check exercised.
+- [EPS](../Components/design_baseline/D1-EPS-001.md): preserved exact TI data,
+  derived the conditional programmed charger-output range, and separated
+  timer resets from fault pauses. Illustrative restart arithmetic shows why a
+  per-window timer cannot close cumulative charge. No part or setting changed.
+- [Harness](../Components/design_baseline/D1-HAR-001.md): corroborated the PA
+  contact candidate's nominal window; the TE drawing re-fetch returned 403,
+  so no new claim about wire tolerance or crimp acceptance was made.
+
+Next: retrieve the exact TE limits or evaluate another documented wire/contact
+pair; specify independent safe-state and charge-permission requirements,
+including observable state and restart handling; extend ground file handling
+from offline integrity to an auditable archive/print artifact. G1 stays open;
+no RF or physical test has run. See EC-005 in the configuration log.
