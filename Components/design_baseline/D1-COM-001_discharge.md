@@ -69,3 +69,7 @@ and account for its load in current-limit/inrush and operating budgets. Define
 OE sequencing and timeouts only after those bounds exist. Bench verification
 later must measure rail decay and residual voltage with worst-case digital
 states; no such test has occurred. Phase 1 and circuit release remain open.
+
+Follow-up: [switched-domain inventory and supplier revision review](D1-COM-001_switched_domain.md)
+identifies the directly connected parts, remaining envelope gaps, and an
+unselected QOD switch variant. The decay screen remains open.

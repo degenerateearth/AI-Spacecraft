@@ -70,3 +70,13 @@ regenerated CSVs were not committed. Preserve TMI-001's limitations.
    artifacts, operating assumptions, changed status and next tractable step.
    When no independent work remains, audit against all ten criteria and report
    each as met, partially met or blocked with evidence and next owner action.
+
+### 2026-12-03: radio switched-domain evidence checkpoint
+
+[Rail inventory](../Components/design_baseline/D1-COM-001_switched_domain.md)
+ties the existing rail parts to exact current sources and identifies a newly
+documented quick-discharge switch variant for trade, not substitution. Complete
+capacitance/injection envelopes, current-limited startup and circuit release
+remain open. Move to additional Phase 1 camera/battery evidence and reversible
+offline image-transport work rather than repeating the same radio source sweep
+without new evidence. Keep the radio hardware package open in the ledger.
