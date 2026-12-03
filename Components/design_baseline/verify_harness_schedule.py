@@ -50,7 +50,7 @@ result = {
     "result": "PASS" if not errors else "FAIL",
     "limitations": [
         "Allocated lengths are project assumptions until CAD routing and released harness drawings replace them",
-        "Camera contact finish and solar-panel RTD lead transition/attachment remain open",
+        "JST crimp compatibility, camera contact finish and solar-panel RTD attachment remain open",
         "No voltage-drop, thermal, RF-loss, workmanship, vibration, or thermal-vacuum result is established",
     ],
 }

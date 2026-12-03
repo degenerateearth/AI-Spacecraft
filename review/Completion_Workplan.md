@@ -80,3 +80,43 @@ capacitance/injection envelopes, current-limited startup and circuit release
 remain open. Move to additional Phase 1 camera/battery evidence and reversible
 offline image-transport work rather than repeating the same radio source sweep
 without new evidence. Keep the radio hardware package open in the ledger.
+
+### 2026-12-03: camera, cell and harness evidence; offline image reconstruction
+
+- [Battery](../Components/design_baseline/D1-BAT-001.md): pinned Panasonic's
+  exact-model sheet and corrected the inverted height tolerance. Charge and
+  discharge test references do not establish pack acceptance limits.
+- [Camera](../Components/design_baseline/D1-CAM-001.md): verified the archived
+  datasheet hash, sourced and hashed the public STEP, and recorded the 90/95 mA
+  listing/datasheet discrepancy. Never treat either number or the nominal CAD
+  as release evidence for current limit, optics or contact finish.
+- [Harness](../Components/design_baseline/D1-HAR-001.md): documented that both
+  nominated insulation diameters are below the selected JST contact minimum;
+  recorded the exact catalog alternate for investigation, not substitution.
+- [Offline decoder](../software/offline/README.md): reconstructs strictly
+  bounded, already-isolated UART records, rejects malformed/duplicate/missing
+  records, and trims padding using the trailer. Seven host cases passed
+  including an independently encoded/decoded synthetic VGA JPEG and CLI
+  rejection without overwriting an existing result. No real camera capture,
+  radio protocol, flight software or physical acceptance was tested.
+- Public archive check remains PASS with 25 verified files and 38 local-only
+  exceptions; the three downloaded vendor files also verified when present.
+
+Next: reconcile the JST contact design against the exact TE tolerances and
+JST PA contact drawing; evaluate BQ25172 charger restart and input-current
+behavior against primary limits. Separately specify and test application-layer
+image transfer using injected loss, retries and whole-file integrity, without
+assuming an RF transport payload or calling G1 complete.
+
+Treat the A3200/CSP and AX100 Mode 5 descriptions in
+[engineering/05](../engineering/05_Software_and_Operations.md) and CS-101
+description in [engineering/07](../engineering/07_Imaging_Payload.md) as legacy
+hardware references. Carry over mission requirements, not those interfaces.
+For the eventual audit, trace the offline work to CDH-002, PAY-004 and GRD-004
+in the [UH-based readiness checklist](Master_CubeSat_Readiness_Checklist.md)
+and D1-GS-IMG-001 / D1-GS-PRN-001 in the completeness matrix. The UART decoder
+is one small portion of that chain; no readiness row closes on this evidence.
+This checkpoint used Pax with a cloud shell, GitHub access, public manufacturer
+documents, Python and a locally available Pillow codec. No purchase or paid
+add-on was used; this does not verify that identical tools, quotas or run time
+are included with the constitution's original $20/month Plus baseline.
