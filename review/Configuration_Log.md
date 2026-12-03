@@ -220,3 +220,52 @@ evidence; propagated resistor-only EPS load. Reproducible tolerance/TCR
 screen reports load and allowable injection threshold, with discharge time
 explicitly unknown. Datasheet test loads and reverse leakage were not treated
 as spacecraft discharge or forward leakage guarantees. Circuit remains open.
+
+## Engineering completion branch (not a design release)
+
+Branch: `degen-1/engineering-completion`. Base: `c71f1eb`. Main is not modified.
+The [completion workplan](Completion_Workplan.md) records the ten exit criteria
+and links the detailed evidence. For each new checkpoint, record what changed,
+why, affected requirements/interfaces and budgets (or explicitly no change),
+source identity/revision, tests and their limits, and unresolved items. Link
+the file-level diff and the evidence. Corrections must preserve the previous
+claim and its reason for replacement in the log or linked evidence.
+
+EC-001 · 2026-12-03 · [Archive custody and audit ledger](https://github.com/degenerateearth/AI-Spacecraft/commit/768c09a).
+Reproduced checkout-only hash failures on 18 archived text inputs. Adjusted
+Git checkout line endings to restore source bytes without rewriting evidence
+hashes. Updated both baseline verification scripts and the closure README:
+ordinary public checks disclose missing local-only sources; strict checks
+reject missing files. Verified the 25 then-present local hashes and deliberately
+confirmed detection of an altered tracked source. Established the completion
+workplan and baseline status. Evidence custody only; no mission requirement,
+part selection, budget or accepted hardware claim changed.
+
+EC-002 · 2026-12-03 · [Radio switched-rail evidence](https://github.com/degenerateearth/AI-Spacecraft/commit/edb4603).
+Added the exact-source switched-domain inventory and linked it from the
+discharge study. A documented quick-discharge switch is an alternate for trade,
+not a substitution. Full capacitance, cross-rail injection, startup and decay
+bounds remain open; no radio schematic, integrated budget or G1 disposition
+changed. See [the rail inventory](../Components/design_baseline/D1-COM-001_switched_domain.md)
+for source versions, conditions and verification limits.
+
+EC-003 · 2026-12-03 · [Battery, camera, harness and offline image decoder](https://github.com/degenerateearth/AI-Spacecraft/commit/e405f12cd4deb6fd38e678c30504298ec323c16b).
+Corrected the exact battery cell's maximum height from 52.0 to 50.5 mm and
+separated standard/low-rate and rapid-charge temperature limits. Archived and
+hashed the exact Panasonic sheet and SkyFox integration STEP via public
+pointers; kept vendor binaries out of Git. Rechecked the camera datasheet,
+logged conflicting typical current figures and left startup current and
+lens/contact configuration open. Flagged incompatible JST crimp/insulation
+dimensions; the alternative is unselected. Updated the completeness matrix
+and the harness check/report to make this limitation visible. No part
+substitution, released fit, new electrical limits or integrated budget revision.
+Added the offline piCAM reconstruction reference, tests and operator notes;
+this contributes to PAY-004, GRD-004 and CDH-002 without closing any. Seven
+host tests passed from a clean checkout, including synthetic VGA JPEG
+reconstruction; the public archive check passed with 25 verified files and
+38 local-only exceptions. No camera, radio or physical hardware was operated.
+
+EC-004 · 2026-12-03 · Reader-facing documentation reconciliation. Backfilled
+EC-001 through EC-003 into this main configuration log and defined what belongs
+in each future checkpoint. Documentation only; no requirements, parts, budget,
+verification results or maturity status changed.
