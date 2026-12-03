@@ -8,6 +8,11 @@ purchase, operate RF or hardware, file, or contact third parties in this pass.
 
 ## Configuration and claims
 
+Every checkpoint must update the [configuration log](Configuration_Log.md)
+with the changes, rationale, affected requirements and budgets, source and
+verification links, and remaining limits. Keep it reader-facing; cite the
+commit or file diff for the complete set of edits.
+
 - Branch started from `c71f1eb0b3a234c2f0fb9ddcabb7293bf9181bc0`.
 - The [detailed-design completeness register](../Components/design_baseline/COMPLETENESS_MATRIX.md)
   describes the current BIRDS-derived design; the earlier mixed-vendor
