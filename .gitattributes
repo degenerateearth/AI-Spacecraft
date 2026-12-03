@@ -1,0 +1,20 @@
+# These tracked upstream files reproduce their archived raw bytes with CRLF.
+# Keep the committed blob normalized while preserving the custody hash on checkout.
+"/SOURCES/components/Quetzal1_ADM/ADM_README.md" text eol=crlf
+"/SOURCES/components/Quetzal1_ADM/LICENSE_CC-BY-SA-4.0.txt" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_EM_frame6X v14.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame1 v6.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame1F v12.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame2 v6.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame2S v15.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame3 v15.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame4 v8.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame5A v29.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame5B v14.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame6Y v15.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/B4_frame7_updated_after_FM v2.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/BIRDS4_FM_Final v7.step" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/LICENSE_MIT.txt" text eol=crlf
+"/SOURCES/components/BIRDS4_Structure/UPSTREAM_README.md" text eol=crlf
+"/SOURCES/components/D1_FAB/BIRDS4_FAB_LICENSE_MIT.txt" text eol=crlf
+"/SOURCES/components/D1_FAB/BIRDS4_FAB_UPSTREAM_README.md" text eol=crlf

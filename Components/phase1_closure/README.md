@@ -22,7 +22,7 @@ python Components/phase1_closure/generate_register.py
 python Components/phase1_closure/verify_register.py
 ```
 
-The generator uses the preserved earlier operating-set CSV and the closure source manifest plus explicit reviewed revisions in the script. It produces the consolidated JSON, readable Markdown and source index. The script and inputs are versioned; generated JSON is the consolidated exchange format. Verification checks record IDs, source references, custom work-package coverage and archive hashes. It does not validate engineering adequacy or claim an independent review.
+The generator uses the preserved earlier operating-set CSV and the closure source manifest plus explicit reviewed revisions in the script. It produces the consolidated JSON, readable Markdown and source index. The script and inputs are versioned; generated JSON is the consolidated exchange format. Verification checks record IDs, source references, custom work-package coverage and archive hashes. A fresh public checkout reports intentionally local-only files as **not verified**; present files with wrong hashes and missing redistributable files remain errors. For an archive-completeness check against the owner's full local evidence archive, add `--require-local-archive`. Use `--write-report` only when intentionally replacing the dated report. Checks do not validate engineering adequacy or constitute independent review.
 
 ## Cost treatment
 

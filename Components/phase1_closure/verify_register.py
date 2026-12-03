@@ -1,8 +1,16 @@
+import argparse
 import hashlib
 import json
 import pathlib
 import re
 import sys
+
+parser = argparse.ArgumentParser(description="Check historical Phase 1 records and archive custody.")
+parser.add_argument("--require-local-archive", action="store_true",
+                    help="fail also if local-only evidence is unavailable")
+parser.add_argument("--write-report", action="store_true",
+                    help="replace the checked-in verification report with this run")
+args = parser.parse_args()
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 CLOSURE = ROOT / "Components" / "phase1_closure"
@@ -51,16 +59,22 @@ for item in items:
         elif not source_id.startswith(("E", "S", "TMI")) and not source_id.startswith("engineering/"):
             warnings.append(f"{item['id']}: nonstandard evidence reference {source_id}")
 
+verified_files, missing_local = 0, 0
 for source_id, row in manifest.items():
     if row.get("status") != "RETRIEVED":
         continue
     path = ROOT / row["local_path"]
-    if not path.exists():
-        errors.append(f"{source_id}: archived file missing: {path.relative_to(ROOT)}")
+    if not path.is_file():
+        missing_local += 1
+        is_local_only = row.get("redistribution", "").upper().startswith("LOCAL ONLY")
+        findings = warnings if is_local_only and not args.require_local_archive else errors
+        findings.append(f"{source_id}: archived file missing: {path.relative_to(ROOT)}")
         continue
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     if digest != row.get("sha256"):
         errors.append(f"{source_id}: archive hash mismatch")
+    else:
+        verified_files += 1
 
 for name in ("component_register.md", "alternative_review.md", "completeness_audit.md", "source_index.md"):
     if not (CLOSURE / name).exists():
@@ -76,7 +90,8 @@ report = [
     "# Component-register verification",
     "",
     f"Records checked: {len(items)}",
-    f"Archived source hashes checked: {sum(1 for row in manifest.values() if row.get('status') == 'RETRIEVED')}",
+    f"Archived files whose SHA-256 was verified: {verified_files}",
+    f"Archived files missing (not verified): {missing_local}",
     f"Errors: {len(errors)}",
     f"Warnings: {len(warnings)}",
     "",
@@ -86,6 +101,8 @@ if errors:
     report += ["", "## Errors", ""] + [f"- {line}" for line in errors]
 if warnings:
     report += ["", "## Warnings", ""] + [f"- {line}" for line in warnings]
-(CLOSURE / "verification_report.md").write_text("\n".join(report) + "\n", encoding="utf-8")
-print(f"records={len(items)} errors={len(errors)} warnings={len(warnings)}")
+rendered = "\n".join(report) + "\n"
+if args.write_report:
+    (CLOSURE / "verification_report.md").write_text(rendered, encoding="utf-8")
+print(rendered, end="")
 sys.exit(1 if errors else 0)

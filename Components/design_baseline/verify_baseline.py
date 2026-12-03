@@ -30,6 +30,8 @@ def main() -> int:
         action="store_true",
         help="fail if copyrighted local-only source files are absent",
     )
+    parser.add_argument("--write-report", action="store_true",
+                        help="replace the checked-in verification report with this run")
     args = parser.parse_args()
 
     errors: list[str] = []
@@ -99,11 +101,14 @@ def main() -> int:
         if not path.is_file():
             missing_local.append(row["local_path"])
             continue
-        verified_local += 1
-        if path.stat().st_size != int(row["bytes"]):
+        size_matches = path.stat().st_size == int(row["bytes"])
+        hash_matches = sha256(path).lower() == row["sha256"].lower()
+        if not size_matches:
             errors.append(f"archive byte-count mismatch: {row['local_path']}")
-        if sha256(path).lower() != row["sha256"].lower():
+        if not hash_matches:
             errors.append(f"archive SHA-256 mismatch: {row['local_path']}")
+        if size_matches and hash_matches:
+            verified_local += 1
     if missing_local:
         message = f"{len(missing_local)} local-only archive files absent"
         if args.require_local_archive:
@@ -125,7 +130,8 @@ def main() -> int:
         "result": "PASS" if not errors else "FAIL",
     }
     rendered = json.dumps(result, indent=2) + "\n"
-    (HERE / "verification.json").write_text(rendered, encoding="utf-8")
+    if args.write_report:
+        (HERE / "verification.json").write_text(rendered, encoding="utf-8")
     print(rendered, end="")
     return 0 if not errors else 1
 
