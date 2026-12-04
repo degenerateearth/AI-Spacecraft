@@ -53,3 +53,30 @@ test suite exercises capture through loss, out-of-order delivery, duplicates
 and targeted resend, using only deterministic synthetic input. It does not
 define radio framing, persistence, scheduling, retries per pass, avionics
 RAM use, command security or ground printing.
+
+## Ground archive and print handoff
+
+With the existing Python environment and Pillow installed, pass a reconstructed
+640 × 480 RGB JPEG and the expected SHA-256 from the trusted transfer manifest:
+
+    python3 software/offline/ground_archive.py received.jpg new-archive \
+      --image-id 57 --expected-sha256 <verified-transfer-digest>
+
+Replace the bracketed value with the actual 64-digit digest. Do not substitute
+a fresh hash of the received file without an independent expected value.
+The destination must not exist. The command stores the byte-exact JPEG, a JSON
+manifest with file hashes, and a self-contained `print.html` with only normalized
+PNG pixels. JPEG metadata is not copied to the print file. The page needs no
+network, has no scripts, and claims no capture time or ground location. Open
+it locally and use the browser's print preview before choosing paper and a
+printer. The tool does not issue printer commands.
+
+The tests check matching printable pixels, stable archived JPEG bytes,
+digest and shape rejection, and refusal to overwrite an archive. They drive
+the synthetic UART-to-transfer-to-archive path through selective resend.
+They do not prove printer output, pagination, color, physical paper, or a
+real RF link. The folder should be treated as complete only if the command
+succeeded and its manifest hashes verify. Power-loss persistence and trusted
+provenance storage are still open. PNG encoding and image-decoder behavior
+may vary by Pillow build; per-archive hashes identify outputs, not a promise
+of identical cross-version rendering.

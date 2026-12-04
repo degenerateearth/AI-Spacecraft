@@ -313,3 +313,17 @@ pull acceptance, bend/routing, voltage drop and load/thermal limits. Camera
 header finish remains unknown. No physical verification, part substitution,
 change to controlled budget, or G1 closure. The power mass difference is a
 trade input only.
+
+EC-007 · 2026-12-04 · Auditable offline ground handoff and charger
+permission criteria. Added [archive and print reference](../software/offline/README.md)
+to the synthetic transfer path. Preserves JPEG bytes, records artifact
+digests and writes a standalone print page from normalized pixels.
+All 16 offline tests passed, including byte/pixel equality, CLI digest
+rejection and no-overwrite (Python 3.12.16, Pillow 13.0.0). This advances
+D1-GS-IMG-001 / D1-GS-PRN-001 and PAY-004/GRD-004/CDH-002 without closing
+them; browser print preview, paper and real camera/RF remain unverified.
+Added [CP-01–04](../Components/design_baseline/D1-EPS-001.md) as draft
+acceptance behavior for R10/EPS-004, without changing limits or selecting
+hardware. Exact harness PDF byte custody remains open; EC-006 source
+references and nominal trade stay intact. No mission, part, budget, G1
+status or physical verification claim changed. No paid add-on was used.

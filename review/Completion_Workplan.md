@@ -146,3 +146,23 @@ pair; specify independent safe-state and charge-permission requirements,
 including observable state and restart handling; extend ground file handling
 from offline integrity to an auditable archive/print artifact. G1 stays open;
 no RF or physical test has run. See EC-005 in the configuration log.
+
+### 2026-12-04 checkpoint: offline ground handoff and charging safety
+
+- [Ground archive/print handoff](../software/offline/README.md) preserves the
+  verified JPEG and its digest, emits a hashed manifest and a self-contained
+  print page with decoded pixels. All 16 host tests passed (three new);
+  Python 3.12.16, Pillow 13.0.0. Synthetic capture and injected loss only.
+  Pixel/content validation is not browser print-preview or physical printing.
+- [Charge permission draft](../Components/design_baseline/D1-EPS-001.md):
+  CP-01–04 specify fail-closed sensing and power, reset-resilient allowance,
+  local inhibition and a separately established pack envelope. No circuit,
+  parameter or physical test is released.
+- EC-006 resolved published wire tolerance ranges on paper. Two direct PDF
+  download batches did not yield auditable bytes for the preferred exact
+  TE/JST copies here. Preserve the cited source revisions and do not
+  record an archive hash from a different revision or an error page.
+
+Next: validate the printable page on an ordinary browser, pin exact harness
+sources and reconcile PA-only signal and power cavities, and trade charge
+permission hardware and state accounting. G1 remains open. See EC-007.
