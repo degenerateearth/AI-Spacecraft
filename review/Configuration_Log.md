@@ -281,3 +281,35 @@ affecting R10/EPS-004, still open. Updated the [harness evidence](../Components/
 with the JST catalog and nominal margins; no exact TE tolerance or crimp
 release. No RF framing, part, budget, mission requirement or G1 state changed.
 No purchases, hardware operation, paid add-on or independent review occurred.
+
+EC-006 · 2026-12-04 · Split harness wire/contact trade, analysis only.
+Resolves EC-005's missing published finished-wire tolerance; no build release.
+[TE drawing 55A0111 Rev R, Table I](https://www.mouser.com/datasheet/2/418/1/NG_CD_55A0111_R-668425.pdf#page=1)
+gives 26 AWG at 0.7620–0.8636 mm and 24 AWG at 0.8890–0.9906 mm
+(converted from inch limits). Both ranges fail the existing SPHD-001's
+1.0 mm minimum in the [JST standard PA catalog, p. 6](https://www.jst-mfg.com/product/pdf/eng/ePA-F.pdf#page=6).
+The SPHD-002's 0.76 mm insulation minimum leaves only 0.002 mm for the
+existing 26 AWG signal wire, while the nominal 19 × 38 strand area
+(~0.15 mm²) is within its 0.08–0.21 mm² window. Its 24 AWG label does
+not suffice for the selected 19 × 36 wire, whose nominal strand area
+(~0.24 mm²) exceeds 0.21 mm². Areas are geometric estimates from the
+nominal single-strand [AWG diameters](https://www.coilcraft.com/en-us/other/awg/),
+not measured conductor-area acceptance.
+
+For power only, [TE 55A0811 Rev AA, Table I](https://datasheet.ersaelectronics.com/static/datasheets/te-connectivity-raychem-cable-protection/te-connectivity-raychem-cable-protection-55a0811-10-2-1kf.pdf#page=1)
+supports a paper trade: red and black 55A0811-24-2 / -24-0 with the
+original SPHD-001. OD 1.0922–1.1938 mm and the nominal 19 × 36 area
+fall within its catalog envelope; listed maximum 20 °C wire resistance
+is unchanged. Mass delta at equal allocated length is
+`(2.30 − 2.00) lb/1000 ft × 453.59237 g/lb ÷ 304.8 m/1000 ft × 2.40 m ≈ 1.07 g`.
+For PA-only signals, 55A0811-26 is a less marginal OD trade with SPHD-002;
+its 1.0668 mm upper limit exceeds the [camera terminal's](https://www.molex.com/en-us/products/part-detail/0500798001?display=pdf)
+1.04 mm maximum, so do not generalize it to the camera cable.
+
+Next pass: pin the exact source bytes and revisions, reconcile the
+[D1-HAR-001](../Components/design_baseline/D1-HAR-001.md) material and cavity
+schedule by interface, then check exact availability, crimp tooling and
+pull acceptance, bend/routing, voltage drop and load/thermal limits. Camera
+header finish remains unknown. No physical verification, part substitution,
+change to controlled budget, or G1 closure. The power mass difference is a
+trade input only.
