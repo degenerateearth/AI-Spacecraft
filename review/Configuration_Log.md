@@ -327,3 +327,14 @@ acceptance behavior for R10/EPS-004, without changing limits or selecting
 hardware. Exact harness PDF byte custody remains open; EC-006 source
 references and nominal trade stay intact. No mission, part, budget, G1
 status or physical verification claim changed. No paid add-on was used.
+
+EC-008 · 2026-12-05 · Mapped the EC-006 wire/contact trade to the
+[PA cavity table and reproducible screen](../Components/design_baseline/D1-HAR-001.md).
+Separated 14 power and 18 signal options from ten unassigned ground cavities;
+retained the camera/coax exclusion. Recorded the flight wire-only 1.07 g
+delta and 20 °C straight-wire resistance as derived trade inputs. Two host
+tests passed, including four changed-schedule rejection cases; the 16 offline
+image tests and baseline archive check also passed. No released cavity map,
+requirements, part, limit, integrated budget or G1 disposition changed.
+Exact TE/JST PDF custody, crimp workmanship, routing, load/thermal and
+physical verification remain open. No hardware operated or bought.

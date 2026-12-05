@@ -166,3 +166,19 @@ no RF or physical test has run. See EC-005 in the configuration log.
 Next: validate the printable page on an ordinary browser, pin exact harness
 sources and reconcile PA-only signal and power cavities, and trade charge
 permission hardware and state accounting. G1 remains open. See EC-007.
+
+### 2026-12-05 checkpoint: preliminary PA termination matrix
+
+The [PA cavity trade](../Components/design_baseline/harness_pa_cavity_trade.csv)
+maps EC-006 to 14 power and 18 signal flight cavities; ten service cavities
+are counted but not assigned an alternate. Camera and preterminated coax
+remain outside the PA trade. A regenerated worksheet matched the tracked
+output, and host tests rejected four altered schedules. The 1.07 g wire-only
+mass delta and straight-wire resistance are paper calculations, not a budget
+revision or hardware evidence. Further PDF mirror attempts yielded no usable
+exact bytes in the shell; prior verified source identities remain documented.
+
+Next: establish browser pagination for the ground handoff, proceed with a
+charge-inhibit independence/state-accounting trade, and continue exact harness
+source custody and tolerance/tooling reconciliation. Do not choose a harness
+alternate without electrical/fit and acceptance evidence. See EC-008.
