@@ -338,3 +338,13 @@ image tests and baseline archive check also passed. No released cavity map,
 requirements, part, limit, integrated budget or G1 disposition changed.
 Exact TE/JST PDF custody, crimp workmanship, routing, load/thermal and
 physical verification remain open. No hardware operated or bought.
+
+EC-009 · 2026-12-06 · Added a repeatable
+[Chromium PDF verifier](../software/offline/verify_browser_print.py)
+and [recorded evidence](Chromium_Print_Verification.md). The unchanged
+archive CLI passed the synthetic Letter/A4 tests with one portrait page
+each, intact 4:3 image and complete ID/digest. Fontless output was rejected.
+Advances the software evidence for D1-GS-PRN-001 and GRD-004 without
+closing criterion 7, direct paper output, or RF and live provenance. No
+mission, application behavior, interface, part, budget, safety limit, or
+G1 disposition changed. No hardware operated or bought.

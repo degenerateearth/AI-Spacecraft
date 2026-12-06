@@ -182,3 +182,16 @@ Next: establish browser pagination for the ground handoff, proceed with a
 charge-inhibit independence/state-accounting trade, and continue exact harness
 source custody and tolerance/tooling reconciliation. Do not choose a harness
 alternate without electrical/fit and acceptance evidence. See EC-008.
+
+### 2026-12-06 checkpoint: browser-to-PDF ground handoff
+
+[EC-009](Chromium_Print_Verification.md) verified one-page portrait Letter
+and A4 PDFs from the unchanged ground archive CLI and print template.
+The verifier checked image bounds, aspect and raster corners plus the exact
+maximum uint64 ID and complete JPEG digest. It rejected a fontless PDF
+before passing both formats with working fonts. This advances the
+software portion of GRD-004; physical paper and live camera/RF are open.
+
+Next: trade charge-inhibit independence and durable allowance accounting;
+continue exact harness source custody and tooling/load/routing evidence.
+No release, integrated budget revision or G1 disposition changed.

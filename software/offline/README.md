@@ -74,9 +74,23 @@ printer. The tool does not issue printer commands.
 The tests check matching printable pixels, stable archived JPEG bytes,
 digest and shape rejection, and refusal to overwrite an archive. They drive
 the synthetic UART-to-transfer-to-archive path through selective resend.
-They do not prove printer output, pagination, color, physical paper, or a
+These unit tests do not prove pagination, printer output, color, paper, or a
 real RF link. The folder should be treated as complete only if the command
 succeeded and its manifest hashes verify. Power-loss persistence and trusted
 provenance storage are still open. PNG encoding and image-decoder behavior
 may vary by Pillow build; per-archive hashes identify outputs, not a promise
 of identical cross-version rendering.
+
+### Optional Chromium PDF verification
+
+With Python, Pillow, Playwright, a working Chromium with host fonts, and
+PyMuPDF installed:
+
+    python3 software/offline/verify_browser_print.py new-print-evidence
+
+Pass `--chromium /path/to/chromium` to test an existing compatible executable.
+This is a synthetic offline check. It runs the archive CLI, renders Letter
+and A4 without browser headers or footers, checks the full ID and JPEG digest
+inside the page margins, and samples all four image quadrants on the rendered
+PDF. See [the recorded run](../../review/Chromium_Print_Verification.md).
+A valid PDF does not demonstrate physical printer margins or color accuracy.
