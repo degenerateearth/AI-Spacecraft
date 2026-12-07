@@ -348,3 +348,12 @@ Advances the software evidence for D1-GS-PRN-001 and GRD-004 without
 closing criterion 7, direct paper output, or RF and live provenance. No
 mission, application behavior, interface, part, budget, safety limit, or
 G1 disposition changed. No hardware operated or bought.
+
+EC-010 · 2026-12-07 · [Compared charge permission and accounting options](Charge_Permission_Trade.md)
+for CP-01–04 / R10 / EPS-004. Added a review-only model and four host tests:
+570 states and 5,700 event transitions across allowances 0–8, including
+reset, loss of a reservation and ambiguous state. The invariant assumes a
+confirmed monotonic debit and independent bounded hardware grant; stale
+records and physical inhibition are unresolved. No requirements, limits,
+parts, application firmware, integrated budgets or G1 disposition changed.
+No hardware operated or bought.

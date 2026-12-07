@@ -195,3 +195,16 @@ software portion of GRD-004; physical paper and live camera/RF are open.
 Next: trade charge-inhibit independence and durable allowance accounting;
 continue exact harness source custody and tooling/load/routing evidence.
 No release, integrated budget revision or G1 disposition changed.
+
+### 2026-12-07 checkpoint: charge-permission accounting trade
+
+[EC-010](Charge_Permission_Trade.md) compares charger/OBC-only control,
+always-on bookkeeping and an independent hardware window with a durable
+debit before enable. The last is the preferred study, not a selection.
+The review model passed four tests over 570 reachable states and 5,700
+event transitions for dimensionless allowances 0–8; it assumes durable
+monotonic state and a bounded hardware grant. No pack limit or bench result.
+
+Next: screen exact local inhibit and persistence candidates, build the
+common-cause fault matrix, and continue harness documentary/tooling work.
+R10, EPS-004 and G1 stay open.
