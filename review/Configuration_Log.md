@@ -357,3 +357,11 @@ confirmed monotonic debit and independent bounded hardware grant; stale
 records and physical inhibition are unresolved. No requirements, limits,
 parts, application firmware, integrated budgets or G1 disposition changed.
 No hardware operated or bought.
+
+EC-011 · 2026-12-08 · [Screened four charge-permission candidates](Charge_Permission_Candidate_Screen.md)
+and documented six common-cause failure cases for CP-01–04 / R10 / EPS-004.
+Rejected TPS22917 directly on the frozen 6.0 V bus; support for other roles
+is conditional and no substitute was selected. Recorded three TI source
+hashes without modifying controlled archives; no Infineon hash claimed.
+No part, limit, operating interface, controlled budget, code, or G1
+disposition changed. No hardware operated or bought.

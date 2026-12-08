@@ -208,3 +208,17 @@ monotonic state and a bounded hardware grant. No pack limit or bench result.
 Next: screen exact local inhibit and persistence candidates, build the
 common-cause fault matrix, and continue harness documentary/tooling work.
 R10, EPS-004 and G1 stay open.
+
+### 2026-12-08 checkpoint: charge-inhibit candidate screen
+
+[EC-011](Charge_Permission_Candidate_Screen.md) compared a window detector,
+two input interruption options and a journal candidate. The 5.5 V
+TPS22917 is unsuitable directly on the nominal 6.0 V charger bus.
+Three exact TI PDFs were retrieved and hashed; the Infineon PDF was
+read via indexing without usable downloaded bytes. Six shared-fault
+cases split physical inhibition from accounting assumptions. No role
+is released; R10, EPS-004 and G1 stay open.
+
+Next: screen a non-retriggerable grant approach and independently
+observable deny, trade durable freshness versus fail-closed availability,
+and continue the separate harness tooling/source evidence work.
