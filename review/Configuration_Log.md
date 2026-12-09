@@ -365,3 +365,11 @@ is conditional and no substitute was selected. Recorded three TI source
 hashes without modifying controlled archives; no Infineon hash claimed.
 No part, limit, operating interface, controlled budget, code, or G1
 disposition changed. No hardware operated or bought.
+
+EC-012 · 2026-12-09 · Added a
+[hobbyist sourcing screen](Hobbyist_Sourcing_Screen.md) for charger
+electronics and PA harness tooling. Prefer lower total cost and practical
+small-quantity ordering when technical and safety requirements still hold.
+Documented price/stock limits and a depowered, bench-only precrimp lead
+trade; no assumption that wire is equivalent, and no sourcing or fit
+release. No mission, part, integrated budget or G1 disposition changed.

@@ -222,3 +222,14 @@ is released; R10, EPS-004 and G1 stay open.
 Next: screen a non-retriggerable grant approach and independently
 observable deny, trade durable freshness versus fail-closed availability,
 and continue the separate harness tooling/source evidence work.
+
+### 2026-12-09 checkpoint: affordable prototype sourcing
+
+[EC-012](Hobbyist_Sourcing_Screen.md) adds dated distributor routes and
+small-order price observations for charger candidates, PA contacts and tools.
+A roughly $1,076 pair of dedicated crimp tools dominates the PA prototype
+cost; a $0.52 per-position factory lead is worth checking for a depowered
+mock-up, not a flight substitute. No hardware was selected.
+
+Next: verify the exact small mock-up housing/route and tool compatibility;
+continue independent charger cutoff, durable state and harness acceptance.
