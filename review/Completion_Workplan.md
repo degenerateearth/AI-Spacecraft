@@ -233,3 +233,15 @@ mock-up, not a flight substitute. No hardware was selected.
 
 Next: verify the exact small mock-up housing/route and tool compatibility;
 continue independent charger cutoff, durable state and harness acceptance.
+
+### 2026-12-10 checkpoint: isolated PA connector fit coupon
+
+[EC-013](PA_Depowered_Fit_Coupon.md) ties the two-position JST housing and
+with-boss mate to the factory lead's drawing, pins two manufacturer-document
+hashes, and defines a small standalone coupon with latch and pin-map
+acceptance checks. The six-piece screen is about $1.66 before freight and
+bench supplies. No parts ordered or hardware tested; no BOM change.
+
+Next: use this evidence to review the larger housing/routing interfaces and
+flight tooling acceptance separately. Continue independent charger-window
+and durable-state fault analysis before any first-power-up procedure.

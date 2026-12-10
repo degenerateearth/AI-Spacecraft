@@ -373,3 +373,15 @@ small-quantity ordering when technical and safety requirements still hold.
 Documented price/stock limits and a depowered, bench-only precrimp lead
 trade; no assumption that wire is equivalent, and no sourcing or fit
 release. No mission, part, integrated budget or G1 disposition changed.
+
+EC-013 — 2026-12-10. Added the [isolated PA fit coupon](PA_Depowered_Fit_Coupon.md)
+to resolve the paper-mating question before a larger harness mock-up.
+Traced APAPA22K305 Rev 2 to the standard PAP-02V-S and the with-boss header,
+pinned two manufacturer-document hashes, recorded small-order pricing and
+alternate routes, and added a future latch and two-closed/four-open pin-map
+check. Clarified the lead's inside-length tolerance and distinction between
+unit- and quantity-tier estimates. Evidence affects D1-HAR-001's fixture
+verification path only. Parts subtotal is not landed cost; no controlled
+requirements, BOM, budgets, electrical interfaces or G1 disposition changed.
+No hardware, RF or purchasing activity. Repository host checks are regression
+evidence only; they do not verify the fit coupon.
