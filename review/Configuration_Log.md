@@ -385,3 +385,12 @@ verification path only. Parts subtotal is not landed cost; no controlled
 requirements, BOM, budgets, electrical interfaces or G1 disposition changed.
 No hardware, RF or purchasing activity. Repository host checks are regression
 evidence only; they do not verify the fit coupon.
+
+EC-014 — 2026-12-11. Added the [charger timer and rearm paper screen](Charge_Window_Timer_Screen.md)
+for CP-01–04, R10 and EPS-004. Compared exact orderable candidates and dated
+small-lot U.S. routes; identified a TI clear-release trigger hazard and rejected
+a retriggerable timer as the sole bound. Logged seven fault/observation cases,
+TI datasheet hash, ADI indexed-only limitation and remaining physical and
+journal evidence. Verified against existing host regressions only. No
+requirements, settings, BOM, budgets, integrated interface, hardware or
+G1 status changed.

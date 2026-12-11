@@ -245,3 +245,16 @@ bench supplies. No parts ordered or hardware tested; no BOM change.
 Next: use this evidence to review the larger housing/routing interfaces and
 flight tooling acceptance separately. Continue independent charger-window
 and durable-state fault analysis before any first-power-up procedure.
+
+### 2026-12-11 checkpoint: independent charge-window timer screen
+
+[EC-014](Charge_Window_Timer_Screen.md) compares two non-retriggerable
+timer candidates and rejects a retriggerable part as sole duration control.
+A seemingly safe clear release on the TI candidate can produce a pulse
+with a pending input; rearm must therefore be separated from both reset
+release and fault recovery. Added sourcing and seven discriminating
+verification cases. No nominal charge duration or hardware chosen.
+
+Next: review a deny-dominant rearm topology and independently observable
+current versus permit state; model stale-ledger recovery explicitly before
+attempting a released schematic or powered prototype.
