@@ -258,3 +258,17 @@ verification cases. No nominal charge duration or hardware chosen.
 Next: review a deny-dominant rearm topology and independently observable
 current versus permit state; model stale-ledger recovery explicitly before
 attempting a released schematic or powered prototype.
+
+### 2026-12-12 checkpoint: charge-ledger freshness
+
+[EC-015](Charge_Ledger_Freshness.md) gives a counterexample to booting from
+a checksum-valid journal after intact rollback. It screens lockout versus a
+separate durable frontier and defines rejection of ambiguous pairings. The
+bounded Python review check confirms 45 current, 120 stale and 120
+counter-ahead observations for abstract capacities 0–8. No circuit, part,
+pricing or pack limit was established.
+
+Next: complete the deny/current-observation fault matrix across surviving
+rails, disconnected sensing and stuck-on interruption, and keep harness
+source/fit closure independent. A physically independent default-deny
+path and proven durable state remain prerequisites for a powered proposal.

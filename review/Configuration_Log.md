@@ -394,3 +394,13 @@ TI datasheet hash, ADI indexed-only limitation and remaining physical and
 journal evidence. Verified against existing host regressions only. No
 requirements, settings, BOM, budgets, integrated interface, hardware or
 G1 status changed.
+
+EC-015 — 2026-12-12. Documented why a checksum-valid charge journal alone
+cannot recover a spent allowance after complete power loss and intact rollback.
+[Review and arithmetic check](Charge_Ledger_Freshness.md) distinguish default
+lockout, which costs charging availability, from a separately evidenced
+durable frontier, which costs parts and validation. The bounded check
+covered 45 current, 120 stale and 120 frontier-ahead observations.
+Checked exact FRAM and TPM-spec references; no device or settings chosen.
+CP-01–04, R10 and EPS-004 remain open. No interface, budget, hardware or
+G1 release changed.
