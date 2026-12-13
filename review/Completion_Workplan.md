@@ -272,3 +272,15 @@ Next: complete the deny/current-observation fault matrix across surviving
 rails, disconnected sensing and stuck-on interruption, and keep harness
 source/fit closure independent. A physically independent default-deny
 path and proven durable state remain prerequisites for a powered proposal.
+
+### 2026-12-13 checkpoint: failure coverage for charger deny and observation
+
+[EC-016](Charger_Deny_Current_Observation.md) defines eight paper fault cases
+and an example diagnostic monitor with dated source and sourcing evidence.
+Net current at the pack cannot by itself prove the charger branch is off;
+confirm all charge paths and ensure that stale or faulty readings cannot
+clear deny. No part, limit or schematic established.
+
+Next: map the paper current boundaries against the current EPS feed/return
+inventory and screen interruption/observation paths for common-cause faults.
+Continue exact harness fit evidence separately; powered work is not released.

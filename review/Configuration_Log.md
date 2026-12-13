@@ -404,3 +404,11 @@ covered 45 current, 120 stale and 120 frontier-ahead observations.
 Checked exact FRAM and TPM-spec references; no device or settings chosen.
 CP-01–04, R10 and EPS-004 remain open. No interface, budget, hardware or
 G1 release changed.
+
+EC-016 — 2026-12-13. Added [eight charger fault cases](Charger_Deny_Current_Observation.md)
+that distinguish software intent, physical interruption and independent current
+observation. Demonstrated why a net zero can hide charger activity and why
+a stale observation is unknown, not a pass. Screened one TI shunt observer and
+recorded its datasheet hash and dated small-order listing; no choice released.
+CP-01–04, R10, EPS-004, budgets, harness and G1 remain unchanged and open
+where previously open. No hardware operated or tested.
