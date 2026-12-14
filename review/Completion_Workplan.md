@@ -284,3 +284,20 @@ clear deny. No part, limit or schematic established.
 Next: map the paper current boundaries against the current EPS feed/return
 inventory and screen interruption/observation paths for common-cause faults.
 Continue exact harness fit evidence separately; powered work is not released.
+
+### 2026-12-14 checkpoint: EPS current boundaries and RBF diode exception
+
+[EC-017](EPS_Current_Boundary_Review.md) distinguishes the charger output
+node, actual pack interface and protected load bus. A remaining body diode
+can conduct in one direction after the opposing device fails short, so the
+RBF pair alone cannot support a single-fault bidirectional claim. Corrected
+the design record, not the hardware. Next: resolve return/EGSE/backfeed
+paths and compare separately bounded physical cutoff and observation.
+
+Final self-audit also includes Trace's first-time hobbyist walkthrough:
+begin at the public repo landing page and use a clean anonymous checkout.
+Follow public links without private notes; verify discoverability of the
+review branch, reader instructions, reproducible offline demo, exact
+small-order parts, realistic total costs, wiring and safe first-power-up
+limits. Flag current gaps and contradictions; do not energize hardware
+or equate a plan with reproduction or flight readiness.

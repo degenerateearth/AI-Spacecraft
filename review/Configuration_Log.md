@@ -412,3 +412,12 @@ a stale observation is unknown, not a pass. Screened one TI shunt observer and
 recorded its datasheet hash and dated small-order listing; no choice released.
 CP-01–04, R10, EPS-004, budgets, harness and G1 remain unchanged and open
 where previously open. No hardware operated or tested.
+
+EC-017 — 2026-12-14. [Mapped five EPS boundaries](EPS_Current_Boundary_Review.md)
+and corrected the D1-FAB-001 claim that an opposed two-device RBF pair
+blocks in both directions when one device is shorted. The surviving
+body diode leaves a possible directional path. Scoped this paper finding
+to the pair, kept positive and return/EGSE gaps explicit, and pinned the
+Vishay source hash. CP-01–04, R10, EPS-004 and G1 remain open; no part,
+BOM, budget, procedure or wiring selection changed. Added Trace's
+cold-start hobbyist walkthrough to the final audit workplan.
