@@ -301,3 +301,18 @@ review branch, reader instructions, reproducible offline demo, exact
 small-order parts, realistic total costs, wiring and safe first-power-up
 limits. Flag current gaps and contradictions; do not energize hardware
 or equate a plan with reproduction or flight readiness.
+
+### 2026-12-15 checkpoint: hobbyist cold-start rehearsal
+
+[EC-018](Configuration_Log.md) gives a first-time reader on the review branch
+a [no-hardware image-to-print demo](../software/offline/README.md#start-here-no-hardware-demo).
+The printed-page preview is plainly labeled synthetic; the example neither
+uses the camera nor exercises a wire format, RF, or a physical printer.
+The same command is exercised in the test suite, including archive hashes,
+overwrite refusal, and a missing-dependency error. The default branch still
+lacks a discoverable handoff to this branch; keep that as an audit finding.
+This fixes one reproducibility barrier, not bench or flight readiness.
+
+Next engineering priority remains explicit return, EGSE, and backfeed mapping
+before cutoff/observation selection. The hobbyist audit must still check parts,
+landed cost, assembly, safe power-up and verification from a cold start.

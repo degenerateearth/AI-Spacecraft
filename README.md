@@ -8,6 +8,15 @@ It requires exact verifiable parts, released custom designs, reconciled interfac
 and reproducible engineering analyses. Purchasing and physical testing are later
 validation stages and are not required to complete the theoretical design.
 
+## Start here
+
+Degen-1 is a civilian 1U CubeSat concept for taking occasional Earth photos.
+Try the [five-minute offline image-to-print walkthrough](software/offline/README.md#start-here-no-hardware-demo)
+with a synthetic image, no parts or radio required. This development branch
+is **not a build guide**: the battery/charger, harness, and integrated fit
+still have open checks. Do not order or power hardware from these files.
+See the [current workplan](review/Completion_Workplan.md) for evidence and blockers.
+
 ## First engineering step
 
 The controlling first engineering gate is [Phase 1 component evidence

@@ -18,7 +18,11 @@ class ArchiveError(ValueError):
     """Input did not satisfy the ground archive profile."""
 
 
-def _print_page(png, image_id, digest):
+DEMO_NOTICE = "Synthetic demo image. Not a Degen-1 capture or The Print Test."
+
+
+def _print_page(png, image_id, digest, *, synthetic_demo=False):
+    notice = f"<p><strong>{DEMO_NOTICE}</strong></p>\n" if synthetic_demo else ""
     data = base64.b64encode(png).decode("ascii")
     return f"""<!doctype html>
 <html lang="en">
@@ -35,7 +39,7 @@ small {{ display: block; overflow-wrap: anywhere; }}
 </style>
 <main>
 <h1>Degen-1 image {image_id}</h1>
-<img width="640" height="480" src="data:image/png;base64,{data}" alt="Reconstructed image {image_id}">
+{notice}<img width="640" height="480" src="data:image/png;base64,{data}" alt="Reconstructed image {image_id}">
 <p>640 × 480 pixels. No capture time or ground location asserted.</p>
 <small>Archived JPEG SHA-256: {digest}</small>
 </main>
@@ -43,7 +47,7 @@ small {{ display: block; overflow-wrap: anywhere; }}
 """
 
 
-def prepare_archive(jpeg, image_id, expected_sha256, destination):
+def prepare_archive(jpeg, image_id, expected_sha256, destination, *, synthetic_demo=False):
     """Validate and create an exclusive archive folder; never invoke a printer."""
     if type(image_id) is not int or not 0 <= image_id < 2**64:
         raise ArchiveError("invalid image ID")
@@ -73,7 +77,7 @@ def prepare_archive(jpeg, image_id, expected_sha256, destination):
     except (OSError, Image.DecompressionBombError) as exc:
         raise ArchiveError("JPEG could not be decoded safely") from exc
     png = buffer.getvalue()
-    page = _print_page(png, image_id, digest).encode("utf-8")
+    page = _print_page(png, image_id, digest, synthetic_demo=synthetic_demo).encode("utf-8")
     record = {
         "profile": "D1-OFFLINE-PRINT-1",
         "image_id": image_id,
@@ -83,6 +87,8 @@ def prepare_archive(jpeg, image_id, expected_sha256, destination):
         "capture_time": None,
         "ground_location": None,
     }
+    if synthetic_demo:
+        record["provenance"] = DEMO_NOTICE
     destination = Path(destination)
     outputs = {
         "image.jpg": jpeg,

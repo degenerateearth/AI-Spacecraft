@@ -1,4 +1,32 @@
-# Offline piCAM capture reconstruction
+# Degen-1 offline imaging tools
+
+## Start here: no-hardware demo
+
+From the repository root, use Python 3 and install Pillow in a virtual
+environment. These commands work in a macOS or Linux shell; on Windows
+PowerShell use `py -3 -m venv .venv` and substitute
+`.venv\Scripts\python.exe` for `.venv/bin/python` on the next two lines.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install Pillow
+.venv/bin/python software/offline/demo.py demo-output
+```
+
+Open `demo-output/print.html` in a browser or in its print preview. You
+should see a labeled synthetic test pattern, image ID, and SHA-256. The
+command reports the intentionally missing segment, resends it, and verifies
+the recovered JPEG against the original. The folder also holds `image.jpg`
+and `manifest.json`, with hashes for the JPEG and print file. For another run
+choose a new folder name; existing folders are never overwritten. Installation
+may need internet access; the demo itself does not. No camera, radio, printer
+or private files are needed.
+
+This starts at the simulated transfer, not the physical camera. It is not
+The Print Test: that requires Degen-1 to capture and downlink a real Earth
+image that is then physically printed.
+
+## Offline piCAM capture reconstruction
 
 **Tested on host with synthetic fixtures only.** This is a reference for the
 flight-to-ground image workflow, not flight code, an RF protocol, or a camera
@@ -11,8 +39,9 @@ UART records. Keep the original capture separately for audit.
     python3 software/offline/picam_capture.py capture.bin image.jpg
     python3 -m unittest discover -s software/offline -v
 
-The unit suite is standard-library-only; if Pillow is installed, a separate
-case also generates and decodes a full 640 × 480 JPEG.
+The core transfer and decoder tests run using the standard library. Install
+Pillow to run the full JPEG, archive and demo tests; otherwise those tests
+are skipped.
 
 Reference: [SkyFox piCAM Rev. A/2025](https://skyfoxlabs.com/pdf/piCAM_Datasheet_rev_A_2025.pdf),
 pp. 7–8. Derivation: the documented example has 990 numbered 28-byte
@@ -31,7 +60,7 @@ not demonstrated by the datasheet example. Confirm exact-length padding,
 no-flash output, fixed trailer syntax and timeout/retry behavior. Future work
 includes real-camera captures, bounded flight buffering
 and persistent capture sessions, an application-layer loss/retransmission and
-integrity profile, and a ground print workflow. Do not infer the selected radio's
+integrity profile. The offline print workflow is described below. Do not infer the selected radio's
 payload size, framing, operation or regulation from the UART record format.
 
 ## Offline file transfer reference

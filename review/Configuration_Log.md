@@ -421,3 +421,26 @@ to the pair, kept positive and return/EGSE gaps explicit, and pinned the
 Vishay source hash. CP-01–04, R10, EPS-004 and G1 remain open; no part,
 BOM, budget, procedure or wiring selection changed. Added Trace's
 cold-start hobbyist walkthrough to the final audit workplan.
+
+EC-018 — 2026-12-15. Added a work-branch Start Here, corrected contradictory
+offline README statements, and exposed a self-contained synthetic-image
+transfer and print demo for the cold-start hobbyist audit. The demo drops
+one segment, confirms incomplete data cannot be released, resends it,
+compares the reconstructed JPEG byte-for-byte with the source, and archives
+the original and its self-contained print page. Both the page and JSON label
+synthetic provenance. Uses the existing in-repo transfer and archive code
+from EC-007–009 (parent 6422c0e), plus Pillow; no external imagery. Changes
+affect only software verification and reader documentation; no requirements,
+interface limits, BOM, budgets, or G1 disposition changed. No added paid
+tools or hardware. Main was deliberately not modified. The default public
+README still does not direct a new visitor to this walkthrough.
+
+Verification from a clean Linux checkout: Python 3.12.16 with Pillow 13.0.0
+installed in a new venv, 18 offline + 4 safety-review + 2 design-baseline
+tests passed. Baseline source check verified 25 hashes with 39 known local-only
+files absent; 43 Boolean inhibit checks passed (logic only). The documented
+demo command recovered segment 10 of 19 and left all three files. This run's
+JPEG SHA-256 was `63d25d63822f1c985c039ba51d91f483776442ff202cef0bb21b2abebb414446`;
+HTML SHA-256 was `c1858cb36d31552c344cd9c2661cc70ded3fd2e05b3aa30875ebbc7a73090ff8`.
+The browser executable on this host was unavailable; this checkpoint did
+not reverify pagination or print to paper. macOS and Windows were not tested.
