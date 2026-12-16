@@ -444,3 +444,15 @@ JPEG SHA-256 was `63d25d63822f1c985c039ba51d91f483776442ff202cef0bb21b2abebb4144
 HTML SHA-256 was `c1858cb36d31552c344cd9c2661cc70ded3fd2e05b3aa30875ebbc7a73090ff8`.
 The browser executable on this host was unavailable; this checkpoint did
 not reverify pagination or print to paper. macOS and Windows were not tested.
+
+EC-019 — 2026-12-16. Added [a service and return path review](Service_Port_Return_Backfeed_Review.md)
+and clarified the D1-FAB-001 service connector hold. Traced five return
+boundaries and all ten service cavities by group. The schematic and breakout
+do not yet establish that host-driven signals cannot feed an unpowered rail.
+Two hashed Microchip programming specs show why the main PIC18 and reset
+PIC16 cannot share an assumed MCLR/VPP drive contract. No part selection,
+BOM, budget, schematic, wiring, operating permission or G1 change. Public
+host regressions verify repository consistency only, not electrical isolation.
+Verification: 24 host tests passed; 25 archived source hashes verified with
+39 known local-only absences; 43 Boolean inhibit checks passed. The Boolean
+model does not cover the analog return and protection paths reviewed here.

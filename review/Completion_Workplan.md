@@ -316,3 +316,15 @@ This fixes one reproducibility barrier, not bench or flight readiness.
 Next engineering priority remains explicit return, EGSE, and backfeed mapping
 before cutoff/observation selection. The hobbyist audit must still check parts,
 landed cost, assembly, safe power-up and verification from a cold start.
+
+### 2026-12-16 checkpoint: service and return paths
+
+[EC-019](Service_Port_Return_Backfeed_Review.md) inventories return pairs,
+alternate bonds and the service signal groups. The chip families have
+different programming-entry contracts, so the generic pin name does not
+release a connection. Next, resolve the target and external tool boundary,
+annotate exact rails/return joins and compare the charger cutoff with a
+distinct observation path. Continue exact, small-lot sourcing only where
+the interface is bounded. No physical validation credit. The synthetic
+preview's archive integrity was reproduced, but browser Letter pagination
+remains unverified, independent of this engineering checkpoint.
