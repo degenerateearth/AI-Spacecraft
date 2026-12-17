@@ -328,3 +328,12 @@ distinct observation path. Continue exact, small-lot sourcing only where
 the interface is bounded. No physical validation credit. The synthetic
 preview's archive integrity was reproduced, but browser Letter pagination
 remains unverified, independent of this engineering checkpoint.
+
+### 2026-12-17 checkpoint: charge cutoff placement
+
+[EC-020](Charger_Cutoff_Placement.md) rejects TS/STAT and the existing load RBF
+as substitutes for a dedicated charger cutoff and observation. Retains an
+input-side concept for comparison, not selection; an output-side candidate
+must resolve OUT voltage sensing and local capacitor behavior. Next define
+exact capacitor and return joins, then bound the residual, reverse and
+alternate currents for the independent cutoff and observation trade.

@@ -456,3 +456,13 @@ host regressions verify repository consistency only, not electrical isolation.
 Verification: 24 host tests passed; 25 archived source hashes verified with
 39 known local-only absences; 43 Boolean inhibit checks passed. The Boolean
 model does not cover the analog return and protection paths reviewed here.
+
+EC-020 — 2026-12-17. [Compared cutoff locations](Charger_Cutoff_Placement.md)
+and distinguished TS command, STAT indication, input interruption and
+delivered-current evidence. Hashed the exact BQ25172 data sheet; scoped
+disabled leakage and restart claims to the actual TI conditions. Flagged
+output-node capacitance and sensing changes if the cutoff moves to OUT.
+Clarified D1-EPS-001's Revision-A values are not a build release and eclipse
+does not prove immediate input collapse. Host regressions passed: 24 tests,
+25 source hashes (39 known local-only absences), and 43 Boolean checks.
+No build, settings, BOM, costs, interface allocation or G1 change.
