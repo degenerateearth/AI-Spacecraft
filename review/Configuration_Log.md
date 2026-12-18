@@ -466,3 +466,14 @@ Clarified D1-EPS-001's Revision-A values are not a build release and eclipse
 does not prove immediate input collapse. Host regressions passed: 24 tests,
 25 source hashes (39 known local-only absences), and 43 Boolean checks.
 No build, settings, BOM, costs, interface allocation or G1 change.
+
+EC-021 — 2026-12-18. [Partitioned the charger storage and return roles](Charger_Residual_Charge_Bound.md)
+at both candidate cutoffs and preserved separate charger-branch and
+physical-pack accounting. The exact TI pin-local bypass joins are supported
+by the rechecked SLUSDY5 PDF hash; fitted bulk/return joins remain open.
+The fail-closed host arithmetic covers delay, finite reservoirs, sustained
+sources and allocated uncertainty without netting discharge. Both physical
+cases remain unbounded with the current evidence. Six new synthetic unit
+tests passed; total 30 host tests, 25 source hashes (39 known local-only
+absences) and 43 Boolean topology checks. No hardware, new selected parts,
+setpoint, schematic, interface, budget, test release or G1 change.

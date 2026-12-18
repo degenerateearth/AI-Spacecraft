@@ -337,3 +337,14 @@ input-side concept for comparison, not selection; an output-side candidate
 must resolve OUT voltage sensing and local capacitor behavior. Next define
 exact capacitor and return joins, then bound the residual, reverse and
 alternate currents for the independent cutoff and observation trade.
+
+### 2026-12-18 checkpoint: residual charge accounting
+
+[EC-021](Charger_Residual_Charge_Bound.md) maps which bypass and bulk
+capacitors would remain on the live side of each retained interruption,
+without inventing ground bonds or a fitted schematic. It records a
+fail-closed charge bound at separate charger and pack boundaries. Both
+options remain unbounded with the current evidence. Next resolve the
+converter residual/reverse envelope, complete the physical capacitor and
+return inventory, and establish the pack allocation before comparing
+complete costed options. No powered step is released.
