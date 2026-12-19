@@ -348,3 +348,14 @@ options remain unbounded with the current evidence. Next resolve the
 converter residual/reverse envelope, complete the physical capacitor and
 return inventory, and establish the pack allocation before comparing
 complete costed options. No powered step is released.
+
+### 2026-12-19 checkpoint: reuse-first bench baseline
+
+[EC-022](Reuse_First_Bench_Baseline.md) adopts AMSAT's staged flat-sat
+workflow for the first bench milestone, retains BIRDS as the nearest 1U
+interface reference, and holds PyCubed as a documented but non-drop-in
+alternative. Lead with a modest host/camera rehearsal independent of the
+unreleased spacecraft power system. Next make the capture recipe
+reproducible, then verify one exact economical camera/host/cable combination
+and its pass/fail checks. December 2028 is a hobbyist build planning horizon,
+not a launch or readiness claim. Prior charger evidence and G1 remain open.

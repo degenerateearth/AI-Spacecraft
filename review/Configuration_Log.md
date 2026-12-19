@@ -477,3 +477,12 @@ cases remain unbounded with the current evidence. Six new synthetic unit
 tests passed; total 30 host tests, 25 source hashes (39 known local-only
 absences) and 43 Boolean topology checks. No hardware, new selected parts,
 setpoint, schematic, interface, budget, test release or G1 change.
+
+EC-022 — 2026-12-19. Compared revision-linked AMSAT CubeSatSim, BIRDS-5
+and PyCubed primary build, source and license records. Changed work order
+to an isolated wired camera-to-page bench milestone before additional
+paper-only spacecraft power trades, using the intact no-hardware demo as
+its entry point. BIRDS interface basis, R10/EPS-004, CP-01–04, G1,
+budgets, BOM and The Print Test criteria unchanged. No hardware or RF
+operated, no component selected, no original assets copied, no external
+contact. Evidence and acceptance gaps: [reuse-first baseline](Reuse_First_Bench_Baseline.md).
