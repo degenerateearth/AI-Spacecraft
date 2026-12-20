@@ -486,3 +486,12 @@ its entry point. BIRDS interface basis, R10/EPS-004, CP-01–04, G1,
 budgets, BOM and The Print Test criteria unchanged. No hardware or RF
 operated, no component selected, no original assets copied, no external
 contact. Evidence and acceptance gaps: [reuse-first baseline](Reuse_First_Bench_Baseline.md).
+
+EC-023 — 2026-12-20. [Cabled camera rehearsal](Cabled_Camera_Bench.md)
+adds a documented USB-only topology, dated single-unit cost references and
+a local-still sender/receiver workflow. Twenty offline tests passed on
+Linux, including synthetic wide still, exact archive, wrong digest with
+no output, and invalid input. Camera, Windows setup and printer untested.
+Touches PAY-004/GRD-004 evidence only; none closes. No flight BOM, power,
+mass, data allocation, gate or Print Test status change. No external
+contact, purchase or hardware operation.

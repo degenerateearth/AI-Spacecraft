@@ -359,3 +359,13 @@ unreleased spacecraft power system. Next make the capture recipe
 reproducible, then verify one exact economical camera/host/cable combination
 and its pass/fail checks. December 2028 is a hobbyist build planning horizon,
 not a launch or readiness claim. Prior charger evidence and G1 remain open.
+
+### 2026-12-20 checkpoint: cabled camera recipe
+
+[EC-023](Cabled_Camera_Bench.md) documents the exact stock USB camera and
+no-new-parts alternative, the capture-to-page steps and objective acceptance
+checks. The software normalizes a bounded still, preserves the original,
+and provides a sender digest independently of the receiver copy. Next
+exercise the written recipe on a real host and camera when authorized;
+for independent work, make the public bench entry point easier to discover
+and audit without treating the rehearsal as flight evidence.

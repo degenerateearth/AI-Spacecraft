@@ -26,6 +26,13 @@ This starts at the simulated transfer, not the physical camera. It is not
 The Print Test: that requires Degen-1 to capture and downlink a real Earth
 image that is then physically printed.
 
+## Next: cabled camera bench rehearsal
+
+The [camera-to-page bench guide](../../review/Cabled_Camera_Bench.md) lists
+an affordable USB camera or a no-purchase option, and shows how to save
+a real local still and verify the archive. Only the file path was tested
+with fixtures. No spacecraft hardware, RF, or printer is required.
+
 ## Offline piCAM capture reconstruction
 
 **Tested on host with synthetic fixtures only.** This is a reference for the

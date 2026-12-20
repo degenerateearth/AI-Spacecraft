@@ -21,8 +21,11 @@ class ArchiveError(ValueError):
 DEMO_NOTICE = "Synthetic demo image. Not a Degen-1 capture or The Print Test."
 
 
-def _print_page(png, image_id, digest, *, synthetic_demo=False):
-    notice = f"<p><strong>{DEMO_NOTICE}</strong></p>\n" if synthetic_demo else ""
+BENCH_NOTICE = "Local bench rehearsal. Not a Degen-1 capture or The Print Test."
+
+
+def _print_page(png, image_id, digest, provenance):
+    notice = f"<p><strong>{provenance}</strong></p>\n" if provenance else ""
     data = base64.b64encode(png).decode("ascii")
     return f"""<!doctype html>
 <html lang="en">
@@ -47,8 +50,11 @@ small {{ display: block; overflow-wrap: anywhere; }}
 """
 
 
-def prepare_archive(jpeg, image_id, expected_sha256, destination, *, synthetic_demo=False):
+def prepare_archive(jpeg, image_id, expected_sha256, destination, *, synthetic_demo=False, local_bench=False):
     """Validate and create an exclusive archive folder; never invoke a printer."""
+    if synthetic_demo and local_bench:
+        raise ArchiveError("choose only one provenance label")
+    provenance = DEMO_NOTICE if synthetic_demo else BENCH_NOTICE if local_bench else None
     if type(image_id) is not int or not 0 <= image_id < 2**64:
         raise ArchiveError("invalid image ID")
     if not isinstance(expected_sha256, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", expected_sha256):
@@ -77,7 +83,7 @@ def prepare_archive(jpeg, image_id, expected_sha256, destination, *, synthetic_d
     except (OSError, Image.DecompressionBombError) as exc:
         raise ArchiveError("JPEG could not be decoded safely") from exc
     png = buffer.getvalue()
-    page = _print_page(png, image_id, digest, synthetic_demo=synthetic_demo).encode("utf-8")
+    page = _print_page(png, image_id, digest, provenance).encode("utf-8")
     record = {
         "profile": "D1-OFFLINE-PRINT-1",
         "image_id": image_id,
@@ -87,8 +93,8 @@ def prepare_archive(jpeg, image_id, expected_sha256, destination, *, synthetic_d
         "capture_time": None,
         "ground_location": None,
     }
-    if synthetic_demo:
-        record["provenance"] = DEMO_NOTICE
+    if provenance:
+        record["provenance"] = provenance
     destination = Path(destination)
     outputs = {
         "image.jpg": jpeg,
@@ -117,11 +123,13 @@ def main():
     cli.add_argument("output_directory", type=Path)
     cli.add_argument("--image-id", type=int, required=True)
     cli.add_argument("--expected-sha256", required=True)
+    cli.add_argument("--local-bench", action="store_true", help="label a local bench rehearsal")
     args = cli.parse_args()
     try:
         with args.image.open("rb") as source:
             data = source.read(MAX_IMAGE + 1)
-        prepare_archive(data, args.image_id, args.expected_sha256, args.output_directory)
+        prepare_archive(data, args.image_id, args.expected_sha256, args.output_directory,
+                        local_bench=args.local_bench)
     except (OSError, ArchiveError) as exc:
         cli.exit(2, f"{cli.prog}: {exc}\n")
     return 0
