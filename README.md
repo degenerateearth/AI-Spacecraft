@@ -11,11 +11,9 @@ validation stages and are not required to complete the theoretical design.
 ## Start here
 
 Degen-1 is a civilian 1U CubeSat concept for taking occasional Earth photos.
-Try the [five-minute offline image-to-print walkthrough](software/offline/README.md#start-here-no-hardware-demo)
-with a synthetic image, no parts or radio required. This development branch
-is **not a build guide**: the battery/charger, harness, and integrated fit
-still have open checks. Do not order or power hardware from these files.
-See the [current workplan](review/Completion_Workplan.md) for evidence and blockers.
+- **No hardware:** Try the [five-minute offline image-to-print walkthrough](software/offline/README.md#start-here-no-hardware-demo) with a synthetic image.
+- **Build something on your desk:** Follow the [tabletop photo bench assembly guide](review/Tabletop_Photo_Bench.md) to make the target stand and use a stock camera. The physical assembly and Windows capture are documented, not yet verified.
+- **Spacecraft:** This branch is not a spacecraft build release. Battery/charger, harness, and integrated fit still have open checks. Do not order or power spacecraft hardware from these files. See the [current workplan](review/Completion_Workplan.md) for evidence and blockers.
 
 ## First engineering step
 

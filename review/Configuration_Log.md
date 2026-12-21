@@ -495,3 +495,14 @@ no output, and invalid input. Camera, Windows setup and printer untested.
 Touches PAY-004/GRD-004 evidence only; none closes. No flight BOM, power,
 mass, data allocation, gate or Print Test status change. No external
 contact, purchase or hardware operation.
+
+EC-024 — 2026-12-21. [Tabletop photo bench Rev A](Tabletop_Photo_Bench.md):
+documented the hand-cut target stand, normal mounting and stock camera
+connection, parts and conditional costs, and an explicit first-use record.
+Linked it from the engineering branch landing page. $0 incremental assumes
+the listed supplies and compatible Windows host/camera are already owned.
+No real setup, capture or print, no purchase, no RF, no custom powered
+hardware and no flight BOM, interface, budget, G1 or Print Test change.
+Pre-publication Linux check: all 20 offline tests passed, and the Start
+Here link, capture section anchor, cut sizes and acceptance record were
+checked from the branch checkout. These are not physical test results.

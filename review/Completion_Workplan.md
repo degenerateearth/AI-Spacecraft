@@ -369,3 +369,13 @@ and provides a sender digest independently of the receiver copy. Next
 exercise the written recipe on a real host and camera when authorized;
 for independent work, make the public bench entry point easier to discover
 and audit without treating the rehearsal as flight evidence.
+
+### 2026-12-21 checkpoint: tabletop assembly, Rev A
+
+[EC-024](Tabletop_Photo_Bench.md) adds an on-hand cardboard target fixture,
+the stock mounting options, the cabled layout, parts and cost assumptions,
+assembly order and a fill-in pass/fail record. It is discoverable from this
+branch's Start Here. Next independent work: cold-read the assembly and
+check its linked setup and software path; later capture and record the real
+photo on a staffed host when authorized. Main remains untouched; its landing
+page may not point to this branch. No spacecraft hardware or gate closure.
