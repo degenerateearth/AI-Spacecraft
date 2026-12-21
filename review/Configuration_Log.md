@@ -506,3 +506,15 @@ hardware and no flight BOM, interface, budget, G1 or Print Test change.
 Pre-publication Linux check: all 20 offline tests passed, and the Start
 Here link, capture section anchor, cut sizes and acceptance record were
 checked from the branch checkout. These are not physical test results.
+
+EC-025 — 2026-12-21. [Tabletop photo bench Rev B](Tabletop_Photo_Bench.md)
+adds a printable self-contained HTML drawing for the 200 × 165 mm card and
+25 mm fold. The manual route, cardboard material, USB interfaces, and
+conditional cost baseline stay unchanged; printing adds optional paper
+and ink. Anonymous checkout confirmed the branch README links to the guide
+and main's README has no branch/bench pointer. Checked SVG size, fold
+position, both 50 mm scale bars, Letter page fit by dimensions and absence
+of external dependencies. Twenty offline software tests passed. Headless
+browser rendering could not run on this host; actual pagination and physical
+scale, assembly and capture remain unverified. No flight BOM, budgets,
+G1, or Print Test change. Main unchanged.

@@ -1,6 +1,6 @@
-# EC-024 — Build the tabletop photo bench (Rev A)
+# Build the tabletop photo bench (Rev B)
 
-**Ground-only assembly guide · documented, not physically tested · 2026-12-21.**
+**Ground-only assembly guide · EC-024 / EC-025 · documented, not physically tested · 2026-12-21.**
 This builds a reusable stand for a test target and a stock camera setup, not a
 CubeSat chassis. It rehearses one part of the Earth-photo mission: acquire a
 fresh photo, hand it to the ground tools, and open a printable page.
@@ -53,13 +53,26 @@ computer or monitor on loose objects. If the target is too low for the lens,
 tilt the built-in camera with its normal hinge or use the C270's stock pivot and
 move the target. Keep the screen and camera stable.
 
+## Optional full-size target template
+
+[Download the printable HTML](https://raw.githubusercontent.com/degenerateearth/AI-Spacecraft/refs/heads/degen-1/engineering-completion/review/Tabletop_Photo_Target.html) (save as `Tabletop_Photo_Target.html`), or open
+[`Tabletop_Photo_Target.html`](Tabletop_Photo_Target.html) from the downloaded
+repo in a browser. Print US Letter, landscape, at **100% / Actual size**; disable
+headers/footers and any fit setting. Measure both 50 mm bars with your ruler.
+If either is outside 49–51 mm, or if any lines or marks are clipped, use the
+hand-cut method below instead. Do not size the cardboard from an on-screen view.
+The page is optional; it adds one sheet and ink if you already have a printer.
+
 ## Assemble and capture
 
 1. Cut the target card to 200 × 165 mm. Draw a fold line 25 mm from a long
    edge; fold that foot backward. The visible face is 200 × 140 mm. Tape the
    paper patch to the face. Draw four distinct marks about 15 mm inside the
    corners, for example circle, X, square and triangle, and write a fresh short
-   ID in the middle. Use no personal or identifying material.
+   ID in the middle. Use no personal or identifying material. With the optional
+   template, cut the print on the solid rectangle, align it with the cardboard
+   edges and secure it flat before folding; the printed marks replace the paper
+   patch and drawn symbols. Write a fresh ID in marker in the blank center.
 2. Center the face across the 300 mm width of the base, approximately 100 mm
    from its front edge. Tape the foot flat. Cut the 70 × 70 mm scrap diagonally.
    Tape one right triangle behind the face with one short edge on the base and

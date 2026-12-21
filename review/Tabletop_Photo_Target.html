@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Degen-1 tabletop photo target</title>
+<style>
+  @page { size: letter landscape; margin: 10mm; }
+  body { margin: 0; font: 16px system-ui; color: #000; background: #fff; }
+  header { margin: 1rem; max-width: 46rem; }
+  svg { display: block; }
+  @media print { header { display: none; } }
+</style>
+<header>
+  <h1>Degen-1 tabletop photo target</h1>
+  <p>Print one US Letter page in landscape at 100% / Actual size. Turn off fit-to-page and headers/footers. Both printed scale bars must measure 50 mm (±1 mm) before you use this as a template. No printer? Use the hand-drawn instructions in the assembly guide.</p>
+</header>
+<svg xmlns="http://www.w3.org/2000/svg" width="250mm" height="185mm" viewBox="0 0 250 185" role="img" aria-label="200 by 165 millimeter cut outline, 25 millimeter fold foot, four photo marks, and two 50 millimeter scale bars">
+  <g fill="none" stroke="#000" stroke-width=".4">
+    <rect id="cut" x="5" y="3" width="200" height="165"/>
+    <path d="M62 84H148"/>
+    <path id="fold" d="M5 143H205" stroke-dasharray="2 1"/>
+    <path id="x-scale" d="M5 178H55 M5 175V181 M55 175V181"/>
+    <path id="y-scale" d="M218 10V60 M215 10H221 M215 60H221"/>
+  </g>
+  <g fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="20" cy="18" r="5"/>
+    <path d="M185 13l10 10m0-10-10 10"/>
+    <rect x="15" y="123" width="10" height="10"/>
+    <path d="M190 122l-6 11h12Z"/>
+  </g>
+  <g font-family="sans-serif" font-size="3.6" fill="#000">
+    <text x="105" y="69" text-anchor="middle">Write a fresh test ID here</text>
+    <text x="105" y="155" text-anchor="middle">Fold on dashed line. This 25 mm foot goes behind the face.</text>
+    <text x="30" y="174" text-anchor="middle">50 mm horizontal</text>
+    <text x="226" y="37">50 mm<tspan x="226" dy="4.5">vertical</tspan></text>
+    <text x="205" y="179" text-anchor="end">Degen-1 ground rehearsal only · EC-025</text>
+  </g>
+</svg>
+</html>

@@ -379,3 +379,16 @@ branch's Start Here. Next independent work: cold-read the assembly and
 check its linked setup and software path; later capture and record the real
 photo on a staffed host when authorized. Main remains untouched; its landing
 page may not point to this branch. No spacecraft hardware or gate closure.
+
+### 2026-12-21 checkpoint: full-size target, Rev B
+
+[EC-025](Tabletop_Photo_Bench.md#optional-full-size-target-template) adds a
+single-page, offline target template with cut and fold lines, four distinct
+marks, a fresh ID field, and two independent scale checks. Hand-cut assembly
+stays the default for builders without a printer. An anonymous checkout
+confirmed that this branch's Start Here leads to the bench, but the public
+default README has no pointer to the branch or tabletop guide. Keep that
+as a real discoverability gap for the final audit; do not merge main.
+Next independent check: reproduce the printed-page layout digitally and
+cross-check the entire capture-to-page route using only the linked guides.
+No physical tape-up, camera capture or printing verified.
