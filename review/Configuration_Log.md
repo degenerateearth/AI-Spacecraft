@@ -531,3 +531,15 @@ Twenty offline tests passed. Physical target, camera, Windows shell, paper,
 flight assembly, BOM, budget and G1 remain unverified/unmodified. Main
 untouched; no hardware, purchase, contact or RF. Next: advance a bounded
 1U physical assembly stage rather than expand tabletop-only details.
+
+EC-027 — 2026-12-22. [Passive rail practice](Passive_Rail_Mockup.md):
+found the independent BIRDS-4 FM Assembly Procedure Rev 3 at d7eadd98
+(2020-08-03), step 31, and distinguished this from the BIRDS-5 bus
+reference. Five nominal-scale STL exports from retained 3bab47a CAD,
+four different rails and eight brackets, mesh manifest, MIT notices,
+dimensioned orientation key and a resized upstream exploded illustration.
+Five closed-mesh/hash/bounds checks and 20 offline tests pass. Full assembly
+compound export failed on this FreeCAD host; no slice, print, physical
+fit, thread engagement or assembly was tested. Costed ordinary PLA/tape,
+no flight fasteners, no power or purchases. D1-STR-001 and G1 stay open;
+no spacecraft BOM, interfaces, budgets or Print Test change. Main unchanged.

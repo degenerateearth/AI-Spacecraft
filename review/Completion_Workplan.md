@@ -405,3 +405,17 @@ default landing discoverability gap remains. Next independent design
 checkpoint: prioritize a bounded, documented 1U physical assembly stage
 from the BIRDS reference with exact parts and cost, not further optional
 tabletop refinements. Respect unresolved G1 and power safety holds.
+
+### 2026-12-22 checkpoint: passive 1U rail practice
+
+[EC-027](Passive_Rail_Mockup.md) identifies the actual BIRDS-4 Rev 3
+mechanical procedure and extracts the four distinct rail and eight bracket
+instances for the step-31 educational practice set. Five closed STL meshes,
+manifest, license, layout and original step image are provided. One rail
+and its two brackets first, repeat for the other three only after a real
+visual dry-fit; ordinary PLA and removable tape, no load/flight torque.
+Current small-lot prices and conditional cost recorded. Mesh checks and
+20 offline tests pass; no slice, print, physical fit or metal hardware.
+Next: passively close the frame with documented cross-members from this
+same source (grouped fastener solids need separate accounting), rather than
+more tabletop-card refinements. Main unchanged; G1 remains open.

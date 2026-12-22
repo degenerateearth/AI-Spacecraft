@@ -1,0 +1,139 @@
+{
+  "status": "MODELED educational non-flight plastic reference only",
+  "upstream_commit": "3bab47a0f53410ef79005d21321ff659726f0a1c",
+  "freecad_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "parts": [
+    {
+      "file": "rail1.stl",
+      "source": "B4_frame5A v29.step",
+      "source_sha256": "7c03c762bbc00121a835f7e79fe42e7254f816607a29785544ad377a1769a375",
+      "quantity": 1,
+      "source_dimensions_mm": [
+        23.5,
+        113.5,
+        18.5
+      ],
+      "oriented_dimensions_mm": [
+        18.5,
+        113.5,
+        23.5
+      ],
+      "mesh_dimensions_mm": [
+        18.5,
+        113.5,
+        23.5
+      ],
+      "volume_mm3": 8759.036,
+      "mesh_facets": 11898,
+      "closed_mesh": true,
+      "sha256": "8b8ab680c2484b00c8713de8192f65f6e040bdaf5df50a9c6e08a34c5af0000e"
+    },
+    {
+      "file": "rail2.stl",
+      "source": "B4_frame5B v14.step",
+      "source_sha256": "0763d8034f0d377f13013e79153c56f7c586d14ecdea68f53fdfb0e123be72a9",
+      "quantity": 1,
+      "source_dimensions_mm": [
+        23.5,
+        113.5,
+        18.5
+      ],
+      "oriented_dimensions_mm": [
+        18.5,
+        113.5,
+        23.5
+      ],
+      "mesh_dimensions_mm": [
+        18.5,
+        113.5,
+        23.5
+      ],
+      "volume_mm3": 8772.862,
+      "mesh_facets": 11574,
+      "closed_mesh": true,
+      "sha256": "d3071c526bd52c3202590139934ce2d383a1e6566477c854716a1f7e95d57295"
+    },
+    {
+      "file": "rail3.stl",
+      "source": "B4_EM_frame6X v14.step",
+      "source_sha256": "6c553a99125099d90073c72f8493ad61ed5353e432c8daed9463698476c1c066",
+      "quantity": 1,
+      "source_dimensions_mm": [
+        23.5,
+        111.5,
+        18.5
+      ],
+      "oriented_dimensions_mm": [
+        18.5,
+        111.5,
+        23.5
+      ],
+      "mesh_dimensions_mm": [
+        18.5,
+        111.5,
+        23.5
+      ],
+      "volume_mm3": 7943.371,
+      "mesh_facets": 12110,
+      "closed_mesh": true,
+      "sha256": "7e52943e94ef7e7ca3fceca32470f07857f52f8c51050cd59b6e99fd8f38b170"
+    },
+    {
+      "file": "rail4.stl",
+      "source": "B4_frame6Y v15.step",
+      "source_sha256": "b9460b1917ced8e6b49d5ae174ccc03184d81e1aa9590933a4f4fcda2b23bc48",
+      "quantity": 1,
+      "source_dimensions_mm": [
+        23.5,
+        111.5,
+        18.5
+      ],
+      "oriented_dimensions_mm": [
+        18.5,
+        111.5,
+        23.5
+      ],
+      "mesh_dimensions_mm": [
+        18.5,
+        111.5,
+        23.5
+      ],
+      "volume_mm3": 8618.822,
+      "mesh_facets": 10022,
+      "closed_mesh": true,
+      "sha256": "ea005aff89d4f8d8b3178475a98e28894b50011e0d15626bbab2fac887ea4185"
+    },
+    {
+      "file": "bracket.stl",
+      "source": "B4_frame4 v8.step",
+      "source_sha256": "cae06cee7fb69cef06393c5d82a98c94c5327e2e0ddc6b4e97b7bff3e49a81cb",
+      "quantity": 8,
+      "source_dimensions_mm": [
+        6.9,
+        16.0,
+        10.5
+      ],
+      "oriented_dimensions_mm": [
+        6.9,
+        16.0,
+        10.5
+      ],
+      "mesh_dimensions_mm": [
+        6.9,
+        16.0,
+        10.5
+      ],
+      "volume_mm3": 293.828,
+      "mesh_facets": 908,
+      "closed_mesh": true,
+      "sha256": "815e9ad790e62803c8a71968ccfd490dbbcae99ca6a4acc59de08f8764ee3c10"
+    }
+  ]
+}
