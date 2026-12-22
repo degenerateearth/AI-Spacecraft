@@ -42,38 +42,41 @@ damaged cable into the PC. This is an open-table, stock-device workflow.
    capture unverified; do not replace it with the synthetic demo.
 2. In PowerShell, at this repository's root, use Python 3 with the Windows
    launcher. Replace the input path with the original photo's actual path.
-   Choose new output folders on retries. Install may need internet;
+   Choose a fresh run name on retries. Install may need internet;
    normalization and archive creation do not.
 
    ```powershell
    py -3 -m venv .venv
    .\.venv\Scripts\python.exe -m pip install Pillow
    $src = 'C:\path\to\original.jpg'
-   $digest = .\.venv\Scripts\python.exe software/offline/prepare_bench_image.py $src bench-sender
+   $run = 'bench-run-001'
+   if (Test-Path $run) { throw 'Choose a fresh run name' }
+   New-Item -ItemType Directory -Path $run -ErrorAction Stop | Out-Null
+   $digest = .\.venv\Scripts\python.exe software/offline/prepare_bench_image.py $src "$run/sender"
    if ($LASTEXITCODE -ne 0) { throw 'Sender preparation failed' }
-   Copy-Item bench-sender/normalized.jpg bench-received.jpg -ErrorAction Stop
-   .\.venv\Scripts\python.exe software/offline/ground_archive.py bench-received.jpg bench-archive --image-id 57 --local-bench --expected-sha256 $digest
+   Copy-Item "$run/sender/normalized.jpg" "$run/received.jpg" -ErrorAction Stop
+   .\.venv\Scripts\python.exe software/offline/ground_archive.py "$run/received.jpg" "$run/archive" --image-id 57 --local-bench --expected-sha256 $digest
    if ($LASTEXITCODE -ne 0) { throw 'Archive verification failed' }
    ```
 
-   The sender records source and normalized hashes in `bench-sender/sender.json`.
+   The sender records source and normalized hashes in `bench-run-001/sender/sender.json`.
    The receiver uses the sender's expected digest, not a digest regenerated
-   from received bytes. Use a new working directory for each run if you want
-   to preserve the intermediate receiver copy as well; original/sender/archive
-   are not overwritten. Copying a file locally rehearses handoff, not radio
-   transfer. This is an integrity check, not authentication.
+   from received bytes. Each fresh run directory keeps its sender, receiver
+   and archive together; the pre-existing-directory check prevents an ordinary repeat
+   from replacing the receiver. The original remains outside the run. Copying
+   a file locally rehearses handoff, not radio transfer. This is an integrity check, not authentication.
 3. Verify the archived SHA-256 matches the sender JSON. Open
-   `bench-archive/print.html` and confirm the correct card, all four marks, and
+   `bench-run-001/archive/print.html` and confirm the correct card, all four marks, and
    the **Local bench rehearsal** notice. The recorded JPEG must be 640 × 480
    RGB and at most 100,000 bytes. The bounded normalizer preserves aspect ratio
    with black padding, does not promise identical output across codec versions,
    and does not intentionally carry metadata into the derived JPEG.
 4. Negative check using a fresh destination. This must exit 2, report
-   SHA-256 mismatch, and leave no `bench-rejected` directory.
+   SHA-256 mismatch, and leave no `bench-run-001/rejected` directory.
 
    ```powershell
-   .\.venv\Scripts\python.exe software/offline/ground_archive.py bench-received.jpg bench-rejected --image-id 57 --local-bench --expected-sha256 ('0' * 64)
-   if ($LASTEXITCODE -ne 2 -or (Test-Path bench-rejected)) { throw 'Negative check failed' }
+   .\.venv\Scripts\python.exe software/offline/ground_archive.py "$run/received.jpg" "$run/rejected" --image-id 57 --local-bench --expected-sha256 ('0' * 64)
+   if ($LASTEXITCODE -ne 2 -or (Test-Path "$run/rejected")) { throw 'Negative check failed' }
    ```
 
 Record PC/OS and camera identity, test-card label, input filename, digest,

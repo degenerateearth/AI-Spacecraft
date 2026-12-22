@@ -28,10 +28,13 @@ image that is then physically printed.
 
 ## Next: cabled camera bench rehearsal
 
-The [camera-to-page bench guide](../../review/Cabled_Camera_Bench.md) lists
-an affordable USB camera or a no-purchase option, and shows how to save
-a real local still and verify the archive. Only the file path was tested
-with fixtures. No spacecraft hardware, RF, or printer is required.
+Build the [tabletop photo bench](../../review/Tabletop_Photo_Bench.md)
+first: a simple cardboard target stand, a stock camera, exact parts and
+assembly steps, and a copyable acceptance record. Neither a 3D printer
+nor a paper printer is required. That guide links the
+[camera-to-page recipe](../../review/Cabled_Camera_Bench.md#capture-and-verify)
+for the actual local still and archive. Only the software file path was
+exercised with fixtures, not the real physical assembly or camera.
 
 ## Offline piCAM capture reconstruction
 
@@ -130,3 +133,15 @@ and A4 without browser headers or footers, checks the full ID and JPEG digest
 inside the page margins, and samples all four image quadrants on the rendered
 PDF. See [the recorded run](../../review/Chromium_Print_Verification.md).
 A valid PDF does not demonstrate physical printer margins or color accuracy.
+
+### Optional tabletop print verification
+
+The [tabletop target and bench check](../../review/Tabletop_Print_Verification.md)
+uses the same optional tools and a rasterized drawing, not an actual capture:
+
+    python3 software/offline/verify_tabletop_print.py new-tabletop-evidence
+
+It checks separate landscape and portrait Letter PDFs, actual digital scale,
+archive digest, rejected wrong digest and the rasterized output image. Pass
+`--chromium /path/to/chromium` if an existing compatible browser is needed.
+Actual paper scale, camera and Windows operation remain untested.

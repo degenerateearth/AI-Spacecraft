@@ -1,6 +1,6 @@
-# Build the tabletop photo bench (Rev B)
+# Build the tabletop photo bench (Rev C)
 
-**Ground-only assembly guide · EC-024 / EC-025 · documented, not physically tested · 2026-12-21.**
+**Ground-only assembly guide · EC-024 / EC-025 / EC-026 · documented, not physically tested · 2026-12-21.**
 This builds a reusable stand for a test target and a stock camera setup, not a
 CubeSat chassis. It rehearses one part of the Earth-photo mission: acquire a
 fresh photo, hand it to the ground tools, and open a printable page.
@@ -55,13 +55,17 @@ move the target. Keep the screen and camera stable.
 
 ## Optional full-size target template
 
-[Download the printable HTML](https://raw.githubusercontent.com/degenerateearth/AI-Spacecraft/refs/heads/degen-1/engineering-completion/review/Tabletop_Photo_Target.html) (save as `Tabletop_Photo_Target.html`), or open
+[Download the one-page US Letter PDF](Tabletop_Photo_Target_Letter.pdf)
+for the easiest print option, or [download the printable HTML](https://raw.githubusercontent.com/degenerateearth/AI-Spacecraft/refs/heads/degen-1/engineering-completion/review/Tabletop_Photo_Target.html) (save as `Tabletop_Photo_Target.html`), or open
 [`Tabletop_Photo_Target.html`](Tabletop_Photo_Target.html) from the downloaded
 repo in a browser. Print US Letter, landscape, at **100% / Actual size**; disable
 headers/footers and any fit setting. Measure both 50 mm bars with your ruler.
 If either is outside 49–51 mm, or if any lines or marks are clipped, use the
 hand-cut method below instead. Do not size the cardboard from an on-screen view.
-The page is optional; it adds one sheet and ink if you already have a printer.
+The template is optional; it adds one sheet and ink if you already have a
+printer. The [EC-026 digital verification](Tabletop_Print_Verification.md)
+confirms both the PDF drawing dimensions and a separate synthetic bench output.
+It does not prove the physical printer scale or a real camera capture.
 
 ## Assemble and capture
 

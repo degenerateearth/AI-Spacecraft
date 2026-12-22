@@ -392,3 +392,16 @@ as a real discoverability gap for the final audit; do not merge main.
 Next independent check: reproduce the printed-page layout digitally and
 cross-check the entire capture-to-page route using only the linked guides.
 No physical tape-up, camera capture or printing verified.
+
+### 2026-12-22 checkpoint: digitally verified tabletop, Rev C
+
+[EC-026](Tabletop_Print_Verification.md) reproduces the optional full-size
+target as a one-page landscape Letter PDF and the synthetic local-still
+archive as a separate one-page portrait Letter PDF. Geometry, scale bars,
+rehearsal notice, full digest, rasterized image and negative digest check
+verified; real Windows camera, physical assembly and printing remain
+untested. The offline README also links the tabletop build guide; main's
+default landing discoverability gap remains. Next independent design
+checkpoint: prioritize a bounded, documented 1U physical assembly stage
+from the BIRDS reference with exact parts and cost, not further optional
+tabletop refinements. Respect unresolved G1 and power safety holds.

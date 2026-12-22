@@ -518,3 +518,16 @@ of external dependencies. Twenty offline software tests passed. Headless
 browser rendering could not run on this host; actual pagination and physical
 scale, assembly and capture remain unverified. No flight BOM, budgets,
 G1, or Print Test change. Main unchanged.
+
+EC-026 — 2026-12-22. [Digital tabletop check](Tabletop_Print_Verification.md)
+published a measured Letter PDF from the existing HTML; added an optional
+reproducer and a cross-link from the offline entry point. Fixed the cabled
+recipe's receiver-overwrite risk by isolating each trial in a fresh run
+directory. Both original Chromium Letter/A4 tests and the independent
+tabletop fixture passed: target 199.997 × 164.998 mm, fold 24.9997 mm,
+two 49.9993 mm bars; separate output includes all four marks and the
+synthetic ID and digest; wrong digest fails without a completed archive.
+Twenty offline tests passed. Physical target, camera, Windows shell, paper,
+flight assembly, BOM, budget and G1 remain unverified/unmodified. Main
+untouched; no hardware, purchase, contact or RF. Next: advance a bounded
+1U physical assembly stage rather than expand tabletop-only details.
