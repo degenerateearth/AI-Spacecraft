@@ -558,3 +558,22 @@ owned supplies/printer or $25.79 spool/tape before extras based on today's
 price references. Added first-use evidence and optional short video
 record. No purchases, slicer, physical trials, RF, flight BOM, interfaces,
 budget, G1 or Print Test change. Main unchanged.
+
+EC-029 — 2026-12-23. [First desk build Rev A](Hobbyist_Start_Here.md)
+consolidates the two educational paths in a small self-contained ZIP:
+50 manifest-backed files (1,140,610 bytes; SHA-256
+4b0d7f1a1549c1463b8eff58b77226949e39aca3e2c4845546381dd6ade266cf).
+Includes nominal STLs, standalone source STEP files/MIT notices, exact
+guides, target PDF, software, and byte verifiers; excludes the 23 MB
+full upstream assembly/flight engineering record. Shared BOM/tape counted
+once, $0 owned supplies, $25.79 spool/tape, $45.78–55.78 if C270
+also missing (before tax/shipping/extras). Fresh extraction verified 50
+files, ten meshes and 20 unit tests; demo recovered segment 10 of 19
+and archived 9,503-byte synthetic JPEG SHA-256
+63d25d63822f1c985c039ba51d91f483776442ff202cef0bb21b2abebb414446.
+No actual browser/Windows, physical capture, print, slice or fit in this
+checkpoint. Compact camera research: $6.95 Adafruit 5733 board includes
+USB-A cable but lacks fitted enclosure/cable envelope; no selection or
+mounting. C270 outer envelope not demonstrated compatible with the
+nominal central strip. No purchases, new flight design, G1, BOM,
+power, RF, integrated fit or Print Test closure. Main unchanged.

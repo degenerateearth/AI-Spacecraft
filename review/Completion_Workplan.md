@@ -434,3 +434,21 @@ an honest path from photo bench and passive shell toward a real 1U
 prototype; identify the next specific, documented civilian integration
 blocker without adding a new custom powered subsystem. Keep main, G1 and
 all power/flight holds unchanged.
+
+### 2026-12-23 checkpoint: download-and-build desk kit
+
+[EC-029](Hobbyist_Start_Here.md) packages the first desk assembly as a
+single 1.14 MB downloadable archive, with a shared cost/BOM, evidence
+record, linked guides, original nominal STEP subset and MIT notices.
+Fresh isolated extraction confirmed 50 expected files, all ten mesh
+checks and 20 offline tests; local synthetic demo recovered missing
+segment 10/19, with byte-exact archive and labeled page. Model remains
+supported, unpowered plastic and separately located camera. The C270
+stock enclosure is not established to fit in the shell; a $6.95
+bare-board UVC candidate was screened but lacks enclosure/cable
+mounting evidence. Next independent work: choose a demonstrably
+documented enclosed compact ground camera configuration with a real
+US small-lot order route, or reuse an educational enclosure and
+mechanical practice route rather than improvising a mount. Do not
+promote any camera to flight or abandon the original mission; keep
+G1 and power holds open. Main's public discoverability gap persists.
