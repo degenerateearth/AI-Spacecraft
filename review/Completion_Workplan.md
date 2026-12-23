@@ -419,3 +419,18 @@ Current small-lot prices and conditional cost recorded. Mesh checks and
 Next: passively close the frame with documented cross-members from this
 same source (grouped fastener solids need separate accounting), rather than
 more tabletop-card refinements. Main unchanged; G1 remains open.
+
+### 2026-12-22 checkpoint: supported passive frame closure
+
+[EC-028](Passive_Frame_Mockup.md) extends EC-027 to twenty plastic pieces,
+four rail pairs and eight end-ring bars. Five new nominal closed meshes,
+manifest, license, position key, documented material cost and supported
+dry-placement order are published. Isolation of the two grouped source
+bar bodies and the omitted small solids is explicitly recorded; no
+standalone structural assembly or physical fit is established. Both
+mesh archives and 20 offline tests passed. Next consolidate the two
+separate educational build paths into one cold-start milestone card with
+an honest path from photo bench and passive shell toward a real 1U
+prototype; identify the next specific, documented civilian integration
+blocker without adding a new custom powered subsystem. Keep main, G1 and
+all power/flight holds unchanged.

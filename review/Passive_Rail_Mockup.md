@@ -160,8 +160,8 @@ manufacturing tolerances or structural fit. Physical sample count = zero.
   frame extraction and the published illustration control the visual layout.
   The mesh package is not a manufacturing or structural inspection drawing.
 
-Next: develop the coherent **passive frame closure stage** using the
-remaining cross-members from the same pinned assembly. Reconcile the
-source's grouped hardware solids with the original steps and introduce
-bench-only removable joining only when fit is supported. Keep the
+Next: the [passive frame closure stage](Passive_Frame_Mockup.md) adds the
+remaining end-ring cross-members from the same pinned assembly. It isolates
+the bar bodies from grouped hardware-like solids and uses supported dry
+placement only. Keep the
 machined frame, electronics, safety inhibits, G1 and flight release open.

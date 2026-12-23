@@ -543,3 +543,18 @@ compound export failed on this FreeCAD host; no slice, print, physical
 fit, thread engagement or assembly was tested. Costed ordinary PLA/tape,
 no flight fasteners, no power or purchases. D1-STR-001 and G1 stay open;
 no spacecraft BOM, interfaces, budgets or Print Test change. Main unchanged.
+
+EC-028 — 2026-12-22. [Passive frame closure](Passive_Frame_Mockup.md):
+eight end-ring crossbars from BIRDS-4 pinned CAD, five distinct STL
+exports with checksums and MIT notice. Frame1F/3 contain 13 solids; one
+83 mm body retained and twelve small solids per source excluded with
+volume and dimension accounting. Two Frame7 switch-support parts omitted.
+Mapped lower/upper rail pairs from assembled STEP and steps 38–43 of the
+Rev 3 procedure, skipping all electronics/metal fastening. 20-piece
+supported dry layout, no structural joining, no physical fit claim.
+Five crossbar and five rail meshes checked, 20 offline tests passed.
+Full theoretical solid material ~69.5 g PLA; incremental cost $0 with
+owned supplies/printer or $25.79 spool/tape before extras based on today's
+price references. Added first-use evidence and optional short video
+record. No purchases, slicer, physical trials, RF, flight BOM, interfaces,
+budget, G1 or Print Test change. Main unchanged.

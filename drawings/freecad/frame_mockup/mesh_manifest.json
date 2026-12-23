@@ -1,0 +1,348 @@
+{
+  "status": "MODELED ground-only plastic crossbars, no small hardware solids",
+  "upstream_commit": "3bab47a0f53410ef79005d21321ff659726f0a1c",
+  "freecad_version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "parts": [
+    {
+      "file": "baseplate1.stl",
+      "source": "B4_frame1 v6.step",
+      "source_sha256": "9c8181ed484748a332e71c6e82e6670c5cdba2fef978a0d0a6a8f7f8238090b9",
+      "quantity": 1,
+      "source_solid_count": 1,
+      "excluded_smaller_solids": [],
+      "source_dimensions_mm": [
+        6.9,
+        5.0,
+        83.0
+      ],
+      "oriented_dimensions_mm": [
+        83.0,
+        6.9,
+        5.0
+      ],
+      "mesh_dimensions_mm": [
+        83.0,
+        6.9,
+        5.0
+      ],
+      "volume_mm3": 2534.25,
+      "whole_source_volume_mm3": 2534.25,
+      "mesh_facets": 3076,
+      "closed_mesh": true,
+      "sha256": "28ac368c4123dc164153033af31122614b902e9a649a88fd1510a1ea1a3e72d9"
+    },
+    {
+      "file": "baseplate2.stl",
+      "source": "B4_frame1F v12.step",
+      "source_sha256": "0a8b91ec8cc5af23349a35567fe1262253b500837072e2479b5d33f648125647",
+      "quantity": 2,
+      "source_solid_count": 13,
+      "excluded_smaller_solids": [
+        {
+          "volume_mm3": 11.592477,
+          "dimensions_mm": [
+            2.5,
+            2.5,
+            4.0
+          ]
+        },
+        {
+          "volume_mm3": 11.592477,
+          "dimensions_mm": [
+            2.5,
+            2.5,
+            4.0
+          ]
+        },
+        {
+          "volume_mm3": 11.592477,
+          "dimensions_mm": [
+            2.5,
+            4.0,
+            2.5
+          ]
+        },
+        {
+          "volume_mm3": 11.592477,
+          "dimensions_mm": [
+            2.5,
+            4.0,
+            2.5
+          ]
+        },
+        {
+          "volume_mm3": 0.122871,
+          "dimensions_mm": [
+            0.26667,
+            2.2,
+            0.26667
+          ]
+        },
+        {
+          "volume_mm3": 0.122871,
+          "dimensions_mm": [
+            2.2,
+            0.26667,
+            0.26667
+          ]
+        },
+        {
+          "volume_mm3": 0.122871,
+          "dimensions_mm": [
+            0.26667,
+            2.2,
+            0.26667
+          ]
+        },
+        {
+          "volume_mm3": 0.122871,
+          "dimensions_mm": [
+            2.2,
+            0.26667,
+            0.26667
+          ]
+        },
+        {
+          "volume_mm3": 0.028932,
+          "dimensions_mm": [
+            0.41261,
+            0.64868,
+            0.76984
+          ]
+        },
+        {
+          "volume_mm3": 0.028932,
+          "dimensions_mm": [
+            0.76984,
+            0.41261,
+            0.64868
+          ]
+        },
+        {
+          "volume_mm3": 0.028932,
+          "dimensions_mm": [
+            0.76984,
+            0.41261,
+            0.64868
+          ]
+        },
+        {
+          "volume_mm3": 0.028932,
+          "dimensions_mm": [
+            0.41261,
+            0.64868,
+            0.76984
+          ]
+        }
+      ],
+      "source_dimensions_mm": [
+        83.0,
+        5.5,
+        6.9
+      ],
+      "oriented_dimensions_mm": [
+        83.0,
+        6.9,
+        5.5
+      ],
+      "mesh_dimensions_mm": [
+        83.0,
+        6.9,
+        5.5
+      ],
+      "volume_mm3": 2817.64,
+      "whole_source_volume_mm3": 2864.617,
+      "mesh_facets": 3060,
+      "closed_mesh": true,
+      "sha256": "95c97ee4c5f286bf45594436412a3fdc143bcae8507aba90d738513ff9b31b6d"
+    },
+    {
+      "file": "baseplate3.stl",
+      "source": "B4_frame2 v6.step",
+      "source_sha256": "cec09150992a9cc51698fede729c2d0c5cd2067fefecff5645124745753114b5",
+      "quantity": 2,
+      "source_solid_count": 1,
+      "excluded_smaller_solids": [],
+      "source_dimensions_mm": [
+        83.0,
+        5.0,
+        6.9
+      ],
+      "oriented_dimensions_mm": [
+        83.0,
+        6.9,
+        5.0
+      ],
+      "mesh_dimensions_mm": [
+        83.0,
+        6.9,
+        5.0
+      ],
+      "volume_mm3": 2329.763,
+      "whole_source_volume_mm3": 2329.763,
+      "mesh_facets": 3416,
+      "closed_mesh": true,
+      "sha256": "41ff2c33b934bdee2d9c67783669cdd3277c026577b1948012dff865e824359e"
+    },
+    {
+      "file": "baseplate4.stl",
+      "source": "B4_frame2S v15.step",
+      "source_sha256": "9670060a062c4417e30a88f13228c6b8b8651663c218f4856cfb921d1f15bfc6",
+      "quantity": 2,
+      "source_solid_count": 1,
+      "excluded_smaller_solids": [],
+      "source_dimensions_mm": [
+        83.0,
+        5.0,
+        5.9
+      ],
+      "oriented_dimensions_mm": [
+        83.0,
+        5.9,
+        5.0
+      ],
+      "mesh_dimensions_mm": [
+        83.0,
+        5.9,
+        5.0
+      ],
+      "volume_mm3": 1997.335,
+      "whole_source_volume_mm3": 1997.335,
+      "mesh_facets": 4776,
+      "closed_mesh": true,
+      "sha256": "2217ac65e741b6f13cf988147caf3a9da2bcd12961a11221b15c2a5b8a962142"
+    },
+    {
+      "file": "baseplate5.stl",
+      "source": "B4_frame3 v15.step",
+      "source_sha256": "b5220561ea35dd67cceab66b9812d8176ec049879ef858697e969d6db018675d",
+      "quantity": 1,
+      "source_solid_count": 13,
+      "excluded_smaller_solids": [
+        {
+          "volume_mm3": 11.592477,
+          "dimensions_mm": [
+            2.5,
+            2.5,
+            4.0
+          ]
+        },
+        {
+          "volume_mm3": 11.592477,
+          "dimensions_mm": [
+            2.5,
+            4.0,
+            2.5
+          ]
+        },
+        {
+          "volume_mm3": 11.592477,
+          "dimensions_mm": [
+            2.5,
+            2.5,
+            4.0
+          ]
+        },
+        {
+          "volume_mm3": 11.592477,
+          "dimensions_mm": [
+            2.5,
+            4.0,
+            2.5
+          ]
+        },
+        {
+          "volume_mm3": 0.122871,
+          "dimensions_mm": [
+            0.26667,
+            2.2,
+            0.26667
+          ]
+        },
+        {
+          "volume_mm3": 0.122871,
+          "dimensions_mm": [
+            2.2,
+            0.26667,
+            0.26667
+          ]
+        },
+        {
+          "volume_mm3": 0.122871,
+          "dimensions_mm": [
+            0.26667,
+            2.2,
+            0.26667
+          ]
+        },
+        {
+          "volume_mm3": 0.122871,
+          "dimensions_mm": [
+            2.2,
+            0.26667,
+            0.26667
+          ]
+        },
+        {
+          "volume_mm3": 0.028932,
+          "dimensions_mm": [
+            0.41261,
+            0.64868,
+            0.76984
+          ]
+        },
+        {
+          "volume_mm3": 0.028932,
+          "dimensions_mm": [
+            0.76984,
+            0.41261,
+            0.64868
+          ]
+        },
+        {
+          "volume_mm3": 0.028932,
+          "dimensions_mm": [
+            0.41261,
+            0.64868,
+            0.76984
+          ]
+        },
+        {
+          "volume_mm3": 0.028932,
+          "dimensions_mm": [
+            0.76984,
+            0.41261,
+            0.64868
+          ]
+        }
+      ],
+      "source_dimensions_mm": [
+        83.0,
+        5.5,
+        6.9
+      ],
+      "oriented_dimensions_mm": [
+        83.0,
+        6.9,
+        5.5
+      ],
+      "mesh_dimensions_mm": [
+        83.0,
+        6.9,
+        5.5
+      ],
+      "volume_mm3": 2817.64,
+      "whole_source_volume_mm3": 2864.617,
+      "mesh_facets": 3060,
+      "closed_mesh": true,
+      "sha256": "f10661bd15b5b31e0d52656e79216cfe75bc977be855ae0d20474cd9ac0cfd9a"
+    }
+  ]
+}

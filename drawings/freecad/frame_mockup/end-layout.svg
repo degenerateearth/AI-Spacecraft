@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="465" viewBox="0 0 920 465">
+ <style>text{font:16px sans-serif;fill:#202938} .h{font:bold 21px sans-serif} .small{font:13px sans-serif} .rail{fill:#c8d5e8;stroke:#40546e;stroke-width:1.5}.bar{fill:#e7c388;stroke:#775325;stroke-width:1.5}.edge{stroke:#777;stroke-dasharray:5 4;fill:none}</style>
+ <rect width="920" height="465" fill="#fafafa"/>
+ <text x="24" y="32" class="h">Passive frame closure — nominal end-view position key</text>
+ <text x="24" y="55" class="small">Both views look down the same +Z-to−Z direction; not mirrored. Boxes are schematic, not mating profiles.</text>
+ <g transform="translate(85 105)">
+   <text x="140" y="-18" text-anchor="middle" class="h">Lower (−Z)</text>
+   <rect x="0" y="0" width="280" height="280" class="edge"/>
+   <rect x="0" y="0" width="51.8" height="65.8" class="rail"/><rect x="228.2" y="0" width="51.8" height="65.8" class="rail"/>
+   <rect x="0" y="214.2" width="51.8" height="65.8" class="rail"/><rect x="228.2" y="214.2" width="51.8" height="65.8" class="rail"/>
+   <rect x="23.8" y="4.5" width="232.4" height="19.3" class="bar"/><rect x="23.8" y="256.2" width="232.4" height="19.3" class="bar"/>
+   <rect x="4.5" y="23.8" width="19.3" height="232.4" class="bar"/><rect x="256.2" y="23.8" width="19.3" height="232.4" class="bar"/>
+   <text x="140" y="41" text-anchor="middle">BP1 ×1</text><text x="140" y="250" text-anchor="middle">BP2 ×1</text>
+   <text transform="translate(40 140) rotate(-90)" text-anchor="middle">BP3</text><text transform="translate(240 140) rotate(90)" text-anchor="middle">BP3</text>
+   <text x="28" y="86">R2</text><text x="230" y="86">R4</text><text x="28" y="209">R3</text><text x="230" y="209">R1</text>
+   <text x="140" y="130" text-anchor="middle">+Y ↑</text><text x="140" y="155" text-anchor="middle">+X →</text><text x="140" y="181" text-anchor="middle" class="small">100 × 100 mm envelope</text>
+ </g>
+ <g transform="translate(555 105)">
+   <text x="140" y="-18" text-anchor="middle" class="h">Upper (+Z)</text>
+   <rect x="0" y="0" width="280" height="280" class="edge"/>
+   <rect x="0" y="0" width="51.8" height="65.8" class="rail"/><rect x="228.2" y="0" width="51.8" height="65.8" class="rail"/>
+   <rect x="0" y="214.2" width="51.8" height="65.8" class="rail"/><rect x="228.2" y="214.2" width="51.8" height="65.8" class="rail"/>
+   <rect x="23.8" y="4.5" width="232.4" height="19.3" class="bar"/><rect x="23.8" y="256.2" width="232.4" height="19.3" class="bar"/>
+   <rect x="4.5" y="23.8" width="16.5" height="232.4" class="bar"/><rect x="259" y="23.8" width="16.5" height="232.4" class="bar"/>
+   <text x="140" y="41" text-anchor="middle">BP5 ×1</text><text x="140" y="250" text-anchor="middle">BP2 ×1</text>
+   <text transform="translate(40 140) rotate(-90)" text-anchor="middle">BP4</text><text transform="translate(240 140) rotate(90)" text-anchor="middle">BP4</text>
+   <text x="28" y="86">R2</text><text x="230" y="86">R4</text><text x="28" y="209">R3</text><text x="230" y="209">R1</text>
+   <text x="140" y="130" text-anchor="middle">+Y ↑</text><text x="140" y="155" text-anchor="middle">+X →</text><text x="140" y="181" text-anchor="middle" class="small">100 × 100 mm envelope</text>
+ </g>
+ <text x="24" y="420">Lower bar group approximately Z −48.25…−43.25 mm; upper +43.75…+49.25 mm.</text>
+ <text x="24" y="442" class="small">Reference: BIRDS-4 assembled STEP geometry; rail practice brackets not drawn. No fit or structural claim.</text>
+</svg>
