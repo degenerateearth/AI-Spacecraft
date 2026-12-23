@@ -452,3 +452,20 @@ US small-lot order route, or reuse an educational enclosure and
 mechanical practice route rather than improvising a mount. Do not
 promote any camera to flight or abandon the original mission; keep
 G1 and power holds open. Main's public discoverability gap persists.
+
+### 2026-12-23 checkpoint: passive inspection and documented training route
+
+[EC-030](Passive_Inspection_and_Training_Kit.md) adds a printable two-page
+100% Letter inspection supplement: two 100 mm end envelopes, four
+50 mm scale bars, 113.5/111.5/83 mm length references and inventory
+record. Digital dimensions, render, deterministic hash, ten mesh and
+20 offline tests passed. EC-029 ZIP unchanged; separate PDF linked
+from branch start. AMSAT's documented complete no-solder CubeSatSim
+listed $550 shipped US, three in stock; $35 partial PCBs and estimated
+$400 additional parts do not give a novice-ready kit. Prefer existing
+split desk build for low cost, and manufacturer kit as a separate
+future integrated educational reference instead of a new camera mount.
+No new procurement or integration release. Next independent work:
+evidence-based affordable first print access and remaining original
+civilian design/audit; no powered simulation hardware, flight purchase
+or main merge. G1 and all physical checkpoints remain open.

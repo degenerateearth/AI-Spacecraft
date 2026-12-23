@@ -577,3 +577,17 @@ USB-A cable but lacks fitted enclosure/cable envelope; no selection or
 mounting. C270 outer envelope not demonstrated compatible with the
 nominal central strip. No purchases, new flight design, G1, BOM,
 power, RF, integrated fit or Print Test closure. Main unchanged.
+
+EC-030 — 2026-12-23. [Passive inspection and training reference](Passive_Inspection_and_Training_Kit.md):
+new independently reproducible PDF, 2 Letter landscape pages; digital
+100x100 mm envelopes, 50 mm horizontal/vertical bars each page,
+113.5/111.5/83 mm visual length marks and 20-piece count. PDF SHA256
+da7a73ce4a4e53c20d27a791e417a4a73468c370a94f870b76c4cd2b1bc105b3,
+two builds identical. Render inspected, exact digital dimensions
+checked, ten mesh and twenty offline tests passed. Physical paper,
+printer, camera and fit NOT RUN. Branch start links to new supplement;
+EC-029 ZIP frozen. AMSAT no-solder kit store $550 shipped US, displayed
+3 in stock; partial PCB route $35 plus vendor ~400 parts not confirmed
+all-in. This is a later separate educational reference, no retrofit,
+powered operation or flight part selection. No spend, contact, G1,
+flight BOM, power, RF or Print Test change. Main unchanged.
