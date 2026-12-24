@@ -484,3 +484,19 @@ package verification, ten mesh checks, digital PDF checks and 20
 offline tests passed. No slice/print/fit, no new flight components
 or gate closure. Next: prioritize remaining civilian design evidence
 and cold-start audit, not additional passive-only convenience work.
+
+### 2026-12-24 checkpoint: source flight evidence and partial cold-start audit
+
+[EC-032](Reference_Mission_Evidence.md) distinguishes actual BIRDS-4
+Earth-image return (two reporting counts preserved) and reported
+power-related losses from BIRDS-5's March/October 2023 unresolved
+communications evidence. Later ZIMSAT-1 operation statement is recorded
+without claiming technically verified recovery. Two PDFs hashed; no
+redistribution. Updated architecture/source register and README to
+prevent heritage/budget confusion. Fresh main checkout still lacks
+starter-branch pointer; main not changed. Fresh engineering checkout
+verified 100 local file links, original 50-file archive, synthetic
+recovery image, 20 tests, ten meshes, print handoff and inspection PDF.
+Physical trials and flight release remain NOT RUN; this is not the
+final hobbyist or engineering audit. Next prioritize a tractable
+civilian component evidence gap, not another passive cosmetic change.

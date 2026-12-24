@@ -22,6 +22,10 @@ Upstream source is not copied into this repository by this register.
 | Quetzal-1 hardware | `d4d1b59de384701a016a6e17353aff3c8ba64853` | Flight-reference passive ADCS layout and exact D84 selection | CC BY-SA 4.0; flight results are separately evidenced by the 2023 JoSS paper |
 | OreSat antenna | `2f34667e775fc1f36366555dfce7e86039de1d9e` | Tested 436.5 MHz canted-turnstile feed and element-length reference | GPL-3.0; RF prototype evidence only; no flight deployment mechanism is defined |
 
+## Flight-result evidence boundary (2026-12-24)
+
+The four BIRDS rows above are revision-pinned source references, not a blanket flight-success claim. [EC-032](Reference_Mission_Evidence.md) records verified BIRDS-4 imagery and its power-related losses, BIRDS-5's dated unresolved communications investigation, later conflicting operation claim, and source hashes where retrieved. Retain the original CAD license; do not infer the reports/photos share it.
+
 ## Rules for reuse
 
 1. Pin an upstream revision before incorporating files.

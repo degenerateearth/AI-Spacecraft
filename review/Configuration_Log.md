@@ -605,3 +605,18 @@ fit and all physical trials NOT RUN. Independent handoff and original
 ZIP checks, ten mesh checks, PDF geometry and 20 host tests passed.
 No existing starter ZIP/geometry altered, spend, contact, new flight
 BOM, G1, power, RF, integrated fit or Print Test closure. Main unchanged.
+
+EC-032 — 2026-12-24. [Reference mission evidence and cold-start checkpoint](Reference_Mission_Evidence.md).
+BIRDS-4 image-return evidence (90/80 vs 89/81 distinct source counts),
+reported power-related early losses; BIRDS-5 team March/October 2023
+no received signals, unresolved cause; October 2025 Zimbabwe
+operation claim not reconciled into verified image result. Recorded
+two source PDF hashes and references, no redistribution. Architecture
+direction unchanged; historical commercial planning budget labeled
+separate from desk kit and not derivative quote. Fresh main/branch
+checkouts with credential helper disabled: main discoverability FAIL;
+100 relative file links existent; 50-file kit, 20 host tests, ten
+mesh checks, handoff ZIP and inspection PDF verified; synthetic 9503
+byte image matched reference. Physical trial/preliminary design,
+G1, integrated fit, power and Print Test remain open. No spend,
+contact, operation, new flight BOM, or main merge.

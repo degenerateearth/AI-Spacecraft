@@ -35,6 +35,10 @@ revision is supporting evidence, not proof that a Degen-1 derivative will work.
 | OpenLST rev 2.1 | Complete KiCad, Gerbers, exact BOM, firmware, ground tools and extensive related Planet LST flight heritage | Reference PA RFFM6403 is discontinued; STA1120A evidence/order route is incomplete; board connector selections are unfinished; a current derivative requires RF redesign and test | Retained as radio fallback/reference |
 | UPSat open bus | Flown fully open satellite with EPS, OBC, communications, camera software, structures and verification history | The integrated spacecraft is 2U; 2016 parts/tooling need obsolescence review; a 1U repack would be a new mechanical and thermal design | Retained as subsystem and verification reference |
 
+## 2026-12-24 evidence addendum (EC-032)
+
+The direct image-return precedent in the table is BIRDS-4, not a demonstrated BIRDS-5 camera result. Kyutech's March 2023 fault-tree review reports a lack of received signals from all three BIRDS-5 satellites at that checkpoint, with the cause unresolved. A later government account reports ZIMSAT-1 operation without technical image evidence. BIRDS-4 also had early power-related losses. See [reference mission evidence](../review/Reference_Mission_Evidence.md) for dated source records and the distinction between ground documentation, launch, operation and actual imaging. The architecture direction is retained for educational documentation, not qualified by either generation. No hardware selection changes.
+
 ## Selected architecture direction
 
 Degen-1 will use a **BIRDS-derived 1U mechanical and electrical architecture with

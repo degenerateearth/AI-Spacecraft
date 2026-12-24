@@ -485,3 +485,13 @@ part as documented input to a custom panel qualification program, not as
 space-qualified hardware. Sensor mass, radiation response, vacuum compatibility,
 panel attachment/strain relief, readout error and integrated environmental
 performance remain unverified.
+
+**S80–S83 — [EC-032 reference mission evidence and first-reader checkpoint](Reference_Mission_Evidence.md)**
+
+On 2026-12-24 reviewed Kyutech BIRDS-4 results paper and later imaging
+abstract (different exact image counts, both demonstrate recognizable
+Earth imagery), BIRDS-5 March 2023 failure-investigation slides and
+October conference abstract, and Zimbabwe's later operational claim.
+Two retrieved primary PDFs have exact size and SHA256 in EC-032; web
+abstract and statement text read without archiving. No papers/photos
+redistributed, no inherited flight qualification.
