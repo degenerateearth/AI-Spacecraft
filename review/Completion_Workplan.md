@@ -469,3 +469,18 @@ No new procurement or integration release. Next independent work:
 evidence-based affordable first print access and remaining original
 civilian design/audit; no powered simulation hardware, flight purchase
 or main merge. G1 and all physical checkpoints remain open.
+
+### 2026-12-23 checkpoint: printer-free access to passive model
+
+[EC-031](Passive_Print_Service.md) packages all ten previously verified
+STL files unchanged into a standalone print-service handoff ZIP, 20
+pieces split into four sequential batches (3/9/1/7) with quantities,
+hashes and MIT notice. Faribault official policy and fall 2026 bulletin
+document $0.10/g; $2 for a 20 g pilot or $15 for a 150 g allowance are
+illustrative, not quotes. Owatonna request form supports PLA; fee unknown.
+No buying printer, contacting or submitting; test first pair and first
+bar before ordering remainder. Two deterministic builds, independent
+package verification, ten mesh checks, digital PDF checks and 20
+offline tests passed. No slice/print/fit, no new flight components
+or gate closure. Next: prioritize remaining civilian design evidence
+and cold-start audit, not additional passive-only convenience work.

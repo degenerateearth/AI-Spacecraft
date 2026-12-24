@@ -16,6 +16,7 @@ Degen-1 is a civilian 1U CubeSat concept for taking occasional Earth photos.
 - **Build something on your desk:** Follow the [tabletop photo bench assembly guide](review/Tabletop_Photo_Bench.md) to make the target stand and use a stock camera. The physical assembly and Windows capture are documented, not yet verified.
 - **Try a real 1U frame assembly step in plastic:** Follow the [passive rail practice guide](review/Passive_Rail_Mockup.md) with the exact BIRDS-4 frame-derived STL set. Ground-only, no electronics or standing chassis. Not physically verified. Follow the [passive frame closure guide](review/Passive_Frame_Mockup.md) for the eight additional crossbars and supported dry layout.
 - **Optional frame check and next training route:** [download a full-size passive inspection sheet and compare documented educational kits](review/Passive_Inspection_and_Training_Kit.md). Digital-only verification; no flight selection or purchase.
+- **No 3D printer?** [Staffed print-service handoff and staged costs](review/Passive_Print_Service.md) includes ten unchanged STL files and exact incremental quantities; actual quote and fit not verified.
 - **Spacecraft:** This branch is not a spacecraft build release. Battery/charger, harness, and integrated fit still have open checks. Do not order or power spacecraft hardware from these files. See the [current workplan](review/Completion_Workplan.md) for evidence and blockers.
 
 ## First engineering step

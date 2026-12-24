@@ -591,3 +591,17 @@ EC-029 ZIP frozen. AMSAT no-solder kit store $550 shipped US, displayed
 all-in. This is a later separate educational reference, no retrofit,
 powered operation or flight part selection. No spend, contact, G1,
 flight BOM, power, RF or Print Test change. Main unchanged.
+
+EC-031 — 2026-12-23. [Passive print-service handoff](Passive_Print_Service.md)
+adds unchanged existing ten STLs, exact four incremental batches
+(3/9/1/7 pieces), per-STL hash/bounds/quantity and retained BIRDS MIT
+license in standalone 923,508-byte ZIP. SHA256
+30399a021d7fdd6a403b6041e503ac2979c0872b7fd74395e472b8c3b27f88dd;
+two builds match. Official Buckham policy and 2026 bulletin $0.10/g,
+20/150 g illustrative material allowances yield $2/$15, not quotes;
+Owatonna fee unverified (historical free policy not current evidence).
+Actual service eligibility, accepted quote, turnaround, printing,
+fit and all physical trials NOT RUN. Independent handoff and original
+ZIP checks, ten mesh checks, PDF geometry and 20 host tests passed.
+No existing starter ZIP/geometry altered, spend, contact, new flight
+BOM, G1, power, RF, integrated fit or Print Test closure. Main unchanged.
