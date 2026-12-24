@@ -145,3 +145,12 @@ It checks separate landscape and portrait Letter PDFs, actual digital scale,
 archive digest, rejected wrong digest and the rasterized output image. Pass
 `--chromium /path/to/chromium` if an existing compatible browser is needed.
 Actual paper scale, camera and Windows operation remain untested.
+
+### Use a real public Earth photograph without a camera
+
+[EC-033](../../review/Reference_Camera_and_Real_Image_Rehearsal.md#reproduction-from-this-branch)
+reproduces the existing local file-to-page steps on NASA's Apollo 17
+photograph AS17-148-22727, with source credit and exact recorded
+hashes. It exercises actual photographic pixels rather than generated
+test graphics, but neither a 1U capture nor a physical print. No
+changes to the simulator, radio profile, camera hardware or The Print Test.

@@ -495,3 +495,33 @@ October conference abstract, and Zimbabwe's later operational claim.
 Two retrieved primary PDFs have exact size and SHA256 in EC-032; web
 abstract and statement text read without archiving. No papers/photos
 redistributed, no inherited flight qualification.
+
+**S84 — [BIRDS image dataset V2 (2023)](https://data.mendeley.com/datasets/5kygfmfdmr/2)**
+
+Accessed 2026-12-24; DOI 10.17632/5kygfmfdmr.2; CC BY 4.0,
+Pooja Lepcha, Mark Angelo Cabrera Purio, BIRDS-3 and BIRDS-4
+Project Members. Describes original camera family, modified optics
+and 81 BIRDS-4 images. Archive link identified, direct request 403,
+browser download did not complete; no file hash or raw-data test.
+
+**S85 — BIRDS-4 camera identification sources**
+
+[Purio newsletter issue 40, p. 79](https://birds1.birds-project.com/files/BIRDS_Newsletter_Issue_No_40.pdf#page=79)
+and [Kyutech thesis, p. 15](https://kyutech.repo.nii.ac.jp/record/6827/files/kou_k_510.pdf#page=15)
+both identify the OV5642 family. Indexed text accessed 2026-12-24;
+not an exact flown module/lens order code, no binary hash.
+
+**S86 — [ArduCam legacy B0068](https://www.arducam.com/arducam-5mp-plus-spi-cam-arduino-ov5642.html)
+and [new B006801 alternate](https://www.arducam.com/arducam-new-5mp-mini-spi-camera-module-for-arduino-uno-raspberry-pi-pico-and-other-mcu.html)**
+
+Manufacturer catalog observations and U.S. distributor route screen
+in [EC-033](Reference_Camera_and_Real_Image_Rehearsal.md).
+Accessed 2026-12-24, not flight baseline part evidence.
+
+**S87 — [NASA Apollo 17 photograph AS17-148-22727](https://images.nasa.gov/details/as17-148-22727)**
+
+NASA/JSC photo catalog and asset listing; exact downloaded medium JPEG
+181,294 bytes SHA-256
+`a68408d781f529434e210cf261c43fb529754659e300bbc9385a71441ecc0a83`.
+Accessed 2026-12-24. Local real image rehearsal only; original/derivative
+not redistributed, no mission-specific flight evidence.

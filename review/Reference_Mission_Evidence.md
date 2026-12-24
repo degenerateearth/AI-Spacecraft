@@ -108,3 +108,9 @@ component-evidence gap using revision-specific public documentation
 or document why a better reference is necessary. Avoid additional
 passive-only refinements absent real fit findings. Full final criteria
 and independent review remain open.
+
+Follow-up EC-033: [camera-specific evidence and real-photo file rehearsal](Reference_Camera_and_Real_Image_Rehearsal.md)
+records the team-published dataset and OV5642 family evidence, distinguishes
+the currently unstocked catalog module from the newer on-demand product,
+and preserves the missing flown part/lens identity. No source-flight
+result or power safety claim changed.

@@ -620,3 +620,17 @@ mesh checks, handoff ZIP and inspection PDF verified; synthetic 9503
 byte image matched reference. Physical trial/preliminary design,
 G1, integrated fit, power and Print Test remain open. No spend,
 contact, operation, new flight BOM, or main merge.
+
+EC-033 — 2026-12-24.
+[Reference camera and real Earth photograph rehearsal](Reference_Camera_and_Real_Image_Rehearsal.md)
+adds independently sourced OV5642 family evidence, no exact BIRDS module
+or lens SKU. Legacy B0068 $72.95 unstocked/12-week listing; newer B006801
+$51.24 on demand, unknown ETA, not a confirmed drop-in. Original stock
+USB bench path remains least cost. Dataset V2 CC BY 4.0 and file route
+identified, no bytes retrieved. Separate NASA AS17-148-22727 real source
+181294 bytes; normalized 49075 bytes with exact digest/source and
+print/pixel evidence, rejected wrong digest (exit 2, no output), 20 tests
+passed. No published image bytes or new camera code, no physical camera,
+RF, print, procurement, contact, flight parts, budgets, G1 or The Print
+Test closure. Updated evidence source register and branch offline entry
+point. Main and prior versioned archives unchanged.

@@ -500,3 +500,20 @@ recovery image, 20 tests, ten meshes, print handoff and inspection PDF.
 Physical trials and flight release remain NOT RUN; this is not the
 final hobbyist or engineering audit. Next prioritize a tractable
 civilian component evidence gap, not another passive cosmetic change.
+
+### 2026-12-24 checkpoint: camera-family source and real photo rehearsal
+
+[EC-033](Reference_Camera_and_Real_Image_Rehearsal.md) verifies BIRDS-4's
+OV5642 family from the mission newsletter and Kyutech thesis, but
+not the original module/lens SKU. Legacy B0068 is unstocked in three
+U.S. routes; its B006801 successor costs $51.24 on demand with ETA
+unknown at RobotShop, not a confirmed substitute. Identified official
+BIRDS CC BY 4.0 dataset v2; download did not complete. Separately
+ran local file-to-print path with NASA historical Earth photo:
+49,075-byte normalized image, matching digest/pixels, negative digest
+test and 20 offline tests passed. No BIRDS raw bytes, hardware,
+physical print, RF or flight readiness. Next independent work:
+only a practical and independently documented civilian assembly/
+component alternative with exact availability and identity, rather
+than deeper analysis of an unavailable legacy camera. Existing
+tabletop parts, G1, power safety and main unchanged.

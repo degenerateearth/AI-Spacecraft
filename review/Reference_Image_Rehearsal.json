@@ -1,0 +1,34 @@
+{
+  "checkpoint": "EC-033",
+  "checked": "2026-12-24",
+  "classification": "LOCAL SOFTWARE REHEARSAL OF HISTORICAL NASA PHOTOGRAPH; not a Degen-1 or BIRDS capture",
+  "source": {
+    "identifier": "AS17-148-22727",
+    "credit": "Apollo 17 crew / NASA Johnson Space Center Gateway to Astronaut Photography of Earth",
+    "catalog": "https://images.nasa.gov/details/as17-148-22727",
+    "asset": "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~medium.jpg",
+    "bytes": 181294,
+    "sha256": "a68408d781f529434e210cf261c43fb529754659e300bbc9385a71441ecc0a83",
+    "dimensions_px": [1280, 1280],
+    "media": "JPEG RGB"
+  },
+  "environment": {"os": "Linux", "python": "3.12.16", "pillow": "13.0.0"},
+  "normalized": {
+    "bytes": 49075,
+    "dimensions_px": [640, 480],
+    "media": "JPEG RGB",
+    "quality": 90,
+    "sha256": "65e14e7d31ab385f9af31e12b953a2193aca3fa190e74a42eb7865e6f3721a2e"
+  },
+  "archive_print_sha256": "4c7429f107389cd1413f6d9f943cd77a3d27f3d99e25b1fc71193bd4aaccaea4",
+  "archive_manifest_sha256": "31cf933b95bed3a20cb7520851a91ca60a66a24e9e314e65030a10e1bc402425",
+  "verification": {
+    "sender_receiver_archive_digest_match": "PASS",
+    "embedded_png_pixels_match_archive_jpeg": "PASS",
+    "wrong_digest_exit_2_no_output": "PASS",
+    "local_rehearsal_notice": "PASS",
+    "existing_offline_tests": "20 PASS",
+    "birds4_raw_archive": "NOT RETRIEVED",
+    "physical_print_camera_radio_assembly": "NOT RUN"
+  }
+}
