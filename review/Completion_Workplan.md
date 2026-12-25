@@ -517,3 +517,19 @@ only a practical and independently documented civilian assembly/
 component alternative with exact availability and identity, rather
 than deeper analysis of an unavailable legacy camera. Existing
 tabletop parts, G1, power safety and main unchanged.
+
+### 2026-12-24 checkpoint: owned phone alternative and size limit evidence
+
+[EC-034](Phone_Photo_Bench.md) adds an existing-phone route using the
+same assembled target and independently documented local USB photo
+import, zero incremental cost where all listed gear is owned.
+A 12 MP EXIF-rotated synthetic JPEG matches the correct restored
+orientation and archive; 24 MP over-limit JPEG and wrong digest reject
+without output. 20 regression tests passed. Two-source indexed Seeed
+webcam price/stock and official Pi Zero case compatibility checked,
+but no verified internal mount or complete available Pi assembly.
+Keep existing USB/phone route, no new product or mounting release.
+Next: prioritize a genuinely different documented civilian education
+assembly path or a consequential source-backed open design issue;
+do not repeat camera shopping or passive-only refinements. Physical
+bench, integrated fit, G1, flight and Print Test remain open.

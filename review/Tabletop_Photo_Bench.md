@@ -28,6 +28,8 @@ camera estimate. Do not buy a new computer, monitor, or satellite hardware
 for this rehearsal. The [Logitech manual](https://www.logitech.com/assets/46735/2/hd-webcam-c270.pdf)
 shows the stock clip and cable.
 
+If you already own a JPEG-capable phone and data cable, [EC-034](Phone_Photo_Bench.md) substitutes those for the webcam; assemble steps 1–2 below, then use its separate documented import workflow.
+
 ## Layout
 
 ```text

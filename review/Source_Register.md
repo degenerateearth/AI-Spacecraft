@@ -525,3 +525,24 @@ NASA/JSC photo catalog and asset listing; exact downloaded medium JPEG
 `a68408d781f529434e210cf261c43fb529754659e300bbc9385a71441ecc0a83`.
 Accessed 2026-12-24. Local real image rehearsal only; original/derivative
 not redistributed, no mission-specific flight evidence.
+
+**S88 — Apple official photo import and format guidance**
+
+[USB import](https://support.apple.com/en-us/120267),
+[advanced camera settings](https://support.apple.com/guide/iphone/iphb362b394e/ios),
+[iPhone 16e specifications](https://support.apple.com/en-us/122208).
+Accessed December 24 Central, 2026. Capture and local import recipe
+documented, actual phone and Windows device not accessed.
+
+**S89 — [Seeed 402990004](https://www.seeedstudio.com/300K-Pixel-USB-2-0-Mini-Webcam-p-1499.html)**
+
+Manufacturer specifications and indexed USA distributor signals in
+[EC-034](Phone_Photo_Bench.md). No physical mount geometry, updated
+driver support or delivered quote. Checked December 24 Central.
+
+**S90 — [Raspberry Pi Zero case](https://www.raspberrypi.com/products/raspberry-pi-zero-case/)**
+
+Official [Camera Module 2](https://www.raspberrypi.com/products/camera-module-v2/)
+and [Zero 2 W quick start](https://www.raspberrypi.com/quickstart/raspberry-pi-zero-2-w-quick-start-guide/);
+commercial stock and pricing limitations in EC-034. Checked December
+24 Central; consumer tabletop, not spacecraft suitability evidence.

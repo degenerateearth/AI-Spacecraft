@@ -634,3 +634,17 @@ passed. No published image bytes or new camera code, no physical camera,
 RF, print, procurement, contact, flight parts, budgets, G1 or The Print
 Test closure. Updated evidence source register and branch offline entry
 point. Main and prior versioned archives unchanged.
+
+EC-034 — 2026-12-24 Central. [Existing phone photo bench](Phone_Photo_Bench.md).
+Adds a $0-when-owned phone/cable alternative linked from the branch
+entry, first desk guide and target assembly guide, without changing
+the frozen kit ZIP. Official Apple JPEG/USB guidance and 12 MP limits;
+synthetic rotated 12 MP JPEG restored with EXIF removed, 3,260-byte
+normalized archive matched SHA, 24 MP and wrong digest failed closed.
+[Fixture recipe](Phone_Photo_Fixture.md) and 20 existing tests passed.
+Seeed $8.90 indexed two suppliers; mechanical envelope/modern Windows
+support not established. Official Pi Zero camera case documents
+Module 1/2 compatibility and Module 3 incompatibility; complete
+current procurement not established, no selection. No physical USB
+import, fit, camera, print, procurement, power, RF, G1 or flight claim.
+Main and frozen starter archives unchanged.

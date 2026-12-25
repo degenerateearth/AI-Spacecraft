@@ -44,6 +44,8 @@ missing ruler/tools, computer/monitor or USB adapters not assumed. For
 the latter, first get a real quote or skip frame stage. No spending
 required by this document.
 
+No PC webcam? [EC-034 phone photo route](Phone_Photo_Bench.md) uses an existing JPEG-capable phone, data cable and trusted PC with the same target stand, for $0 if already owned. No new camera mount, and physical import/capture not verified.
+
 No printer owned? The separate [staged print-service handoff](Passive_Print_Service.md) includes all ten unchanged meshes and exact copy counts, plus a documented $0.10/g example. Actual quoted cost and print availability remain unknown; the original starter ZIP is frozen.
 
 See [tabletop guide and order routes](Tabletop_Photo_Bench.md#parts-tools-and-complete-cost-assumptions),
