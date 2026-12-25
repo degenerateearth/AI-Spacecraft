@@ -550,3 +550,17 @@ checked; no third-party content imported. Keep prior first desk build,
 not additional shopping; next focus on consequential audit of
 buildability dependencies and discoverability. No G1 or other
 physical gate closure.
+
+### 2026-12-25 checkpoint: first-reader release integrity (EC-036)
+
+[Interim build-readiness snapshot](Build_Readiness_Snapshot.md) maps
+the real desk milestone and all ten theoretical exit criteria,
+including unresolved main discoverability and physical gaps.
+Cold-start audit found three tracked inputs drifted from frozen Rev A.
+Independent historical checkout reproduced the 1,140,610-byte
+archive with published SHA-256; current generator refuses to write
+any non-identical bytes under that filename. Four out-of-archive
+relative references documented and linked; no released ZIP changed.
+No flight parts, hardware operation, G1 closure, price/stock claims
+or actual Print Test. Next: prioritize genuinely consequential
+evidence or review gaps; avoid further passive convenience iterations.

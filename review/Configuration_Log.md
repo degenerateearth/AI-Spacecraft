@@ -660,3 +660,15 @@ without claiming image return; Artemis inquiry route and MIT hardware
 source. Added entry links, source register and workplan. Retain existing
 desk build, no new selected configuration, spending, operation, source
 reuse, physical test, G1 or flight closure. Main unchanged.
+
+EC-036 — 2026-12-25 Central. [Build-readiness snapshot and cold-start
+release integrity](Build_Readiness_Snapshot.md). Fresh anonymous current
+and historical release checkout; three input docs diverged from Rev A.
+Pinned EC-029 regeneration at Python 3.12.16/zlib 1.4 reproduced
+1,140,610 bytes, SHA-256 4b0d7f1a1549c1463b8eff58b77226949e39aca3e2c4845546381dd6ade266cf.
+Guard refuses differing output, preserving released ZIP. Documented
+four missing in-archive references and exact checkout destinations.
+Updated branch README, first desk guide, workplan and this record.
+Interim ten-criterion audit, no G1, physical first-use, launch or Print
+Test closure; no purchases, operation or source-data redistribution.
+Main unchanged. No BOM/budget changes.

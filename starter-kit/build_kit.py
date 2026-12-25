@@ -1,8 +1,12 @@
 """Build small deterministic educational bench kit from the full repo root."""
 from pathlib import Path
-import hashlib,json,zipfile
+import hashlib,io,json,zipfile
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"starter-kit/degen-1-desk-kit-rA.zip"
+# A published release is immutable; never replace it with drifted inputs.
+RELEASE_COMMIT="e7677a61c35b557ad6d6e5afa6946eb273f4b744"
+RELEASE_SHA256="4b0d7f1a1549c1463b8eff58b77226949e39aca3e2c4845546381dd6ade266cf"
+RELEASE_SIZE=1140610
 paths=[
     "review/Hobbyist_Start_Here.md","review/Cabled_Camera_Bench.md",
     "review/Tabletop_Photo_Bench.md","review/Tabletop_Photo_Target.html",
@@ -22,10 +26,22 @@ manifest={"revision":"A","status":"Educational ground-only; no physical evidence
           "files":{name:{"size_bytes":len(data),"sha256":hashlib.sha256(data).hexdigest()}
                    for name,data in sorted(files.items())}}
 files["kit-manifest.json"]=(json.dumps(manifest,indent=2)+"\n").encode()
-with zipfile.ZipFile(OUT,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=9) as archive:
+buffer=io.BytesIO()
+with zipfile.ZipFile(buffer,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=9) as archive:
     for name,data in sorted(files.items()):
         entry=zipfile.ZipInfo(name,date_time=(2026,12,23,0,0,0))
         entry.compress_type=zipfile.ZIP_DEFLATED
         entry.external_attr=0o644<<16
         archive.writestr(entry,data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
-print(OUT,OUT.stat().st_size,hashlib.sha256(OUT.read_bytes()).hexdigest())
+data=buffer.getvalue()
+digest=hashlib.sha256(data).hexdigest()
+if len(data)!=RELEASE_SIZE or digest!=RELEASE_SHA256:
+    raise SystemExit(
+        "Refusing to overwrite frozen Rev A: current inputs or ZIP implementation differ. "
+        f"Generated {len(data)} bytes, SHA-256 {digest}. "
+        f"Use a separate checkout of release commit {RELEASE_COMMIT} to reproduce the original. "
+        "Use a new revision and filename for an updated kit."
+    )
+# Only the exact published bytes may be written under the Rev A filename.
+OUT.write_bytes(data)
+print(OUT,len(data),digest)

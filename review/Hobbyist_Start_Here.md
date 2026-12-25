@@ -136,7 +136,14 @@ integrated fit and Print Test remain open independently of this exercise.
 
 ## Reproduce and verify the kit
 
-From the full branch root: `python3 starter-kit/build_kit.py`.
+Rev A is frozen at commit
+[`e7677a61c35b557ad6d6e5afa6946eb273f4b744`](https://github.com/degenerateearth/AI-Spacecraft/tree/e7677a61c35b557ad6d6e5afa6946eb273f4b744).
+Do **not** rerun the Rev A generator against newer documentation expecting
+the same ZIP. Use a separate checkout of that commit for byte reproduction
+or simply extract the already-published ZIP. The current branch guard
+refuses to overwrite the frozen archive on drift.
+[Reproduction audit and current milestone status](Build_Readiness_Snapshot.md)
+identifies the supplementary documents that are not in the ZIP.
 The archive includes a SHA-256 manifest; open README-FIRST.md after
 extracting, then run `python3 verify_kit.py` to check all bytes. With Pillow
 installed, `python3 -m unittest discover -s software/offline -v` and

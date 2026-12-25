@@ -11,6 +11,10 @@ validation stages and are not required to complete the theoretical design.
 ## Start here
 
 Degen-1 is a civilian 1U CubeSat concept for taking occasional Earth photos.
+**Current build-readiness snapshot (Dec 25, 2026):**
+[what a hobbyist can actually assemble, the frozen-kit reproduction check,
+and remaining design gates](review/Build_Readiness_Snapshot.md). The
+desk kit is available; no integrated powered spacecraft build is released.
 - **One download for the first desk build:** [read the starter guide](review/Hobbyist_Start_Here.md) or [download the small kit ZIP](starter-kit/degen-1-desk-kit-rA.zip). It combines the ground-only camera exercise and passive 1U-size frame practice, with shared costs and checks. Not a spacecraft or flight hardware.
 - **No hardware:** Try the [five-minute offline image-to-print walkthrough](software/offline/README.md#start-here-no-hardware-demo) with a synthetic image.
 - **Build something on your desk:** Follow the [tabletop photo bench assembly guide](review/Tabletop_Photo_Bench.md) to make the target stand and use a stock camera. The physical assembly and Windows capture are documented, not yet verified.
@@ -86,7 +90,7 @@ All external facts carry source IDs resolved in the source register. **V** denot
 Read the [Project Overview](Project_Overview.md) for the AI-assisted engineering experiment and the owner's [Project Constitution v0.1](Project_Constitution.md) for its principles and success levels. The Revision A audit book remains the earlier technical snapshot; these documents do not imply a new engineering or flight-readiness release.
 ## Consumer-AI experiment constraint
 
-The baseline engineering interface is a standard $20/month ChatGPT Plus subscription, including Codex/Astra where available, with free/open-source engineering tools wherever practical. Paid AI or software is not introduced silently. See [AI toolchain and boundaries](review/AI_Toolchain_and_Boundaries.md), [project status](review/Project_Status.yaml), and the separate [project cost ledger](procurement/Project_Cost_Ledger.csv).
+The baseline engineering interface is a standard $20/month ChatGPT Plus subscription, including Codex/Astra where available, with free/open-source engineering tools wherever practical. Paid AI or software is not introduced silently. See [AI toolchain and boundaries](review/AI_Toolchain_and_Boundaries.md), [historical September project status](review/Project_Status.yaml), and the separate [project cost ledger](procurement/Project_Cost_Ledger.csv).
 
 Project gates and their required evidence are tracked in [MILESTONES.md](MILESTONES.md). GitHub updates are made at those review points.
 
