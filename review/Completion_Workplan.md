@@ -533,3 +533,20 @@ Next: prioritize a genuinely different documented civilian education
 assembly path or a consequential source-backed open design issue;
 do not repeat camera shopping or passive-only refinements. Physical
 bench, integrated fit, G1, flight and Print Test remain open.
+
+### 2026-12-25 checkpoint: integrated educational kit availability
+
+[EC-035](Integrated_Education_Kit_Alternatives.md) screens MySat Basic,
+PROVES and Artemis as independent alternatives. Two publicly linked
+MySat maker guides retrieved and hashed: updated 2026 Basic excludes
+solar option, 16 printable pieces and 91.5 g nominal mass; $128
+electronics listed, illustrative $137.15–143 before other costs.
+Documented assembly with revision/shipping/redistribution/physical
+acceptance gaps; no selected kit. PROVES actual school flight-assembly
+precedent, $100 old V2 deposit toward $3,000 sold out, v3 quote unknown;
+CPP/NASA dates not reconciled to actual Taygeta image return. Artemis
+under-$5k development target, inquiry only. Pinned public licenses
+checked; no third-party content imported. Keep prior first desk build,
+not additional shopping; next focus on consequential audit of
+buildability dependencies and discoverability. No G1 or other
+physical gate closure.

@@ -19,6 +19,7 @@ Degen-1 is a civilian 1U CubeSat concept for taking occasional Earth photos.
 - **Optional frame check and next training route:** [download a full-size passive inspection sheet and compare documented educational kits](review/Passive_Inspection_and_Training_Kit.md). Digital-only verification; no flight selection or purchase.
 - **No 3D printer?** [Staffed print-service handoff and staged costs](review/Passive_Print_Service.md) includes ten unchanged STL files and exact incremental quantities; actual quote and fit not verified.
 - **What real satellites have demonstrated:** [reference mission evidence and partial first-reader audit](review/Reference_Mission_Evidence.md) separates BIRDS-4 Earth image results from the later BIRDS-5 unresolved communications evidence.
+- **A more complete educational kit?** [Separate kit alternatives](review/Integrated_Education_Kit_Alternatives.md) explains documented options, actual price and evidence gaps. No additional kit selected.
 - **Spacecraft:** This branch is not a spacecraft build release. Battery/charger, harness, and integrated fit still have open checks. Do not order or power spacecraft hardware from these files. See the [current workplan](review/Completion_Workplan.md) for evidence and blockers.
 
 ## First engineering step

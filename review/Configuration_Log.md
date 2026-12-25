@@ -648,3 +648,15 @@ Module 1/2 compatibility and Module 3 incompatibility; complete
 current procurement not established, no selection. No physical USB
 import, fit, camera, print, procurement, power, RF, G1 or flight claim.
 Main and frozen starter archives unchanged.
+
+EC-035 — 2026-12-25. [Integrated classroom alternatives](Integrated_Education_Kit_Alternatives.md).
+Source-based recognition of genuine kit options: MySat Basic $128,
+2026 package revision and print quantities confirmed by vendor guides
+(46,916 and 17,570-byte public exports hashed); $137.15–143 illustrative
+kit+printing, shipping and actual availability unknown. No frame
+redistribution license found. Checked PROVES kit price/deposit/version
+mismatch, public code/hardware license and NASA/CPP reuse precedent
+without claiming image return; Artemis inquiry route and MIT hardware
+source. Added entry links, source register and workplan. Retain existing
+desk build, no new selected configuration, spending, operation, source
+reuse, physical test, G1 or flight closure. Main unchanged.

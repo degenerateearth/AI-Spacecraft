@@ -98,6 +98,8 @@ including failures. This is for the builder, not a certification.
   fresh ID, real result (or failure), date/commit. No rendered or synthetic
   result represented as physical evidence.
 
+For an integrated classroom kit rather than the split desk exercise, see [EC-035](Integrated_Education_Kit_Alternatives.md). A $128 electronics kit is a conditional lead only; no delivered quote, matched revision or safe operational demonstration verified.
+
 ## Next documented integration gap (not a choice of flight hardware)
 
 C270 dimensions from [Logitech's original setup manual](https://www.logitech.com/assets/46735/4/hd-webcam-c270.pdf)

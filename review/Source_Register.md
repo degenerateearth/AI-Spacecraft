@@ -546,3 +546,22 @@ Official [Camera Module 2](https://www.raspberrypi.com/products/camera-module-v2
 and [Zero 2 W quick start](https://www.raspberrypi.com/quickstart/raspberry-pi-zero-2-w-quick-start-guide/);
 commercial stock and pricing limitations in EC-034. Checked December
 24 Central; consumer tabletop, not spacecraft suitability evidence.
+
+**S91 — MySat classroom kit manufacturer guide and frame repository**
+
+[Basic kit](https://www.mysatkit.com/product/mysat-basic-kit/),
+[frame repo at 7ae0beb](https://github.com/MySatKit/MySatKit-Frame/tree/7ae0beb94beee0d7b51f4bf144fc30ca3b2aa78e),
+[firmware at f670709](https://github.com/MySatKit/MySatKit-Firmware/tree/f6707092133603af54dd423cd319f6b04fe7aa29).
+Public guide exports and SHA-256, 2026 kit package revision, license and
+availability findings in [EC-035](Integrated_Education_Kit_Alternatives.md).
+Accessed December 25; not a current landed quote or flight evidence.
+
+**S92 — PROVES and Artemis education/flight precedent**
+
+[PROVES documentation](https://docs.proveskit.com/en/latest/),
+[NASA Oct. 13, 2026 mission report](https://www.nasa.gov/blogs/smallsatellites/2026/10/13/nasa-launches-cubesats-to-test-communications-build-experience/),
+[CPP December 2 report](https://www.cpp.edu/news/in-the-news/2026/12/cpp-cubesat-successfully-deploys-from-iss/index.shtml),
+[HSFL Artemis](https://www.hsfl.hawaii.edu/101cubesats/artemiscubesatkit/).
+Accessed December 25; exact source revisions, license and commercial
+limitations documented in EC-035. Do not infer image-return or transfer
+heritage to Degen-1.
