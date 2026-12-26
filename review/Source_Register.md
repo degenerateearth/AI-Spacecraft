@@ -565,3 +565,14 @@ Accessed December 25; not a current landed quote or flight evidence.
 Accessed December 25; exact source revisions, license and commercial
 limitations documented in EC-035. Do not infer image-return or transfer
 heritage to Degen-1.
+
+**S93 — CPython 3.12 Pillow release and dependency reproduction**
+
+[PyPI 13.0.0 release JSON](https://pypi.org/pypi/pillow/13.0.0/json),
+[pip secure installs](https://pip.pypa.io/en/stable/topics/secure-installs/),
+[Pillow installation](https://pillow.readthedocs.io/en/stable/installation/basic-installation.html),
+[maintainer advisory GHSA-rr9w-vmjp-9cg9](https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9).
+Checked December 25. Exact wheel hashes, metadata hash, new Linux
+environment, cross-platform download-only evidence and version
+limitations in [EC-037](Clean_Host_Rehearsal.md). Synthetic-only
+snapshot, not a general security or spacecraft dependency release.

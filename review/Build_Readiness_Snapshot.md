@@ -111,6 +111,11 @@ Test") remains **not achieved**.
 
 ## 4. Priorities from this audit
 
+Follow-up EC-037: [clean-host setup and dependency evidence](Clean_Host_Rehearsal.md)
+records fresh Linux install, all 20 tests, 50 extracted kit hashes,
+verified Windows/macOS wheel downloads (not execution), and the synthetic-only
+version security boundary. This does not advance physical first use.
+
 1. Protect the frozen release and keep the first-reader route accurate.
    Verified here; no hardware readiness claim.
 2. For a first physical bench milestone, actual execution by a future

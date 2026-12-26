@@ -564,3 +564,18 @@ relative references documented and linked; no released ZIP changed.
 No flight parts, hardware operation, G1 closure, price/stock claims
 or actual Print Test. Next: prioritize genuinely consequential
 evidence or review gaps; avoid further passive convenience iterations.
+
+### 2026-12-25 checkpoint: clean-host first-use prerequisite (EC-037)
+
+[Exact dependency and fresh-host evidence](Clean_Host_Rehearsal.md)
+closes the missing installed-dependency reproduction step for the
+synthetic desk demonstration on Linux. Four CPython 3.12 wheels
+downloaded and hashed; Windows and two macOS wheels not executed.
+A new Linux venv installed from a local verified wheel and ran all
+20 tests; extracted Rev A likewise passed 20 tests and 50 hashes.
+Corrupted wheel rejected; historic release unchanged. Known
+ImageMath advisory and unavailable patched release mean the lock
+is only a synthetic-fixture reproduction artifact. Physical capture,
+paper/print fit, integrated G1 and mission remain open. Next:
+prioritize only consequential evidence for the original civilian
+design or the strict final audit; no further desk convenience work.

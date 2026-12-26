@@ -672,3 +672,14 @@ Updated branch README, first desk guide, workplan and this record.
 Interim ten-criterion audit, no G1, physical first-use, launch or Print
 Test closure; no purchases, operation or source-data redistribution.
 Main unchanged. No BOM/budget changes.
+
+EC-037 — 2026-12-25 Central. [Clean-host desk demo installation](Clean_Host_Rehearsal.md).
+Previously installed-dependency verification was extended to a new
+venv, exact hash-checked Linux/Windows/Intel and ARM macOS wheels,
+Linux no-index install, tampered-wheel refusal, 20/20 current and
+20/20 extracted Rev A tests, 50 manifest entries, and matching
+9,503-byte synthetic JPEG. Dated lock is for fixture reproduction
+only; recorded current maintainer advisory, patched 13.1.0 not yet
+available on PyPI, no ImageMath use in desk scripts. No new hardware,
+camera, paper print, RF, integrated component, G1, or flight validation.
+No kit archive change or main merge.

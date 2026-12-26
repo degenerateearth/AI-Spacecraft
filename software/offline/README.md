@@ -2,8 +2,14 @@
 
 ## Start here: no-hardware demo
 
-From the repository root, use Python 3 and install Pillow in a virtual
-environment. These commands work in a macOS or Linux shell; on Windows
+For a clean-host synthetic-only rehearsal, use the [dated exact wheel and
+Windows/macOS/Linux setup recipe](../../review/Clean_Host_Rehearsal.md). It
+records the verified fresh Linux install, platform limits and dependency
+security advisory. The frozen historical kit predates that supplement.
+
+For ordinary trusted local-image work, choose a current supported Pillow
+version after reviewing its security advisories. From the repository root,
+use Python 3 and install Pillow in a virtual environment. These commands work in a macOS or Linux shell; on Windows
 PowerShell use `py -3 -m venv .venv` and substitute
 `.venv\Scripts\python.exe` for `.venv/bin/python` on the next two lines.
 
