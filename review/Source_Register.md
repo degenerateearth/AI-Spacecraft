@@ -576,3 +576,16 @@ Checked December 25. Exact wheel hashes, metadata hash, new Linux
 environment, cross-platform download-only evidence and version
 limitations in [EC-037](Clean_Host_Rehearsal.md). Synthetic-only
 snapshot, not a general security or spacecraft dependency release.
+
+**S94 — Additional education/reference screen for EC-038**
+
+[Withdrawn CUNY conference record](https://digitalcommons.usu.edu/smallsat/2021/all2021/1/),
+[RS builder article](https://www.rs-online.com/designspark/bringing-space-engineering-down-to-earth-with-a-fleet-of-open-source-educational-cubesats),
+[builder blog](https://shecodesthecosmos.co.uk/),
+[qbSat v2](https://github.com/jhammerberg/qbSat-v2),
+[OreSat0](https://www.oresat.org/satellites/oresat0),
+[dashboard](https://www.oresat.org/dashboard),
+[OreSat0.5](https://www.oresat.org/satellites/oresat0-5).
+December 26 public source screen; no selected satellite or delivered
+US quote, no redistribution, no inferred image return. Decisions
+and evidence limits in [EC-038](Autonomous_Phase1_Self_Audit.md).

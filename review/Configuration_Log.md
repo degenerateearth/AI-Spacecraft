@@ -683,3 +683,16 @@ only; recorded current maintainer advisory, patched 13.1.0 not yet
 available on PyPI, no ImageMath use in desk scripts. No new hardware,
 camera, paper print, RF, integrated component, G1, or flight validation.
 No kit archive change or main merge.
+
+EC-038 — 2026-12-26 Central. [Autonomous Phase 1 self-audit](Autonomous_Phase1_Self_Audit.md).
+Fresh anonymous main and engineering clones, strict ten-criterion
+design/G1 and cold-start walkthrough. Main lacks starter pointer; root
+324-entry checksum file does not match current checkout (main 156,
+engineering 150 nonmatching, none missing). Historic manifest retained.
+Fresh Rev A extract 50 file hashes, 20/20 software tests, 10 mesh checks,
+print service handoff 13 entries verified. Additional public-source
+screen did not substantiate a complete low-cost 1U imaging build.
+Current autonomous public-evidence pass stops incomplete; actual
+desk/qualified integration evidence remains absent. Source map for
+future public-facing account. No hardware, spend, contact, main merge,
+physical, G1, flight or Print Test closure.

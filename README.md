@@ -10,6 +10,13 @@ validation stages and are not required to complete the theoretical design.
 
 ## Start here
 
+**Autonomous Phase 1 self-audit (Dec 26, 2026):** [read the outcome,
+reproduced work, first physical step and remaining evidence](review/Autonomous_Phase1_Self_Audit.md).
+This is a stopping point for the present public-evidence-only pass,
+not a complete spacecraft design or independent review. Root
+`SHA256SUMS.txt` is not current checkout verification; use Git commit
+identity and the frozen kit manifest instead.
+
 Degen-1 is a civilian 1U CubeSat concept for taking occasional Earth photos.
 **Current build-readiness snapshot (Dec 25, 2026):**
 [what a hobbyist can actually assemble, the frozen-kit reproduction check,

@@ -579,3 +579,15 @@ is only a synthetic-fixture reproduction artifact. Physical capture,
 paper/print fit, integrated G1 and mission remain open. Next:
 prioritize only consequential evidence for the original civilian
 design or the strict final audit; no further desk convenience work.
+
+### 2026-12-26 checkpoint: autonomous pass self-audit (EC-038)
+
+[Strict self-audit and evidence map](Autonomous_Phase1_Self_Audit.md)
+repeats a fresh public cold start, tests the package, documents the
+root manifest mismatch and evaluates all theoretical and G1 criteria
+without awarding closure for a plan. Present pass ends with an
+independently unverified, ground-only first desk exercise and an
+incomplete spacecraft design. Further speculative or repeated
+paper iterations do not remove the material blockers. Resume on new
+consequential source or owner-authorized physical/expert evidence;
+no flight procurement or release. Main unchanged.
