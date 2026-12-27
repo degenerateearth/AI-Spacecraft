@@ -623,3 +623,18 @@ assembly readiness step: exact delivered-revision/host and safe
 vendor-supported setup prerequisites; find primary Basic closure
 source if available, never invent. No flight changes, procurement,
 hardware operation, main merge.
+
+### 2026-12-27 afternoon checkpoint: host/revision inventory (EC-041)
+
+[Host readiness and delivered-version checklist](MySat_Basic_Host_Readiness.md)
+makes the existing desktop guide's computer stage specific, identifies
+vendor package V1.4.1 support bounds and plugin IDE minimum, and
+distinguishes published prerequisites from actual installation.
+No delivered kit or owner-PC inspection, no firmware/device test.
+Remaining independent task: evaluate whether the locally displayed
+JPEG can be saved byte-for-byte via an ordinary browser on a harmless
+fixture matching the documented display mechanism, without a device.
+Only claim the tested host/fixture; actual Windows/kit image export
+remains a physical gate. Do not repeat the closure search without new
+evidence. Preorder, Basic closure, physical fit/setup and actual photo
+acceptance still open; no flight, purchase or main changes.

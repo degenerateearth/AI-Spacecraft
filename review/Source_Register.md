@@ -612,3 +612,16 @@ Accessed Dec 27. Pinned file bytes identified, full illustrated source
 PDF pages reviewed, missing Basic top closure not resolved.
 [EC-040](MySat_Basic_Print_Inventory_Review.md) lists custody
 and source boundaries. No redistribution or physical evidence.
+
+**S97 — MySat Basic delivered-version and host readiness**
+
+[Vendor pinned README](https://github.com/MySatKit/MySatKit-Firmware/blob/f6707092133603af54dd423cd319f6b04fe7aa29/README.md),
+[Arduino install requirements](https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing),
+[Arduino supported versions](https://support.arduino.cc/hc/en-us/articles/22301294333084-Supported-versions-of-Arduino-IDE),
+[Silicon Labs CP210x driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers),
+[Espressif 2.0.17 release](https://github.com/espressif/arduino-esp32/releases/tag/2.0.17),
+[LittleFS 1.6.3](https://github.com/earlephilhower/arduino-littlefs-upload/releases/tag/1.6.3)
+and [package metadata](https://github.com/earlephilhower/arduino-littlefs-upload/blob/1.6.3/package.json).
+Checked Dec 27; source custody and conditional host requirements in
+[EC-041](MySat_Basic_Host_Readiness.md). No software installation or
+third-party asset redistribution.

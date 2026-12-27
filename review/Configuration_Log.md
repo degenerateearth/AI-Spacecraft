@@ -722,3 +722,13 @@ no-solar count; both original PDF hashes recorded. No files
 redistributed, no physical print, quote, fit, power, hardware,
 purchase or flight readiness. Current $128 preorder-only status
 unchanged. Frozen Degen-1 kit and main remain untouched.
+
+EC-041 — 2026-12-27 Central. [Computer readiness and delivered-version
+gate](MySat_Basic_Host_Readiness.md) records manufacturer V1.4.1
+release/board support, CP2102 inventory and primary host prerequisites.
+LittleFS 1.6.3 publisher metadata requires IDE 2.2.1+, stricter than
+the guide's 2.0+; exact release asset metadata and ESP32 package
+release identified. Vendor README and guide/contents hashes checked.
+No actual PC/kit revision, driver install, live firmware, device
+operation or original photo export verified. Order and no-solar
+closure HOLD, unchanged BOM and frozen starter, no main merge.
