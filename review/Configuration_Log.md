@@ -696,3 +696,18 @@ Current autonomous public-evidence pass stops incomplete; actual
 desk/qualified integration evidence remains absent. Source map for
 future public-facing account. No hardware, spend, contact, main merge,
 physical, G1, flight or Print Test closure.
+
+EC-039 — 2026-12-26 Central. Owner restarted with assembly-first
+scope. [One integrated conditional desktop build](MySat_Basic_Desktop_Build.md)
+selects MySat Basic post-Jan. 2026 no-solar education model as reference;
+not a procurement release. Guide, contents and supplemental document
+exports hashed; current preorder-only price $128 and Jan 2027 shipment
+plan, vendor-specific hardware inventory, 16 prints / nominal 91.5 g,
+$137.15 kit+illustrative library printing and $147.59 with missing
+tool examples before extras. Exact Basic no-solar closure step,
+delivered revision/quotation, physical fit/setup and actual original
+camera-file-to-paper check remain open. Pinned firmware supports local
+JPEG handoff at source level, vendor operating guide distinguishes
+USB setup from local Wi-Fi camera interface; no physical verification.
+No vendor files copied, no changes to frozen starter or spacecraft BOM.
+README/source register/workplan updated. Main untouched.

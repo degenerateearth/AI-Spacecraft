@@ -12,8 +12,9 @@ validation stages and are not required to complete the theoretical design.
 
 **Autonomous Phase 1 self-audit (Dec 26, 2026):** [read the outcome,
 reproduced work, first physical step and remaining evidence](review/Autonomous_Phase1_Self_Audit.md).
-This is a stopping point for the present public-evidence-only pass,
-not a complete spacecraft design or independent review. Root
+This records the prior public-evidence-only pass, not a complete
+spacecraft design or independent review. The owner restarted work Dec 26
+with an assembly-first goal; see the next milestone below. Root
 `SHA256SUMS.txt` is not current checkout verification; use Git commit
 identity and the frozen kit manifest instead.
 
@@ -30,7 +31,7 @@ desk kit is available; no integrated powered spacecraft build is released.
 - **Optional frame check and next training route:** [download a full-size passive inspection sheet and compare documented educational kits](review/Passive_Inspection_and_Training_Kit.md). Digital-only verification; no flight selection or purchase.
 - **No 3D printer?** [Staffed print-service handoff and staged costs](review/Passive_Print_Service.md) includes ten unchanged STL files and exact incremental quantities; actual quote and fit not verified.
 - **What real satellites have demonstrated:** [reference mission evidence and partial first-reader audit](review/Reference_Mission_Evidence.md) separates BIRDS-4 Earth image results from the later BIRDS-5 unresolved communications evidence.
-- **A more complete educational kit?** [Separate kit alternatives](review/Integrated_Education_Kit_Alternatives.md) explains documented options, actual price and evidence gaps. No additional kit selected.
+- **Next assembly-first milestone (Dec 26):** [MySat Basic integrated desktop guide](review/MySat_Basic_Desktop_Build.md) selects a single conditional education-kit reference, with one purchase/print checklist, photo handoff sources and explicit no-solar closure and preorder holds. Not a flight build or ready-to-order release. [Earlier kit comparison](review/Integrated_Education_Kit_Alternatives.md) is historical.
 - **Spacecraft:** This branch is not a spacecraft build release. Battery/charger, harness, and integrated fit still have open checks. Do not order or power spacecraft hardware from these files. See the [current workplan](review/Completion_Workplan.md) for evidence and blockers.
 
 ## First engineering step

@@ -589,3 +589,16 @@ snapshot, not a general security or spacecraft dependency release.
 December 26 public source screen; no selected satellite or delivered
 US quote, no redistribution, no inferred image return. Decisions
 and evidence limits in [EC-038](Autonomous_Phase1_Self_Audit.md).
+
+**S95 — MySat Basic-specific package/operating evidence and tools**
+
+[Basic listing](https://www.mysatkit.com/product/mysat-basic-kit/),
+[Basic kit contents](https://docs.google.com/document/d/1hl0vNMM4FHnVfvSTGvF9HXHiMLDP0pOSZzKDZ0LNslE/edit?tab=t.587qfvvwi48o),
+[frame inventory](https://www.mysatkit.com/frame-advanced-information/),
+[operating guide](https://www.mysatkit.com/operating/),
+[pinned firmware original file handoff](https://github.com/MySatKit/MySatKit-Firmware/blob/f6707092133603af54dd423cd319f6b04fe7aa29/ino/MySat_main/server.h#L1161-L1204),
+[PH1 example](https://www.ifixit.com/products/phillips-1-screwdriver),
+[USB cable example](https://www.adafruit.com/product/4474),
+[Buckham PLA print rate](https://www.faribaultmn.gov/513/3D-Printing).
+See [EC-039](MySat_Basic_Desktop_Build.md) for dated source hashes,
+scope, pricing and remaining gaps. Preorder only; no flight hardware.

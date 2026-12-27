@@ -591,3 +591,20 @@ incomplete spacecraft design. Further speculative or repeated
 paper iterations do not remove the material blockers. Resume on new
 consequential source or owner-authorized physical/expert evidence;
 no flight procurement or release. Main unchanged.
+
+### 2026-12-26 evening checkpoint: owner-directed assembly restart (EC-039)
+
+Owner restarted Degen-1 with a single assembleable hobbyist build as
+the priority, not further theoretical refinement. The [conditional
+MySat Basic tabletop reference](MySat_Basic_Desktop_Build.md) provides
+one documented supplier kit, a complete 16-print inventory, required
+tools, dated price assumptions and stage-by-stage source map. Vendor
+now explicitly preorder only, Jan 2027 shipping plan; actual delivered
+revision, landed cost, no-solar second-plate final closure instructions
+and physical checks remain HOLD. Pinned firmware source supports
+original stored JPEG handoff to local browser; no new live code or
+device test. First useful next task: locate the precise vendor
+post-2026 Basic top/rail closure instructions and verify matching
+frame and host requirements without inventing substitutions. Preserve
+prior desk kit and flight evidence gaps. No purchase, operation, launch
+or main merge.
