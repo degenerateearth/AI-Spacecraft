@@ -608,3 +608,18 @@ post-2026 Basic top/rail closure instructions and verify matching
 frame and host requirements without inventing substitutions. Preserve
 prior desk kit and flight evidence gaps. No purchase, operation, launch
 or main merge.
+
+### 2026-12-27 checkpoint: exact manufacturer print-file handoff (EC-040)
+
+[Source-file and illustrated guide review](MySat_Basic_Print_Inventory_Review.md)
+adds a ten-file pinned [print inventory](MySat_Basic_Print_Inventory.csv)
+with individual byte lengths, SHA-256, URLs and copy counts
+(16 total, vendor nominal 91.5 g). Actual PDF illustration review,
+main guide pp.43–47 and supplemental Basic table pp.9–11, still
+does not establish exact no-solar final closure. No files reused
+or copied, no new kit selection, price still $128 preorder,
+no physical fit or quote. Next focus an independently useful
+assembly readiness step: exact delivered-revision/host and safe
+vendor-supported setup prerequisites; find primary Basic closure
+source if available, never invent. No flight changes, procurement,
+hardware operation, main merge.

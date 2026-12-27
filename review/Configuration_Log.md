@@ -711,3 +711,14 @@ JPEG handoff at source level, vendor operating guide distinguishes
 USB setup from local Wi-Fi camera interface; no physical verification.
 No vendor files copied, no changes to frozen starter or spacecraft BOM.
 README/source register/workplan updated. Main untouched.
+
+EC-040 — 2026-12-27 Central. [MySat Basic exact source-file handoff](MySat_Basic_Print_Inventory_Review.md).
+Current manufacturer frame head still 7ae0beb (April 2026), ten
+distinct pinned source file names, per-file SHA-256/bytes, direct
+links and 16-copy CSV inventory, nominal 91.5 g. Visually inspected
+guide PDF pp.43–47 and supplement pp.9–11, confirms missing
+specific final plain-Plate closure instructions despite valid
+no-solar count; both original PDF hashes recorded. No files
+redistributed, no physical print, quote, fit, power, hardware,
+purchase or flight readiness. Current $128 preorder-only status
+unchanged. Frozen Degen-1 kit and main remain untouched.

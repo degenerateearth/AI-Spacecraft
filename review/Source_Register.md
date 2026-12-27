@@ -602,3 +602,13 @@ and evidence limits in [EC-038](Autonomous_Phase1_Self_Audit.md).
 [Buckham PLA print rate](https://www.faribaultmn.gov/513/3D-Printing).
 See [EC-039](MySat_Basic_Desktop_Build.md) for dated source hashes,
 scope, pricing and remaining gaps. Preorder only; no flight hardware.
+
+**S96 — MySat Basic print file identity and illustrated guide review**
+
+[Manufacturer frame at 7ae0beb](https://github.com/MySatKit/MySatKit-Frame/tree/7ae0beb94beee0d7b51f4bf144fc30ca3b2aa78e),
+[guide](https://docs.google.com/document/d/146EPTvLMzydpwUMsbJWAC3gcRO6yPDe3p8kIpxRUwU4/edit)
+and [supplement](https://docs.google.com/document/d/1NUjtfe9_cPGDKsoZeUW3AVMnm5jehRZ6ivZnFXJ12Fw/edit).
+Accessed Dec 27. Pinned file bytes identified, full illustrated source
+PDF pages reviewed, missing Basic top closure not resolved.
+[EC-040](MySat_Basic_Print_Inventory_Review.md) lists custody
+and source boundaries. No redistribution or physical evidence.

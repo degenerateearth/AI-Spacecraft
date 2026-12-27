@@ -68,6 +68,15 @@ do not use the separate Degen-1 passive teaching frame.
 | MySat Bar | 4 | 5 g | 20 g |
 | **Total** | **16** | | **91.5 g** |
 
+**Exact source-file shopping list (EC-040):** [download the CSV
+inventory](MySat_Basic_Print_Inventory.csv). It identifies ten exact
+vendor-hosted files, their pinned April 2026 revision, byte counts,
+SHA-256 hashes and quantities. Retrieve each from the manufacturer
+repository when the Basic fit/closure and procurement gates clear,
+rather than a mixed-version file pack. It is a file/quantity handoff
+for quoting, not an instruction to print now; no third-party meshes
+are included. A physical print, fit and quote have not been verified.
+
 The separate shield is listed as supplied in Basic, so don't print
 another. Do not print optional solar hardware or substitute frame
 parts from a different revision. The count is vendor-stated, not a
@@ -129,6 +138,11 @@ explicit in the retrieved text. Do not silently substitute the
 optional solar instructions, derive untested dimensions or assume
 the fasteners are interchangeable. This is the remaining specific
 mechanical documentation task before claiming a complete guide.
+EC-040 visually reviewed the full illustrated PDF's pages 43–47
+(not just extracted text) and the supplementary Basic frame table,
+pages 9–11. Neither provides the missing plain-Plate top closure
+sequence. [File identity and visual-source check](MySat_Basic_Print_Inventory_Review.md)
+records exact evidence and the source boundary.
 
 ## 3. Source-level image handoff evidence
 
