@@ -732,3 +732,13 @@ release identified. Vendor README and guide/contents hashes checked.
 No actual PC/kit revision, driver install, live firmware, device
 operation or original photo export verified. Order and no-solar
 closure HOLD, unchanged BOM and frozen starter, no main merge.
+
+EC-042 — 2026-12-27 Central. [MySat Basic completion gate](MySat_Basic_Completion_Gate.md).
+Cold-start ordering/assembly and first-use checklist consolidated.
+Original benign 96 x 64 JPEG rendered complete in Chrome on local
+preview, but available media-save action refused data URL; no
+saved-byte or physical test pass. Closed preview. Exact Basic
+enclosure instructions, delivered quote/revision and actual
+desktop acceptance remain open; recorded a narrow supplier
+clarification path requiring owner authorization, no contact.
+No frozen starter or spacecraft BOM change, no main merge.

@@ -638,3 +638,16 @@ Only claim the tested host/fixture; actual Windows/kit image export
 remains a physical gate. Do not repeat the closure search without new
 evidence. Preorder, Basic closure, physical fit/setup and actual photo
 acceptance still open; no flight, purchase or main changes.
+
+### 2026-12-27 evening checkpoint: cold-start remaining gate (EC-042)
+
+[MySat Basic completion gate](MySat_Basic_Completion_Gate.md) records
+the six first-use questions and actual synthetic JPEG display
+observation. Browser media save was refused on the data-URL
+protocol; no original-file export pass. Physical acceptance, quote,
+shipped revision and specific plain-Plate closure remain HOLD.
+No additional local fixture work addresses those gaps. Seek owner
+authorization for a narrowly scoped manufacturer clarification, or
+wait for new primary documentation/actual availability; avoid
+repeated paper-only changes. No supplier contact, procurement,
+operation or flight release.

@@ -17,7 +17,7 @@ remain separate and unreleased.
 **Current order gate: HOLD.** The vendor lists a preorder, not stock,
 and the exact shipping PCB/firmware revision and Basic-specific top
 closure instructions must be reconciled. No actual kit or physical
-assembly has been tested by this project. This page deliberately
+assembly has been tested by this project. [EC-042 completion gate](MySat_Basic_Completion_Gate.md) records the remaining order, assembly and original-image-export checks. This page deliberately
 does not call it ready to purchase.
 
 ## 1. What to obtain
