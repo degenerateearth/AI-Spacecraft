@@ -1,5 +1,7 @@
 # D1-SYS-001 — Mission and architecture
 
+> **Historical record, 2026-12-30.** This Revision A architecture is preserved. The current purchasing baseline is the US$2,000 1U engineering model in [13_Hobbyist_Baseline.md](13_Hobbyist_Baseline.md).
+
 **Phase 1 component status, 2026-09-15:** This document describes a candidate
 architecture. Under D1-CMP-STD-001, no physical component is yet admitted to the
 Phase 1 baseline. Product names below are allocations for audit, interface work

@@ -1,5 +1,7 @@
 # D1-LCH-001 — Launch and deployer planning baseline
 
+> **Historical record, 2026-12-30.** This launch-planning gate is preserved. A launch is outside the US$2,000 hardware cap. See [15_What_Orbit_Would_Add.md](15_What_Orbit_Would_Add.md).
+
 Revision A | 15 September 2026 | Public-information trade only
 
 ## Gate result

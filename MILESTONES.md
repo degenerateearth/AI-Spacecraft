@@ -4,6 +4,17 @@ This register defines when the GitHub repository should receive a milestone
 update. A milestone closes only when its listed evidence exists in the
 repository. Documentation quality alone does not advance physical credibility.
 
+## Engineering-model hardware-cap milestones — added 30 December 2026
+
+The owner set a US$2,000 hardware-and-parts cap. On 2026-12-29 the owner chose a 1U engineering-model scope. The earlier G1–M7 rows below are preserved as the orbital-program history. They are not the current purchasing sequence.
+
+| ID | Milestone | Exit evidence | Status |
+|---|---|---|---|
+| H0 | Engineering-model baseline issued | Budget change note, BOM at or under US$2,000 with sources, build/test plan, licensing register, and README stating the cap | Documented 2026-12-30; no hardware purchased |
+| H1 | FlatSat bench-tested | Receipt log, F1–F8 records, and ground-radio packet log | Not started |
+| H2 | Engineering model integrated and environmentally screened | As-built mass, E1–E6 records, and V1–V3 environmental-lite records | Not started |
+| H3 | Orbital path decision | Separate budget for launch, licensing, and qualification, or a recorded stop | Not started; outside the US$2,000 cap |
+
 | ID | Milestone | Exit evidence | Status |
 |---|---|---|---|
 | M0 | Project foundation | Constitution, preliminary audit package, cost/status tracking, conversation log, and GitHub baseline | Complete |

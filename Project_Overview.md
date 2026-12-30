@@ -2,6 +2,12 @@
 
 Version 0.1 · Living document · 14 September 2026
 
+## Budget change — 30 December 2026
+
+The owner set a hard cap of US$2,000 for hardware and parts. On 2026-12-29 the owner chose a minimal orbit-representative 1U CubeSat engineering model. The model is not launch-qualified, and no orbit is claimed. The US$2,000 does not buy a launch to orbit. See the [budget change note](review/Budget_Change_2026-12-30.md), the [budget summary](procurement/Budget_Summary.md), and the [README](README.md).
+
+The orbital photograph and printed-image finish line remain later constitution criteria. They are not claimed by the engineering-model baseline. The sections below preserve the original overview.
+
 ## What this project is
 
 DEGENERATE-1 is an experiment in how far a non-engineer can get in spacecraft engineering and development using AI as their primary tool.

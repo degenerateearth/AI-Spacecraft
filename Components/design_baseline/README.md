@@ -1,5 +1,7 @@
 # Degen-1 detailed-design selection register
 
+> **Historical record, 2026-12-30.** This BIRDS-derived detailed-design register is preserved. It is not the current US$2,000 purchasing baseline. See [engineering/13_Hobbyist_Baseline.md](../../engineering/13_Hobbyist_Baseline.md).
+
 Revision A · 2026-09-16
 
 This directory records exact parts and custom assemblies selected after

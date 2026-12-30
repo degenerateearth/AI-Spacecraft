@@ -1,5 +1,7 @@
 # D1-REG-001 — US compliance plan and release controls
 
+> **Historical record, 2026-12-30.** This Revision A orbital compliance plan is preserved. The current licensing register is [17_Licensing.md](17_Licensing.md). Orbital licensing remains outside the US$2,000 cap; see [15_What_Orbit_Would_Add.md](15_What_Orbit_Would_Add.md).
+
 Revision A | Design for compliance; authorizations have not been obtained.
 
 The operator is US-based by owner instruction. The exact legal entity, ownership, operating purpose, ground site, launch provider and frequency are not yet specified. Therefore a final applicability determination and compliant frequency assignment cannot be completed here. This register identifies the decisions and evidence required to close them, with a mandatory no-launch gate for all applicable authorizations.

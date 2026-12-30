@@ -1,0 +1,35 @@
+{
+  "price_check_date": "2026-12-30",
+  "scope": "1U CubeSat engineering model; not launch-qualified; no orbit claimed",
+  "parts_usd": 1215.18,
+  "shipping_estimate_usd": 225.0,
+  "tax_estimate_usd": 97.21,
+  "contingency_usd": 153.74,
+  "total_usd": 1691.13,
+  "cap_usd": 2000.0,
+  "margin_usd": 308.87,
+  "vendor_count": 15,
+  "line_count": 45,
+  "optional_parts_usd": 126.25,
+  "optional_total_usd": 1857.61,
+  "phase_parts_usd": {
+    "flatsat": 703.95,
+    "engineering_model": 375.33,
+    "environmental": 135.9,
+    "optional": 126.25
+  },
+  "unpriced": [
+    {
+      "id": "U-ADC-01",
+      "item": "HyMu 80 or equivalent hysteresis-rod material for passive magnetic ADCS",
+      "status": "UNPRICED",
+      "notes": "No usable US retail price was found. ESPI Metals lists Hy-Mu Rod 0.040 in by the foot with no price on the fetched page. Bulk mill listings and finished CubeSat rods are not a small-quantity retail quote. Do not invent a price. Magnets alone are the priced ADCS hardware."
+    },
+    {
+      "id": "U-BAL-01",
+      "item": "Optional future high-altitude balloon kit, helium, and recovery gear",
+      "status": "EXCLUDED",
+      "notes": "Dropped from the controlling BOM. A balloon flight can be a later optional step, but the $425 Rocketman kit plus helium does not fit alongside the engineering-model test gear under the $2,000 cap."
+    }
+  ]
+}

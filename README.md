@@ -1,89 +1,78 @@
 # DEGEN-1
-## 1U CubeSat preliminary engineering design — Revision A
+## 1U CubeSat engineering model — US$2,000 hardware cap
 
-Issued 14 September 2026. Status: **AUDITABLE PRELIMINARY DESIGN / NOT RELEASED FOR FABRICATION OR FLIGHT**.
+Updated 30 December 2026. Status: **ENGINEERING-MODEL BASELINE / NOT BUILT / NOT LAUNCH-QUALIFIED**.
 
-The current goal is an [education-grade, theoretically buildable design](review/Theoretical_Buildability_Standard.md).
-It requires exact verifiable parts, released custom designs, reconciled interfaces
-and reproducible engineering analyses. Purchasing and physical testing are later
-validation stages and are not required to complete the theoretical design.
+**Goal:** build a minimal orbit-representative 1U engineering model for **US$2,000 or less**. No orbit is claimed.
 
-## First engineering step
+**Current total:** **US$1,691.13**, including parts, shipping estimate, tax estimate, and contingency. Margin under the cap: **US$308.87**.
 
-The controlling first engineering gate is [Phase 1 component evidence
-closure](review/First_Engineering_Gate.md). DEGENERATE-1 must establish an exact,
-commercially obtainable or explicitly custom-designed component for every
-required function before further simulation, higher-fidelity CAD, procurement or
-performance claims can control the project. Existing calculations and CAD remain
-preliminary records and do not supply missing component properties.
+**What this budget builds:** a ground engineering model that can capture images, store them, return 433 MHz health telemetry, demonstrate solar charging and inhibits, and undergo FlatSat, integration, vacuum-lite, thermal-lite, and basic vibration checks. Bench tests come first.
 
-The [Phase 1 closure review package](Components/phase1_closure/README.md) now
-supersedes the earlier 29-line operating proposal for review. Its consolidated
-register contains 52 flight, ground and support records: 5 bounded component-level
-SUPPORTED records, 25 genuine custom work packages and 22 explicit COTS or
-configuration evidence exceptions. No flight component is newly admitted, and
-no custom work package is a released design. G1 therefore remains open.
+**The US$2,000 does not buy a launch to orbit.**
 
-The design targets one year of opportunistic imaging and housekeeping telemetry in LEO at low build cost using commercially marketed CubeSat subsystems. The owner selected occasional recognizable Earth images, US operation and nominal 450–500 km LEO, with no arbitrary spacecraft budget ceiling. Revision A proposed a CrystalSpace CS-101 camera; the evidence audit prefers SkyFox piCAM/FM, but neither is admitted to the Phase 1 baseline. Selected-location imaging or mapping would require a revised baseline.
+Read the [budget change note](review/Budget_Change_2026-12-30.md) for the 2026-12-29 scope decision and why the earlier no-ceiling commercial design was set aside.
 
-The original pre-gate candidate architecture used an ISISPACE 1U chassis,
-ICEPS2 power, and GomSpace avionics. The [open-bus architecture
-trade](engineering/12_Open_Bus_Architecture_Trade.md) now rejects that mixed
-commercial set as the design-development baseline because necessary public
-interfaces do not close. Degen-1 will develop a BIRDS-derived 1U architecture
-with project-released custom avionics and current exact BOMs. This is an
-architecture direction, not an admitted component baseline; G1 remains open.
+## Where to start
 
-The original [component audit](Components/README.md) covers every existing B01–B16 BOM line. The stricter [Phase 1 functional audit](Components/Phase1_Functional_Audit.md), [105-row property matrix](Components/Phase1_Component_Property_Matrix.csv) and [evidence standard](review/Phase1_Component_Evidence_Standard.md) find that **no physical component has yet passed into the Phase 1 baseline**. Named products remain candidates until public primary evidence establishes every mission-relevant property. The audit identifies SkyFox `piCAM/FM` as a better documented camera candidate, corrects NanoDock DMC-3 availability, and records Pumpkin structure/panel alternatives without promoting them. None of these findings silently changes the controlled BOM.
+1. [Budget summary](procurement/Budget_Summary.md) — cap, total, and what is excluded
+2. [Bill of materials](procurement/BOM.csv) — per-item price, source link, running total
+3. [Engineering-model baseline](engineering/13_Hobbyist_Baseline.md) — mission, parts, mass estimate, and honest limits
+4. [Build and test plan](engineering/14_Build_and_Test_Plan.md) — FlatSat, engineering model, environmental-test-lite
+5. [Imaging GSD](engineering/16_Imaging_GSD.md) — Camera Module 3 and optional HQ figures
+6. [Licensing](engineering/17_Licensing.md) — Part 15, Part 97, IARU, NOAA CRSRA, five-year deorbit, CDS
+7. [What orbit would add](engineering/15_What_Orbit_Would_Add.md) — rideshare, FCC, NOAA
+8. [Price sources](procurement/Price_Sources.md) — what was verified on 30 December 2026
 
-**Planning results:** 1.064 kg current best estimate, 1.276 kg including 20% growth; EUR46,500 base flight-hardware allowance (EUR29,350–70,100 range). These are engineering estimates, not supplier quotations. Spacecraft build, including engineering/prototype hardware, assembly and nonrecurring engineering labor, is EUR152,500 base before contingency. Testing, ground station, licensing, launch and operations are separate categories. The cost report explains inclusions and uncertainty.
+## What this build is
 
-The original scalar power model closes nominal energy at +18.4% with a tumble-average assumption and reported +0.124 Wh/orbit for fixed-attitude recovery. The later 11-node calculation is reclassified as **HYPOTHETICAL PARAMETRIC SENSITIVITY — NOT COMPONENT-SPECIFIC** after the [Thermal Model Incident](review/incidents/Thermal_Model_Incident.md). Its precise numerical outputs depend on unsupported thermal properties and cannot pass or fail the spacecraft or an identified component. Thermal feasibility, orbit lifetime, radiation, inhibit independence and final mechanical/interface compliance remain open. No analysis in this package demonstrates launch survival or twelve-month operation.
+DEGEN-1 remains a consumer-AI-assisted spacecraft experiment. The current article is a 1U engineering model:
 
-### Audit reading order
+- printed PETG frame with aluminum closeout panels, not CDS rails;
+- Raspberry Pi Zero 2 W preferred, with a Pi 4 FlatSat board while the Zero 2 W is out of stock;
+- Camera Module 3, with an optional HQ camera and 16 mm lens;
+- two protected 18650 cells, a Waveshare solar charger, battery-temperature sensing, and hobby solar cells;
+- 433 MHz RFM96W radio, RTL-SDR, and a 146/437 MHz Yagi;
+- D84 magnets for minimal passive magnetic ADCS;
+- RBF and radio inhibit switches;
+- Korad bench supply and a 3 gallon vacuum chamber.
 
-1. [First engineering gate](review/First_Engineering_Gate.md), [Phase 1 evidence standard](review/Phase1_Component_Evidence_Standard.md), and [functional component audit](Components/Phase1_Functional_Audit.md)
-2. [Mission and architecture](engineering/01_Mission_and_Architecture.md)
-3. [System budgets and analysis rationale](engineering/02_Budgets_and_Analyses.md)
-4. [Interfaces and adapter specification](engineering/03_Interfaces.md)
-5. [Mechanical and environmental design](engineering/04_Mechanical_Thermal_Radiation.md)
-6. [Flight software and mission operations](engineering/05_Software_and_Operations.md)
-7. [Assembly, integration and verification](engineering/06_Integration_and_Verification.md)
-8. [Cost and procurement trade](procurement/Cost_and_Procurement.md)
-9. [Open issues and review gates](review/Open_Issues.md)
-10. [Imaging payload](engineering/07_Imaging_Payload.md) and [US compliance plan](engineering/08_US_Compliance.md)
-11. [Launch and deployer planning baseline](engineering/09_Launch_and_Deployer_Baseline.md)
-12. [Preliminary transient thermal-power analysis](engineering/11_Transient_Thermal_Power_Analysis.md)
-13. [Requirements traceability](review/Requirements.md), [FMEA](review/FMEA.md), [sources](review/Source_Register.md)
-14. [Known downstream dependencies](review/Known_Downstream_Dependencies.md)
-15. [Phase 1 consolidated component register](Components/phase1_closure/component_register.md), [alternatives](Components/phase1_closure/alternative_review.md), and [build-and-operate completeness audit](Components/phase1_closure/completeness_audit.md)
-16. [Open-bus architecture trade](engineering/12_Open_Bus_Architecture_Trade.md) and [upstream revision register](review/Open_Source_Upstream_Register.md)
+Images are stored on the microSD card. The radio sends health packets and small thumbnails. Full images are read from the card on the bench.
 
-### Reproduction and configuration
+This hardware is not a qualified CubeSat, not a dispenser-ready 1U, and not authorized for orbit.
 
-Run `python analysis/recalculate.py` for the original scalar budgets. Run `python analysis/thermal_transient.py --self-test` for the 11-node transient thermal-power model; its canonical inputs are `analysis/thermal_inputs.json` and its CSV/JSON/SVG outputs are regenerated. Both scripts use Python's standard library. Assertions and numerical checks verify model consistency, not flight hardware. The HTML audit book is an earlier generated snapshot; the individual Markdown documents and model inputs are authoritative within this package.
+## Budget snapshot
 
-The original SVG is an allocation sketch. [CAD-001 FreeCAD model](drawings/freecad/README.md) now provides editable parametric component envelopes and a STEP review export, with explicit assumptions and fit conflicts. It is not manufacturing CAD or supplier geometry. The electrical diagrams specify functional interfaces, not a released pin-to-pin harness. PCB fabrication files, vendor proprietary ICDs, supplier quotes, hardware test reports and flight software implementation remain incomplete.
+| Item | USD |
+|---|---:|
+| Parts | 1,215.18 |
+| Shipping estimate | 225.00 |
+| Tax estimate, 8% of parts | 97.21 |
+| Contingency, 10% | 153.74 |
+| **Total** | **1,691.13** |
+| Hard cap | 2,000.00 |
+| Margin | 308.87 |
 
-All external facts carry source IDs resolved in the source register. **V** denotes vendor-stated information; **A** denotes an engineering assumption/allocation; **C** denotes a calculation; **OPEN** denotes missing evidence. Published product changes supersede older brochures. Engineering approval signatures remain blank; AI authorship is not an engineering release.
+A 3D printer and a computer are outside this total. Hysteresis-rod material is unpriced. An optional HQ camera and 16 mm lens would raise the landed total to US$1,857.61. Orbital launch and licensing are outside this total and far above US$2,000. A balloon kit is an optional future step and is not in this BOM.
 
-## Project purpose — added after Revision A
+The Pi Zero 2 W is out of stock at the checked sellers. The Pi 4 2 GB at PiShop is the in-stock FlatSat bring-up board.
 
-Read the [Project Overview](Project_Overview.md) for the AI-assisted engineering experiment and the owner's [Project Constitution v0.1](Project_Constitution.md) for its principles and success levels. The Revision A audit book remains the earlier technical snapshot; these documents do not imply a new engineering or flight-readiness release.
-## Consumer-AI experiment constraint
+## Earlier design, preserved
 
-The baseline engineering interface is a standard $20/month ChatGPT Plus subscription, including Codex/Astra where available, with free/open-source engineering tools wherever practical. Paid AI or software is not introduced silently. See [AI toolchain and boundaries](review/AI_Toolchain_and_Boundaries.md), [project status](review/Project_Status.yaml), and the separate [project cost ledger](procurement/Project_Cost_Ledger.csv).
+The September 2026 package is still here. It described a commercial or BIRDS-derived 1U CubeSat for one year of LEO imaging, with no arbitrary budget ceiling. That work is history and audit evidence. It is not the current purchasing baseline.
 
-Project gates and their required evidence are tracked in [MILESTONES.md](MILESTONES.md). GitHub updates are made at those review points.
+- [Revision A snapshot copies](history/revision_a/README.md)
+- [Project overview](Project_Overview.md)
+- [Project constitution](Project_Constitution.md)
+- [Milestones](MILESTONES.md)
+- [Configuration log](review/Configuration_Log.md)
+- Earlier engineering reports remain in [`engineering/`](engineering/01_Mission_and_Architecture.md)
+- Earlier component evidence remains in [`Components/`](Components/README.md)
 
-Before planning major engineering work, consult the [Master CubeSat Readiness Checklist](review/Master_CubeSat_Readiness_Checklist.md). It audits this repository against an independent University of Hawaiʻi CubeSat development framework plus primary launch, NASA and US regulatory sources. The public-information-phase reassessment leaves the project at Constitution Level 0 with partial evidence toward Level 1. It distinguishes current work from final closure that depends on later vendor, regulator, integrator, test or expert evidence.
+`SHA256SUMS.txt` was regenerated for this revision. Git remains the primary configuration record.
 
-The [Launch and Deployer Constraint Gate](engineering/09_Launch_and_Deployer_Baseline.md) selects a standard 1U EXOpod Nova slot as a provisional mechanical reference. No launch, orbit, price, mission ICD or acceptance is selected. EXOLAUNCH and ISISPACE require written offers; ISS/NRCSD remains a lower-orbit fallback whose one-year residence is unproved.
+## Project purpose
 
-The project is presently in a public-information development phase. Direct
-contact for private or mission-specific evidence is tracked as a [known
-downstream dependency](review/Known_Downstream_Dependencies.md), while public
-analysis, CAD, simulation and test planning continue. This sequencing does not
-waive public requirements or turn provisional inputs into release evidence.
+Read the [Project Overview](Project_Overview.md) for the AI-assisted engineering experiment and the owner's [Project Constitution](Project_Constitution.md). A dated constitution amendment records the US$2,000 hardware cap and the engineering-model scope. The constitution's orbital photograph and printed-image criteria remain later success levels. This revision does not claim them.
 
-Archived external-framework provenance and licensing are recorded in [SOURCES/README.md](SOURCES/README.md).
+The consumer-AI constraint is unchanged: a standard ChatGPT Plus class subscription and free/open tools where practical. AI authorship is not an engineering release. No hardware has been purchased or tested under this baseline.

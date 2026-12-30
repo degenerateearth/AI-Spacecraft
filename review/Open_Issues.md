@@ -1,5 +1,22 @@
 # D1-RVW-001 — Open issues and release gates
 
+## Engineering-model baseline issues — 2026-12-30
+
+The current purchasing baseline is the US$2,000 1U engineering model. The Revision A issues below remain open for any later orbital attempt. They are preserved, not closed.
+
+| ID | Priority | Issue | Closure artifact |
+|---|---|---|---|
+| H-O01 | High | No part has been purchased, received, or tested | Receipt log and FlatSat records F1–F8 |
+| H-O02 | High | Pi Zero 2 W is out of stock at PiShop, Adafruit, and SparkFun | Restock purchase, or a logged fallback that still fits the 1U plan |
+| H-O03 | High | HyMu 80 hysteresis-rod material has no usable retail price | Quoted small-quantity source, or a recorded magnets-only ADCS limit |
+| H-O04 | Medium | Arrow Yagi was accepting backorders | Received antenna, or a logged alternate 70 cm receive antenna |
+| H-O05 | High | Printed frame and hobby cells are not CDS or dispenser hardware | Keep this baseline off any launch manifest |
+| H-O06 | High | 433 MHz Part 15 operating limits not yet confirmed against the as-built radio settings | Written check of current Part 15 limits before transmitting |
+| H-O07 | Medium | Shipping, tax, Pi stock, RTL-SDR range pricing, and solar-cell quantity pricing can change | Rechecked cart total at or under US$2,000 |
+| H-O08 | High | Orbital launch and licensing remain unfunded | Separate budget, or a recorded decision to stop |
+| H-O09 | High | Li-ion cold-charge cutoff is specified but not implemented or tested | Firmware inhibit record and F4 test log |
+| H-O10 | Medium | Mass is estimated, not measured | As-built mass record |
+
 Revision A. The package is ready for an aerospace engineer to audit its choices, assumptions and missing evidence. It is not a completed CDR or a manufacturing release. Critical and high items below block a claim of demonstrated launch survival and twelve-month capability.
 
 | ID | Priority | Issue | Owner role | Closure artifact | Requirements |

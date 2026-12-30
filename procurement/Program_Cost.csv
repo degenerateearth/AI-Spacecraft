@@ -1,10 +1,11 @@
-category,low_EUR_estimate,base_EUR_estimate,high_EUR_estimate,basis
-Spacecraft build: flight hardware,29350,46500,70100,"BOM sum; estimates, no quotes"
-Spacecraft build: engineering hardware/spares,8000,18000,30000,"Representative flat-sat, camera development article; not second flight spacecraft"
-Spacecraft build: assembly/workmanship labor,4000,8000,16000,"Controlled assembly, harness work and configuration records"
-Spacecraft build: nonrecurring engineering labor,40000,80000,180000,"Adapter, flight software, mechanical/thermal/radiation/regulatory technical inputs; facilities excluded"
-Testing: external facilities and campaign support,15000,35000,75000,Vibration/TVAC/thermal balance/EMI/RF; gap-driven radiation testing may exceed range
-Ground station: equipment and installation,4000,12000,25000,Low scenario shared infrastructure; base own modem/antenna/rotator; recurring labor excluded
-Licensing/coordination: professional support and filing allowance,5000,15000,40000,Not an official fee schedule; operator complexity and chosen route dominate
-Launch: rideshare/deployer/integration service,40000,65000,120000,Unquoted integrator allowance; no reserved slot; identify included tests to avoid double count
-Operations: 12 months recurring support,5000,12000,30000,"Part-time daily review, passes, anomalies; shared staff assumed"
+category,amount_usd,basis
+Engineering-model hardware and parts,1215.18,BOM controlling purchased lines; prices checked 2026-12-30
+Shipping estimate,225.00,Fifteen vendor orders at 15 USD; not a carrier quote
+Tax estimate,97.21,8 percent of parts; ship-to address unknown
+Contingency,153.74,10 percent of parts plus shipping plus tax
+Hardware and parts total,1691.13,Must remain at or under 2000 USD
+Hard cap,2000.00,Owner hardware and parts ceiling
+Optional HQ camera and 16 mm lens landed total,1857.61,Controlling total plus optional camera lines; still under cap
+Hysteresis-rod material,unpriced,No usable US retail price found
+Optional balloon kit and helium,excluded,Does not fit with the test gear under the 2000 USD cap
+Orbital launch and licensing,out of scope,Far above 2000 USD; not part of this baseline
