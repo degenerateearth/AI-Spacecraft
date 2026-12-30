@@ -223,10 +223,15 @@ as spacecraft discharge or forward leakage guarantees. Circuit remains open.
 
 BUDGET-001 — 2026-12-30. The owner set a hard cap of US$2,000 for hardware
 and parts and directed a realistic hobbyist build. Revision A cost files were
-copied to `history/revision_a/` and left otherwise intact. The current baseline
-is a 1U-class hobbyist imaging payload using purchasable parts, with bench and
-high-altitude balloon testing as the stand-in for orbit. The issued BOM total
-is US$1,411.37 including shipping estimate, tax estimate, and contingency.
-Orbital launch, FCC space authorization, and NOAA remote-sensing licensing
-remain outside the cap. No hardware was purchased or tested. Earlier audit
-records, conversation logs, CAD, and component evidence were preserved.
+copied to `history/revision_a/` and left otherwise intact. The first issued
+BOM on this branch was a balloon/bench payload totaling US$1,411.37. That
+balloon purchasing baseline is superseded by BUDGET-002.
+
+BUDGET-002 — 2026-12-30. On 2026-12-29 the owner chose a minimal
+orbit-representative 1U CubeSat engineering model. The model is not
+launch-qualified, and no orbit is claimed. The balloon kit was dropped from
+the BOM. The current BOM total is US$1,691.13 including shipping estimate,
+tax estimate, and contingency. Unmerged branch `degen-1/engineering-completion`
+remains pending and is not the purchasing baseline. `SHA256SUMS.txt` was
+regenerated. No hardware was purchased or tested. Earlier audit records,
+conversation logs, CAD, and component evidence were preserved.

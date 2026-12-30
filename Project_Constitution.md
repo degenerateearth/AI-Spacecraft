@@ -4,9 +4,11 @@ Status: Living document
 
 ## Amendment — 30 December 2026
 
-The owner set a hard cap of US$2,000 total for hardware and parts. That cap covers a hobbyist flight-ready build. It does not cover a launch to orbit.
+The owner set a hard cap of US$2,000 total for hardware and parts. That cap covers a ground engineering-model build. It does not cover a launch to orbit.
 
-The mission text below is preserved. Orbital operation, image return from orbit, and the printed photograph remain later success levels. The current funded step is a hobbyist imaging payload tested on the bench and, if practical, on a high-altitude balloon. See [Budget_Change_2026-12-30.md](review/Budget_Change_2026-12-30.md).
+On 2026-12-29 the owner chose a minimal orbit-representative 1U CubeSat engineering model. The model is not launch-qualified, and no orbit is claimed.
+
+The mission text below is preserved. Orbital operation, image return from orbit, and the printed photograph remain later success levels. The current funded step is a 1U engineering model tested on the bench. See [Budget_Change_2026-12-30.md](review/Budget_Change_2026-12-30.md).
 
 This amendment does not rewrite the original constitution and does not claim a higher success level.
 

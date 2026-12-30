@@ -1,13 +1,15 @@
 project: DEGENERATE-1
 schema_version: 0.2
 updated: 2026-12-30
-mission: Capture a recognizable photograph of Earth, store it, and return telemetry to a ground receiver. The current funded path is a hobbyist payload tested on the bench and by high-altitude balloon. Orbital image return remains a later, unfunded criterion.
+mission: Build and test a minimal orbit-representative 1U CubeSat engineering model that can capture images, store them, and return 433 MHz telemetry. The model is not launch-qualified. No orbit is claimed. Orbital image return remains a later, unfunded criterion.
 hardware_cap_usd: 2000
-hardware_total_usd: 1411.37
-hardware_total_basis: procurement/BOM.csv parts plus shipping estimate, tax estimate, and contingency; prices checked 2026-12-30
+hardware_total_usd: 1691.13
+hardware_total_basis: procurement/BOM.csv controlling parts plus shipping estimate, tax estimate, and contingency; prices checked 2026-12-30
 launch_included_in_cap: false
+scope_decision_date: 2026-12-29
+scope_decision: 1U engineering model chosen by Trace Stanley; balloon kit dropped from the BOM
 current_success_level: 0
-current_success_label: Concept; hobbyist baseline documented; no hardware built or tested
+current_success_label: Concept; engineering-model baseline documented; no hardware built or tested
 ai_constraint:
   baseline: ChatGPT Plus, 20 USD/month, including Codex/Astra where available
   enterprise_ai_used: false

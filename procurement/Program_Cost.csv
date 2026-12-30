@@ -1,9 +1,11 @@
 category,amount_usd,basis
-Hobbyist hardware and parts,1035.24,BOM purchased lines; prices checked 2026-12-30
-Shipping estimate,165.00,Eleven vendor orders at 15 USD; not a carrier quote
-Tax estimate,82.82,8 percent of parts; ship-to address unknown
-Contingency,128.31,10 percent of parts plus shipping plus tax
-Hardware and parts total,1411.37,Must remain at or under 2000 USD
+Engineering-model hardware and parts,1215.18,BOM controlling purchased lines; prices checked 2026-12-30
+Shipping estimate,225.00,Fifteen vendor orders at 15 USD; not a carrier quote
+Tax estimate,97.21,8 percent of parts; ship-to address unknown
+Contingency,153.74,10 percent of parts plus shipping plus tax
+Hardware and parts total,1691.13,Must remain at or under 2000 USD
 Hard cap,2000.00,Owner hardware and parts ceiling
-Helium consumable,unknown,Local quote required; excluded from the cap total
+Optional HQ camera and 16 mm lens landed total,1857.61,Controlling total plus optional camera lines; still under cap
+Hysteresis-rod material,unpriced,No usable US retail price found
+Optional balloon kit and helium,excluded,Does not fit with the test gear under the 2000 USD cap
 Orbital launch and licensing,out of scope,Far above 2000 USD; not part of this baseline

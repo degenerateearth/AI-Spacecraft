@@ -1,19 +1,21 @@
 # D1-RVW-001 — Open issues and release gates
 
-## Hobbyist baseline issues — 2026-12-30
+## Engineering-model baseline issues — 2026-12-30
 
-The current purchasing baseline is the US$2,000 hobbyist build. The Revision A issues below remain open for any later orbital attempt. They are preserved, not closed.
+The current purchasing baseline is the US$2,000 1U engineering model. The Revision A issues below remain open for any later orbital attempt. They are preserved, not closed.
 
 | ID | Priority | Issue | Closure artifact |
 |---|---|---|---|
-| H-O01 | High | No part has been purchased, received, or tested | Receipt log and bench records B1–B8 |
-| H-O02 | High | Klein MM325 price was not confirmed on the seller page | Rechecked checkout price before purchase |
-| H-O03 | High | Helium price is unknown | Local quote before a balloon flight |
-| H-O04 | High | PA1010D altitude limit may stop GPS near 18 km | Flight log showing GPS behavior, with pressure-altitude backup |
-| H-O05 | High | Printed frame and hobby cells are not dispenser hardware | Keep this baseline off any launch manifest |
-| H-O06 | High | 915 MHz Part 15 operating limits not yet confirmed against the as-built radio settings | Written check of current Part 15 limits before transmitting |
-| H-O07 | Medium | Shipping, tax, Pi Zero stock, and solar-cell quantity pricing can change | Rechecked cart total at or under US$2,000 |
+| H-O01 | High | No part has been purchased, received, or tested | Receipt log and FlatSat records F1–F8 |
+| H-O02 | High | Pi Zero 2 W is out of stock at PiShop, Adafruit, and SparkFun | Restock purchase, or a logged fallback that still fits the 1U plan |
+| H-O03 | High | HyMu 80 hysteresis-rod material has no usable retail price | Quoted small-quantity source, or a recorded magnets-only ADCS limit |
+| H-O04 | Medium | Arrow Yagi was accepting backorders | Received antenna, or a logged alternate 70 cm receive antenna |
+| H-O05 | High | Printed frame and hobby cells are not CDS or dispenser hardware | Keep this baseline off any launch manifest |
+| H-O06 | High | 433 MHz Part 15 operating limits not yet confirmed against the as-built radio settings | Written check of current Part 15 limits before transmitting |
+| H-O07 | Medium | Shipping, tax, Pi stock, RTL-SDR range pricing, and solar-cell quantity pricing can change | Rechecked cart total at or under US$2,000 |
 | H-O08 | High | Orbital launch and licensing remain unfunded | Separate budget, or a recorded decision to stop |
+| H-O09 | High | Li-ion cold-charge cutoff is specified but not implemented or tested | Firmware inhibit record and F4 test log |
+| H-O10 | Medium | Mass is estimated, not measured | As-built mass record |
 
 Revision A. The package is ready for an aerospace engineer to audit its choices, assumptions and missing evidence. It is not a completed CDR or a manufacturing release. Critical and high items below block a claim of demonstrated launch survival and twelve-month capability.
 

@@ -1,6 +1,6 @@
 # D1-REG-001 — US compliance plan and release controls
 
-> **Historical record, 2026-12-30.** This Revision A orbital compliance plan is preserved. Current hobbyist radio and balloon notes are in [14_Build_and_Test_Plan.md](14_Build_and_Test_Plan.md). Orbital licensing remains outside the US$2,000 cap; see [15_What_Orbit_Would_Add.md](15_What_Orbit_Would_Add.md).
+> **Historical record, 2026-12-30.** This Revision A orbital compliance plan is preserved. The current licensing register is [17_Licensing.md](17_Licensing.md). Orbital licensing remains outside the US$2,000 cap; see [15_What_Orbit_Would_Add.md](15_What_Orbit_Would_Add.md).
 
 Revision A | Design for compliance; authorizations have not been obtained.
 

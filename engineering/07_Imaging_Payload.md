@@ -1,6 +1,6 @@
 # D1-PAY-001 — Opportunistic Earth imaging
 
-> **Historical record, 2026-12-30.** This Revision A payload study is preserved. The current camera selection is Camera Module 3 in [13_Hobbyist_Baseline.md](13_Hobbyist_Baseline.md).
+> **Historical record, 2026-12-30.** This Revision A payload study is preserved. The current camera selection is Camera Module 3 in [13_Hobbyist_Baseline.md](13_Hobbyist_Baseline.md). GSD figures are in [16_Imaging_GSD.md](16_Imaging_GSD.md).
 
 Revision A | Owner-confirmed scope: occasional recognizable Earth images.
 

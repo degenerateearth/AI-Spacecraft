@@ -8,7 +8,7 @@ Current controlling documents:
 
 - [README](../../README.md)
 - [Budget change note](../../review/Budget_Change_2026-12-30.md)
-- [Hobbyist BOM](../../procurement/BOM.csv)
+- [Engineering-model BOM](../../procurement/BOM.csv)
 - [Budget summary](../../procurement/Budget_Summary.md)
 
-The Revision A engineering reports, component audits, CAD, conversation logs, and `SHA256SUMS.txt` remain in their original paths. `SHA256SUMS.txt` hashes the earlier issued package and was not regenerated for this revision.
+The Revision A engineering reports, component audits, CAD, and conversation logs remain in their original paths. `SHA256SUMS.txt` was regenerated for the engineering-model revision.

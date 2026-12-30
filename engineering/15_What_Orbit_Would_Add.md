@@ -1,11 +1,11 @@
-# D1-HOB-003 — What launch to orbit would add
+# D1-EM-003 — What launch to orbit would add
 
-Revision H | 2026-12-30  
+Revision EM | 2026-12-30  
 Status: **OUT OF SCOPE FOR THE US$2,000 CAP**
 
-The US$2,000 cap covers flight-ready hobbyist hardware. It does not buy a launch to orbit.
+The US$2,000 cap covers engineering-model hardware. It does not buy a launch to orbit. This engineering model is not launch-qualified, and no orbit is claimed.
 
-A later orbital attempt would be a different program. The hobbyist payload in this revision is not ready for that program. It would need a new structure, power, radio, inhibit, thermal, and licensing baseline before anyone should buy a launch.
+A later orbital attempt would be a different program. It would need a CDS-class structure, flight power and radio evidence, deployer inhibits, thermal and debris analysis, and licensing before anyone should buy a launch.
 
 ## Launch cost
 
@@ -13,34 +13,32 @@ SpaceX publishes a rideshare entry price of **US$350,000 for 50 kg to sun-synchr
 
 A 1U therefore flies through an integrator that buys dispenser capacity and resells a slot. Public secondary summaries in 2026 quote 1U integrator slots in the tens of thousands of dollars. Those figures are **not verified quotes**. No integrator offer has been requested. The earlier project allowance of EUR 40,000–120,000 for launch and integration remains a historical estimate, not a current price.
 
-Even the lowest public rideshare arithmetic is more than ten times the entire hobbyist hardware cap.
+Even the lowest public rideshare arithmetic is more than ten times the entire hardware cap.
 
 ## Licensing and authorization
 
-Orbit adds legal work that a bench or balloon test does not.
+Orbit adds legal work that a bench engineering model does not. The active licensing register is [17_Licensing.md](17_Licensing.md).
 
 | Topic | Why it appears for orbit | Current status |
 |---|---|---|
-| FCC radio authorization | A space station needs a US authorization path. Common CubeSat paths are Part 97 amateur, Part 5 experimental, or Part 25. Part 97 requires a licensed control operator, amateur eligibility, IARU coordination, and a pre-launch FCC filing. 915 MHz LoRa as used on the bench is not an orbital amateur allocation. | Not started |
-| NOAA remote sensing | A US private spacecraft that images Earth generally needs a NOAA CRSRA determination or license under 15 CFR Part 960. | Not started |
+| FCC radio authorization | A space station needs a US authorization path. The planned amateur path is Part 97, with a licensed control operator, IARU coordination, and a pre-launch filing. Bench 433 MHz work is Part 15 only. | Not started |
+| NOAA remote sensing | A US private spacecraft that images Earth generally needs a NOAA CRSRA determination or license. | Not started |
 | ITU filing | Space stations are coordinated through the responsible administration. | Not started |
-| Debris and disposal | Orbital lifetime, trackability, and end-of-life disposal have to be shown for the chosen orbit. | Not started |
-| Launch-provider safety | The deployer ICD controls mass, switches, batteries, and test levels. | Not started |
-
-FAA Part 101 balloon rules are a separate, nearer question for the hobbyist test flight. They are not a substitute for orbital licensing.
+| Debris and disposal | The FCC five-year post-mission deorbit rule applies to the chosen orbit. | Not started |
+| Launch-provider safety | Cal Poly CDS and the deployer ICD control mass, rails, switches, batteries, and test levels. | Not started |
 
 ## Hardware and test gaps
 
-The hobbyist build uses a printed frame, hobby cells, a consumer camera, and an unlicensed-band LoRa module. An orbital attempt would still need, at minimum:
+The engineering model uses a printed frame, hobby cells, a consumer camera, and a 433 MHz breakout. An orbital attempt would still need, at minimum:
 
-- a dispenser-compatible structure and inhibit scheme;
-- a radio and antenna legal for the chosen service;
+- a CDS-compatible structure and inhibit scheme;
+- a radio and antenna accepted for the chosen service;
 - battery and solar design with launch-provider evidence;
 - vibration and thermal-vacuum testing to the integrator's levels;
 - flight software that can survive reset, low power, and lost contact.
 
-None of that is funded by the US$2,000 cap.
+None of that is funded by the US$2,000 cap. Revision A put external test campaigns at EUR 15,000–75,000, which remains a historical estimate.
 
 ## Honest boundary
 
-The current project can try to photograph Earth from a balloon and bring the images home. It cannot honestly describe the US$2,000 build as a launch-ready satellite.
+The current project can build and test a 1U engineering model on the ground. It cannot honestly describe the US$2,000 build as a launch-ready satellite.
