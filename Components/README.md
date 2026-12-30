@@ -1,5 +1,7 @@
 # DEGENERATE-1 component audit
 
+> **Historical record, 2026-12-30.** This audit covers the earlier commercial BOM. The current purchasable hobbyist BOM is [procurement/BOM.csv](../procurement/BOM.csv).
+
 Audit date: 2026-09-15  
 Scope: the 16 lines B01–B16 already present in `procurement/BOM.csv`
 

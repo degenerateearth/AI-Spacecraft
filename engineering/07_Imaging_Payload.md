@@ -1,5 +1,7 @@
 # D1-PAY-001 — Opportunistic Earth imaging
 
+> **Historical record, 2026-12-30.** This Revision A payload study is preserved. The current camera selection is Camera Module 3 in [13_Hobbyist_Baseline.md](13_Hobbyist_Baseline.md).
+
 Revision A | Owner-confirmed scope: occasional recognizable Earth images.
 
 **Phase 1 evidence update, 2026-09-15:** The CS-101 remains the controlled BOM

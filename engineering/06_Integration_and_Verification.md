@@ -1,5 +1,7 @@
 # D1-AIV-001 — Assembly, integration and verification plan
 
+> **Historical record, 2026-12-30.** This Revision A orbital verification plan is preserved. The current build and test plan is [14_Build_and_Test_Plan.md](14_Build_and_Test_Plan.md).
+
 Revision A | Planned procedures; no test has been performed on hardware.
 
 ## Build sequence and records

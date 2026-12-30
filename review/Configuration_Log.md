@@ -220,3 +220,13 @@ evidence; propagated resistor-only EPS load. Reproducible tolerance/TCR
 screen reports load and allowable injection threshold, with discharge time
 explicitly unknown. Datasheet test loads and reverse leakage were not treated
 as spacecraft discharge or forward leakage guarantees. Circuit remains open.
+
+BUDGET-001 — 2026-12-30. The owner set a hard cap of US$2,000 for hardware
+and parts and directed a realistic hobbyist build. Revision A cost files were
+copied to `history/revision_a/` and left otherwise intact. The current baseline
+is a 1U-class hobbyist imaging payload using purchasable parts, with bench and
+high-altitude balloon testing as the stand-in for orbit. The issued BOM total
+is US$1,411.37 including shipping estimate, tax estimate, and contingency.
+Orbital launch, FCC space authorization, and NOAA remote-sensing licensing
+remain outside the cap. No hardware was purchased or tested. Earlier audit
+records, conversation logs, CAD, and component evidence were preserved.

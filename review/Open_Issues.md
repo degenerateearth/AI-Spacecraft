@@ -1,5 +1,20 @@
 # D1-RVW-001 — Open issues and release gates
 
+## Hobbyist baseline issues — 2026-12-30
+
+The current purchasing baseline is the US$2,000 hobbyist build. The Revision A issues below remain open for any later orbital attempt. They are preserved, not closed.
+
+| ID | Priority | Issue | Closure artifact |
+|---|---|---|---|
+| H-O01 | High | No part has been purchased, received, or tested | Receipt log and bench records B1–B8 |
+| H-O02 | High | Klein MM325 price was not confirmed on the seller page | Rechecked checkout price before purchase |
+| H-O03 | High | Helium price is unknown | Local quote before a balloon flight |
+| H-O04 | High | PA1010D altitude limit may stop GPS near 18 km | Flight log showing GPS behavior, with pressure-altitude backup |
+| H-O05 | High | Printed frame and hobby cells are not dispenser hardware | Keep this baseline off any launch manifest |
+| H-O06 | High | 915 MHz Part 15 operating limits not yet confirmed against the as-built radio settings | Written check of current Part 15 limits before transmitting |
+| H-O07 | Medium | Shipping, tax, Pi Zero stock, and solar-cell quantity pricing can change | Rechecked cart total at or under US$2,000 |
+| H-O08 | High | Orbital launch and licensing remain unfunded | Separate budget, or a recorded decision to stop |
+
 Revision A. The package is ready for an aerospace engineer to audit its choices, assumptions and missing evidence. It is not a completed CDR or a manufacturing release. Critical and high items below block a claim of demonstrated launch survival and twelve-month capability.
 
 | ID | Priority | Issue | Owner role | Closure artifact | Requirements |

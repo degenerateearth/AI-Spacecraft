@@ -4,6 +4,17 @@ This register defines when the GitHub repository should receive a milestone
 update. A milestone closes only when its listed evidence exists in the
 repository. Documentation quality alone does not advance physical credibility.
 
+## Hobbyist hardware-cap milestones — added 30 December 2026
+
+The owner set a US$2,000 hardware-and-parts cap. The earlier G1–M7 rows below are preserved as the orbital-program history. They are not the current purchasing sequence.
+
+| ID | Milestone | Exit evidence | Status |
+|---|---|---|---|
+| H0 | Hobbyist baseline issued | Budget change note, BOM at or under US$2,000 with sources, build/test plan, and README stating the cap | Documented 2026-12-30; no hardware purchased |
+| H1 | Parts received and bench-tested | Receipt log, B1–B8 bench records, and ground-radio packet log | Not started |
+| H2 | Balloon imaging flight | Recovered payload, stored images, and at least one recognizable Earth or horizon image | Not started |
+| H3 | Orbital path decision | Separate budget for launch, licensing, and qualification, or a recorded stop | Not started; outside the US$2,000 cap |
+
 | ID | Milestone | Exit evidence | Status |
 |---|---|---|---|
 | M0 | Project foundation | Constitution, preliminary audit package, cost/status tracking, conversation log, and GitHub baseline | Complete |

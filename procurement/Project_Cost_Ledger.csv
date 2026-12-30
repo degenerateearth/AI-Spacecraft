@@ -1,10 +1,13 @@
 category,description,amount,currency,period,status,basis,notes
 AI expenditure,ChatGPT Plus baseline subscription,20,USD,monthly,planned,Owner-defined consumer-AI baseline,Record actual paid months and any credits separately
 AI expenditure,Enterprise or specialist AI services,0,USD,to date,not used,Project rule,Any proposed paid AI requires a documented boundary review and approval
-Software/tool expenditure,Free/open-source engineering software,0,EUR,to date,used,FreeCAD and bundled Python standard library used,Record paid licenses separately if introduced
-Spacecraft hardware expenditure,Revision A flight hardware estimate,46500,EUR,estimate,proposed,procurement/Program_Cost.csv,Estimate is not a purchase
-Ground-station expenditure,Revision A equipment and installation estimate,12000,EUR,estimate,proposed,procurement/Program_Cost.csv,Separate from spacecraft build
-Testing/verification expenditure,External campaign estimate,35000,EUR,estimate,proposed,procurement/Program_Cost.csv,Physical verification is not AI expenditure
-Regulatory/licensing expenditure,Filing and coordination allowance,15000,EUR,estimate,proposed,procurement/Program_Cost.csv,Not an official fee quote
-Launch/integration expenditure,Rideshare/deployer/integration allowance,65000,EUR,estimate,proposed,procurement/Program_Cost.csv,No launch slot reserved
-External professional/expert-review expenditure,Engineering and regulatory review allowance,0,EUR,to date,not used,No independent review completed,Future paid review must be identified as external human expertise
+Software/tool expenditure,Free/open-source engineering software,0,USD,to date,used,FreeCAD and bundled Python standard library used,Record paid licenses separately if introduced
+Spacecraft hardware expenditure,Revision A flight hardware estimate,46500,EUR,estimate,historical,history/revision_a/Program_Cost.csv,Preserved 2026-09-14 estimate; not the current baseline
+Spacecraft hardware expenditure,Hobbyist hardware and parts total including shipping tax and contingency,1411.37,USD,estimate,proposed,procurement/BOM.csv,Hard cap 2000 USD; no purchase made
+Ground-station expenditure,Revision A equipment and installation estimate,12000,EUR,estimate,historical,history/revision_a/Program_Cost.csv,Preserved earlier estimate
+Ground-station expenditure,Hobbyist ground radio included in the hardware BOM,41.94,USD,estimate,proposed,procurement/BOM.csv,Pico W, LoRa radio, antenna, pigtail, connector, and breadboard; laptop assumed owned
+Testing/verification expenditure,External campaign estimate,35000,EUR,estimate,historical,history/revision_a/Program_Cost.csv,Preserved earlier estimate
+Testing/verification expenditure,Hobbyist bench gear and balloon kit included in the hardware BOM,529.92,USD,estimate,proposed,procurement/BOM.csv,Bench gear 104.92 plus balloon kit 425.00; helium excluded
+Regulatory/licensing expenditure,Filing and coordination allowance,15000,EUR,estimate,historical,history/revision_a/Program_Cost.csv,Not an official fee quote; orbital path only
+Launch/integration expenditure,Rideshare/deployer/integration allowance,65000,EUR,estimate,historical,history/revision_a/Program_Cost.csv,No launch slot reserved; outside the 2000 USD cap
+External professional/expert-review expenditure,Engineering and regulatory review allowance,0,USD,to date,not used,No independent review completed,Future paid review must be identified as external human expertise

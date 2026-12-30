@@ -1,9 +1,13 @@
 project: DEGENERATE-1
-schema_version: 0.1
-updated: 2026-09-20
-mission: Capture a recognizable photograph of Earth from orbit, downlink it, reconstruct it, and ultimately print it.
+schema_version: 0.2
+updated: 2026-12-30
+mission: Capture a recognizable photograph of Earth, store it, and return telemetry to a ground receiver. The current funded path is a hobbyist payload tested on the bench and by high-altitude balloon. Orbital image return remains a later, unfunded criterion.
+hardware_cap_usd: 2000
+hardware_total_usd: 1411.37
+hardware_total_basis: procurement/BOM.csv parts plus shipping estimate, tax estimate, and contingency; prices checked 2026-12-30
+launch_included_in_cap: false
 current_success_level: 0
-current_success_label: Concept; partial evidence toward Engineering Model
+current_success_label: Concept; hobbyist baseline documented; no hardware built or tested
 ai_constraint:
   baseline: ChatGPT Plus, 20 USD/month, including Codex/Astra where available
   enterprise_ai_used: false

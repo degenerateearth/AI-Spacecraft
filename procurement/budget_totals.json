@@ -1,0 +1,11 @@
+{
+  "price_check_date": "2026-12-30",
+  "parts_usd": 1035.24,
+  "shipping_estimate_usd": 165.00,
+  "tax_estimate_usd": 82.82,
+  "contingency_usd": 128.31,
+  "total_usd": 1411.37,
+  "cap_usd": 2000.00,
+  "margin_usd": 588.63,
+  "line_count": 34
+}

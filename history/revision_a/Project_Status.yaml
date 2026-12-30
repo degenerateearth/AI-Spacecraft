@@ -1,0 +1,222 @@
+project: DEGENERATE-1
+schema_version: 0.1
+updated: 2026-09-20
+mission: Capture a recognizable photograph of Earth from orbit, downlink it, reconstruct it, and ultimately print it.
+current_success_level: 0
+current_success_label: Concept; partial evidence toward Engineering Model
+ai_constraint:
+  baseline: ChatGPT Plus, 20 USD/month, including Codex/Astra where available
+  enterprise_ai_used: false
+  specialist_ai_used: false
+  paid_cloud_compute_used: false
+  free_open_source_tool_preference: true
+  paid_tool_boundary_requires_approval: true
+cost_to_date:
+  ai_usd: unknown
+  software_tools_usd: 0
+  spacecraft_hardware_eur: 0
+  ground_station_eur: 0
+  testing_verification_eur: 0
+  regulatory_licensing_eur: 0
+  launch_integration_eur: 0
+  external_expert_review_eur: 0
+  basis: No purchases, tests, filings, launch booking, or independent expert review are recorded in this package; confirm subscription history separately.
+evidence_state:
+  proposed: true
+  calculated: true
+  modeled: preliminary_FreeCAD_component_envelopes_with_unresolved_interferences
+  simulated: hypothetical_parametric_sensitivity_only_not_component_specific_no_hardware_tested
+  physically_built: false
+  tested: false
+  independently_expert_reviewed: false
+  approved: false
+  flown: false
+  unknowns: many_critical_items
+external_readiness_audit:
+  framework: University of Hawaiʻi A Guide to CubeSat Mission and Bus Design, Edition 1
+  audit_date: 2026-09-15
+  matrix: review/Master_CubeSat_Readiness_Checklist.md
+  total_items: 108
+  complete: 3
+  provisionally_addressed: 21
+  in_progress: 38
+  not_started: 30
+  blocked: 16
+  not_applicable: 0
+  maturity_finding: Level 0 with partial evidence toward Level 1
+  reassessment_basis: Public-information work is separated from final closure that requires a known downstream dependency; no new technical evidence was credited.
+public_information_phase:
+  status: active
+  consumer_ai_baseline: ChatGPT Plus, 20 USD/month, including Codex/Astra where available
+  software_baseline: free/open tools wherever reasonably practical
+  provisional_mechanical_reference: EXOpod Nova public mechanical information
+  direct_external_contact: downstream unless separately authorized and needed for an applicable release gate
+  known_downstream_dependency_register: review/Known_Downstream_Dependencies.md
+  readiness_rows_with_downstream_dependencies: 88
+  public_requirements_deferred: false
+  success_level_change: none
+design_completion_standard:
+  id: D1-DES-STD-001
+  document: review/Theoretical_Buildability_Standard.md
+  target: education_grade_theoretically_buildable_design
+  purchase_required: false
+  fabrication_required: false
+  physical_testing_required: false
+  exact_verifiable_parts_required: true
+  custom_design_release_required: true
+  reproducible_analysis_required: true
+  tested_or_flightworthy_claim_permitted: false
+architecture_trade:
+  id: D1-TRD-ARCH-001
+  document: engineering/12_Open_Bus_Architecture_Trade.md
+  date: 2026-09-16
+  selected_direction: BIRDS_derived_1U_with_project_released_custom_avionics
+  architecture_frozen: true
+  component_baseline_frozen: false
+  rationale: strongest_public_whole_spacecraft_record_matching_1U_educational_imaging_mission
+  rejected_unchanged:
+    - mixed_ISISPACE_GomSpace_SkyFox_due_to_private_or_incomplete_interfaces
+    - PyCubed_v05_due_to_documented_ATSAMD51_proton_sensitivity_and_unsafe_example_commands
+  reference_only:
+    - OreSat
+    - VST104_Sierra
+    - OpenLST
+    - UPSat
+  upstream_register: review/Open_Source_Upstream_Register.md
+  flight_heritage_transferred_to_Degen1: false
+detailed_design_baseline:
+  control_register: Components/design_baseline/COMPLETENESS_MATRIX.md
+  detailed_component_records: 12
+  exact_selections_frozen:
+    - Panasonic_BK120AAHU_3S2P_cells
+    - SkyFox_piCAM_FM_default_60deg_IR_cut_infinity
+    - Ebyte_E22_400M22S_UHF_module
+    - AZUR_SPACE_81442_3G30A_Advanced_SCA_x10
+    - Hirose_A3C_50pin_stack_pair
+    - principal_EPS_semiconductors_and_deployment_switches
+    - KJ_D84_magnet_and_Quetzal_geometry_HyMu80_rods
+    - OreSat_derived_436_5_MHz_turnstile_and_Quetzal_derived_release_architecture
+    - BIRDS4_derived_22_instance_1U_frame_geometry_and_6061T6_material
+    - D1_FAB_001_SDS002RULC_dual_RBF_seven_stage_inhibit_and_JST_service_interface
+    - D1_HAR_001_Spec55_JST_PA_PicoBlade_and_100mm_UFL_harness_architecture
+    - YAGEO_Nexensos_32208571_Pt1000_panel_RTD_x5
+  records_still_open:
+    - D1_MECH_HW_001
+    - D1_THM_001
+    - D1_FSW_001
+    - ground_segment_chain
+  custom_records_requiring_release_and_verification:
+    - D1_ADCS_001_passive_magnetic_assembly
+    - D1_ANT_001_UHF_antenna_and_deployment_assembly
+    - D1_STR_001_1U_rail_frame_and_load_structure
+    - D1_FAB_001_launch_inhibit_RBF_and_front_access_assembly
+    - D1_HAR_001_flight_and_service_harness_set
+  theoretical_design_complete: false
+  hardware_purchased_required_for_completion: false
+next_step_proposal:
+  id: D1-GATE-001
+  title: First engineering gate - Phase 1 component evidence closure
+  status: in_progress_controlling_priority
+  document: review/First_Engineering_Gate.md
+  blocks: further_controlling_simulation_high_fidelity_cad_procurement_and_integrated_performance_claims
+component_evidence_gate:
+  standard: review/Phase1_Component_Evidence_Standard.md
+  property_matrix: Components/Phase1_Component_Property_Matrix.csv
+  cots_phase1_baseline_count: 0
+  custom_phase1_baseline_count: 0
+  recommended_candidate_count: 8
+  audited_alternative_count: 2
+  property_records: 105
+  gate_fail_count: 10
+  proposed_operating_set: Components/Proposed_Operating_Component_Set.csv
+  proposed_operating_set_lines: 29
+  proposed_flight_lines: 19
+  proposed_ground_lines: 10
+  proposed_custom_components: 8
+  functions_with_no_compliant_exact_part_identified: 5
+  state: no_component_currently_passes_complete_mission_relevant_public_evidence_gate
+  closure_register: Components/phase1_closure/component_register.json
+  closure_register_records: 52
+  bounded_component_level_supported: 5
+  closure_custom_work_packages: 25
+  closure_evidence_incomplete_exceptions: 22
+  closure_verification_errors: 0
+  flight_components_admitted: 0
+  gate_state_after_closure_review: open
+  archived_document_manifest: SOURCES/components/LOCAL_ARCHIVE_MANIFEST.csv
+  local_vendor_archives_publicly_committed: false
+  reason: no_redistribution_license_established
+thermal_analysis:
+  revision: D1-AN-THM-001 Revision 0.1
+  date: 2026-09-15
+  status: reclassified_hypothetical_parametric_sensitivity_not_component_specific
+  incident: TMI-001
+  hardware_tested: false
+  nodes: 11
+  cases: 10
+  mass_represented_kg: 1.0635
+  nominal_475_battery_C: [-3.3, 9.5]
+  nominal_475_heater_duty_percent: 64.8
+  nominal_475_stored_energy_margin_Wh_per_orbit: -0.88
+  central_case_closed: unknown_for_physical_spacecraft
+  low_conductance_sensitivity_closed: hypothetical_model_only
+  fixed_camera_recovery_closed: unknown_for_physical_spacecraft
+  numerical_checks_passed: true
+  physical_correlation: false
+  independent_review: false
+  cost_increment_usd: 0
+  tool: bundled Python 3 standard library
+  report: engineering/11_Transient_Thermal_Power_Analysis.md
+  success_level_change: none
+launch_deployer_gate:
+  revision: D1-LCH-001 Revision A
+  date: 2026-09-15
+  planning_gate_status: complete
+  reference: standard 1U EXOLAUNCH EXOpod Nova slot
+  reference_scope: provisional mechanical integration only
+  launch_selected: false
+  orbit_selected: false
+  price_quoted: false
+  contract_or_manifest: false
+  mission_icd_obtained: false
+  alternatives: ISISPACE/ISILaunch commercial alternate; Voyager/NRCSD lower-orbit fallback
+  evidence_change: LCH-001 BLOCKED to IN PROGRESS; project success level unchanged
+boundary_log:
+  - date: 2026-09-15
+    status: boundary_encountered_component_evidence
+    limitation: No complete spacecraft component set currently passes the Phase 1 requirement for all mission-relevant properties in public primary documentation.
+    required_capability: Better documented COTS alternatives or explicit custom designs with requirements, analysis and verification; later as-ordered vendor evidence where public data cannot close the gate.
+    estimated_cost: unknown; no component purchase or external service authorized
+    approval: required before paid tools, services or hardware acquisition
+  - date: 2026-09-15
+    status: no_current_phase_ai_or_software_boundary_encountered
+    limitation: TMI-001 established that assumed critical thermal properties prevent component-specific conclusions; the calculation is sensitivity code only.
+    required_capability: Selected component property evidence, defined thermal interfaces, representative hardware measurements, thermal balance/TVAC correlation and independent review.
+    estimated_cost: unknown; no cost incurred or authorized
+    approval: not_applicable_for_current_analysis
+  - date: 2026-09-14
+    status: no_consumer_ai_or_free_software_boundary_encountered
+    limitation: none_claimed
+    required_capability: none
+    estimated_cost: unknown
+    approval: not_applicable
+
+cad_record:
+  revision: CAD-001
+  tool: FreeCAD 1.1.3 installed locally
+  source: drawings/freecad/parameters.json and drawings/freecad/build.py
+  findings: drawings/freecad/FINDINGS.md
+  physical_fit: not_established
+  success_level_change: none
+  note: Level 0 remains current; public EXOpod screening does not demonstrate physical fit or internal design closure.
+
+active_work:
+  website: paused_by_owner_2026_09_18
+  engineering: physical_spacecraft_radio_carrier_and_component_evidence_closure
+  latest_review: Components/design_baseline/D1-COM-001_discharge.md
+  radio_current_bounds: withdrawn_pending_primary_evidence
+
+work_scope_2026_09_18:
+  priority: physical_spacecraft
+  ground_segment_and_host_image_transport: paused_by_owner
+  latest_interface: Components/design_baseline/D1-COM-001_pinmap.json
